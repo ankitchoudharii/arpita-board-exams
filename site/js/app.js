@@ -1000,6 +1000,10 @@ async function router() {
   }
 window.addEventListener("hashchange", router);
 router();
+  // Ensure home view renders on load
+  setTimeout(() => { if (!document.getElementById("app").innerHTML) viewHome(); }, 100);
+  // Ensure home view renders on load
+  setTimeout(() => { if (!document.getElementById("app").innerHTML) viewHome(); }, 100);
 
 
 /**
@@ -1046,6 +1050,15 @@ function toggleAllRevised() {
   
   // Save to storage
   saveStore({ revised: revisedList });
+
+// Ensure home view renders on load
+setTimeout(() => {
+  const app = document.getElementById("app");
+  if (!app || !app.innerHTML.trim()) {
+    // If app is empty, try to load home view
+    viewHome();
+  }
+}, 500)
 }
 // Wait for DOM to load, then ensure router runs
 document.addEventListener('DOMContentLoaded', () => {
