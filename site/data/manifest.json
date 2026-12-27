@@ -26,5 +26,19 @@
   "icon": "📚",
   "marks": "80 + 20 internal",
   "file": "english.json"
+ },
+ {
+  "id": "alternative-english",
+  "name": "Alternative English",
+  "icon": "📖",
+  "marks": "80 + 20 internal",
+  "file": "alternative-english.json"
+ },
+ {
+  "id": "entrepreneurship",
+  "name": "Entrepreneurship",
+  "icon": "🚀",
+  "marks": "70 + 30 internal",
+  "file": "entrepreneurship.json"
  }
 ]

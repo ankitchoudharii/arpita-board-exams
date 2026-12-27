@@ -15,6 +15,8 @@ const SUBJECT_META = [
   { id: "business-studies", name: "Business Studies", icon: "👔", marks: "80 marks" },
   { id: "economics", name: "Economics", icon: "📈", marks: "80 marks" },
   { id: "english", name: "English Core", icon: "📚", marks: "80 + 20 internal" },
+  { id: "alternative-english", name: "Alternative English", icon: "📖", marks: "80 + 20 internal" },
+  { id: "entrepreneurship", name: "Entrepreneurship", icon: "🚀", marks: "70 + 30 internal" },
 ];
 
 const app = document.getElementById("app");
@@ -585,7 +587,14 @@ function initMCQQuiz(subjId, ch) {
 
 /* ================= view: mock test ================= */
 
-const MOCK_DURATIONS = { accountancy: 180, "business-studies": 180, economics: 180, english: 180 };
+const MOCK_DURATIONS = {
+  accountancy: 180,
+  "business-studies": 180,
+  economics: 180,
+  english: 180,
+  "alternative-english": 180,
+  entrepreneurship: 180,
+};
 
 async function viewMockSetup(subjId) {
   setNav("subjects");

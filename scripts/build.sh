@@ -14,6 +14,8 @@ meta = [
     ("business-studies", "Business Studies", "👔", "80 marks"),
     ("economics", "Economics", "📈", "80 marks"),
     ("english", "English Core", "📚", "80 + 20 internal"),
+    ("alternative-english", "Alternative English", "📖", "80 + 20 internal"),
+    ("entrepreneurship", "Entrepreneurship", "🚀", "70 + 30 internal"),
 ]
 out = []
 for fid, name, icon, marks in meta:

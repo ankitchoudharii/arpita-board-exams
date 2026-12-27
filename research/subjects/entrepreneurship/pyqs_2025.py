@@ -1,0 +1,340 @@
+# -*- coding: utf-8 -*-
+"""Official NBSE HSSLC Entrepreneurship PYQs: 2025 (30 entries)."""
+
+PYQS_2025 = [
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q1",
+        "year": 2025,
+        "number": "1",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Information gathered from various sources must be ____________.",
+        "options": ["Analysed", "Verified", "Utilised properly", "All of the above"],
+        "correctIndex": 3,
+        "answer": "d) All of the above",
+        "explanation": "Raw environmental information is useful only when it is properly verified for accuracy, carefully analysed for trends, and utilised effectively in decision-making."
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q2",
+        "year": 2025,
+        "number": "2",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Weights and Measures Act is a_______________.",
+        "options": ["Economic factor", "Political factor", "Legal factor", "Social factor"],
+        "correctIndex": 2,
+        "answer": "c) Legal factor",
+        "explanation": "Acts, statutes, and mandatory regulations such as the Weights and Measures Act belong to the legal/regulatory component of the macro environment."
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q3",
+        "year": 2025,
+        "number": "3",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Market driven idea is also known as_____________.",
+        "options": ["Demand driven idea", "Service driven", "Price driven", "None of the above"],
+        "correctIndex": 0,
+        "answer": "a) Demand driven idea",
+        "explanation": "Market-driven ideas arise directly from existing customer demand and unmet market needs, so they are also called demand-driven ideas."
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q4",
+        "year": 2025,
+        "number": "4",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Enterprise employing more than ______persons have to apply for EPF number.",
+        "options": ["20", "25", "15", "30"],
+        "correctIndex": 0,
+        "answer": "a) 20",
+        "explanation": "Under the Employees' Provident Funds (EPF) and Miscellaneous Provisions Act, 1952, registration is mandatory for establishments employing 20 or more persons. (Paper prints 'more than ___ persons' — statutory threshold is 20.)"
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q5",
+        "year": 2025,
+        "number": "5",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "The most important element of business plan are____________.",
+        "options": ["Marketing plan", "Financial plan", "Human resource plan", "All of the above"],
+        "correctIndex": 3,
+        "answer": "d) All of the above",
+        "explanation": "A complete, actionable business plan integrates marketing, financial, human resource, operational, and organisational plans."
+    },
+    {
+        "unit": "ent-u3",
+        "id": "ent-2025-q6",
+        "year": 2025,
+        "number": "6",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Which of the following is not a major component of marketing plan?",
+        "options": ["Product", "Promotion", "Price", "Policy"],
+        "correctIndex": 3,
+        "answer": "d) Policy",
+        "explanation": "The core components of the marketing plan are the 4Ps: Product, Price, Place, and Promotion. 'Policy' is not one of the 4Ps."
+    },
+    {
+        "unit": "ent-u3",
+        "id": "ent-2025-q7",
+        "year": 2025,
+        "number": "7",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "Which right is generally applied to literary work, music, composition, poems, etc?",
+        "options": ["Patents", "Copyright", "Trademark", "Trade secret"],
+        "correctIndex": 1,
+        "answer": "b) Copyright",
+        "explanation": "Copyright protects original literary, artistic, musical, dramatic, and creative works; patents protect inventions, and trademarks protect brand identifiers."
+    },
+    {
+        "unit": "ent-u4",
+        "id": "ent-2025-q8",
+        "year": 2025,
+        "number": "8",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "_______is related to coordination and cooperation between all the activities of value chain.",
+        "options": ["Linkage", "Value chain analysis", "Primary activities", "Competitive advantage"],
+        "correctIndex": 0,
+        "answer": "a) Linkage",
+        "explanation": "Linkage refers to the relationships, coordination, and cooperation between different primary and support activities within the value chain."
+    },
+    {
+        "unit": "ent-u5",
+        "id": "ent-2025-q9",
+        "year": 2025,
+        "number": "9",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "_________measures the profitability of the company from common stockholders point of view.",
+        "options": ["ROI", "ROE", "EBITDA", "None of the above"],
+        "correctIndex": 1,
+        "answer": "b) ROE",
+        "explanation": "Return on Equity (ROE = Net Income / Shareholders' Equity × 100) specifically measures profitability earned for common shareholders/owners."
+    },
+    {
+        "unit": "ent-u5",
+        "id": "ent-2025-q10",
+        "year": 2025,
+        "number": "10",
+        "type": "MCQ",
+        "marks": 1,
+        "question": "______is the quantity at which the ordering cost is equal to the inventory cost.",
+        "options": [
+            "Maximum inventory level",
+            "Minimum inventory level",
+            "Economic order quantity",
+            "Cost of storage of material"
+        ],
+        "correctIndex": 2,
+        "answer": "c) Economic order quantity",
+        "explanation": "Economic Order Quantity (EOQ) is the optimum order size at which total ordering cost equals total carrying/inventory holding cost, minimizing total inventory cost."
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q11",
+        "year": 2025,
+        "number": "11",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Name two elements of business opportunity.",
+        "answer": "Any two elements of a business opportunity:\n1. Assured Market Scope (adequate customer demand).\n2. Attractive and Acceptable Rate of Return on investment.\n(Also valid: Practicability of the idea, Competence of the entrepreneur, Potential for future growth.)"
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q12",
+        "year": 2025,
+        "number": "12",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Write two systems of inheritance under Hindu Law.",
+        "answer": "The two systems of inheritance under Hindu Law are:\n1. Dayabhaga System (prevalent mainly in West Bengal and Assam; both male and female members can be coparceners, right arises after father's death).\n2. Mitakshara System (prevalent in the rest of India; right in ancestral property arises by birth)."
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q13",
+        "year": 2025,
+        "number": "13",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "State any two features of good business plan.",
+        "answer": "Two features of a good business plan:\n1. Clear, Realistic, and SMART Objectives grounded in market research.\n2. Comprehensive yet Concise Structure covering marketing, operations, HR, and finance with flexibility to adapt."
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q14",
+        "year": 2025,
+        "number": "14",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Increase in sale by 10% in next quarter is a ‘SMART’ goal. Do you agree? Give reason for your answer.",
+        "answer": "Yes, I agree. It satisfies all five SMART criteria:\n• Specific: Clearly targets sales growth.\n• Measurable: Quantified at 10%.\n• Achievable & Relevant: A realistic target aligned with business growth.\n• Time-bound: Has a clear deadline ('next quarter')."
+    },
+    {
+        "unit": "ent-u4",
+        "id": "ent-2025-q15",
+        "year": 2025,
+        "number": "15",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Write any two features of franchise.",
+        "answer": "Two features of a franchise:\n1. Contractual Relationship: Legal agreement allowing the franchisee to operate under the franchisor's established brand and trademark.\n2. Fee/Royalty & Standardized Support: Franchisee pays an initial fee and ongoing royalty in return for proven systems, training, and marketing support."
+    },
+    {
+        "unit": "ent-u4",
+        "id": "ent-2025-q16",
+        "year": 2025,
+        "number": "16",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Explain any two types of acquisition.",
+        "answer": "Two types of acquisition:\n1. Friendly Acquisition: Both companies mutually approve the takeover terms and cooperate on integration.\n2. Hostile Acquisition: The acquiring firm takes control by purchasing shares directly from shareholders against the target company board's wishes."
+    },
+    {
+        "unit": "ent-u5",
+        "id": "ent-2025-q17",
+        "year": 2025,
+        "number": "17",
+        "type": "SA-I",
+        "marks": 2,
+        "question": "Write any two classifications of budget according to time.",
+        "answer": "Two classifications of budget according to time:\n1. Long-Term Budget: Prepared for 3–5 years or more (e.g., capital expansion plans).\n2. Short-Term Budget: Prepared for 1 year or less (e.g., annual sales or cash budget).\n(Current budget covers a week, month, or quarter.)"
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q18",
+        "year": 2025,
+        "number": "18",
+        "type": "SA-II",
+        "marks": 4,
+        "question": "Explain four ways of market assessment.",
+        "answer": "Four ways of market assessment:\n1. Demand Analysis: Estimating current and projected customer demand, consumption habits, and growth rate.\n2. Supply & Competition Analysis: Reviewing existing players, market share, pricing, strengths, and unmet gaps.\n3. Cost and Price of Product: Checking whether production/sourcing costs allow a competitive yet profitable selling price.\n4. Project Innovation and Change: Studying technological, lifestyle, and regulatory shifts affecting future market size."
+    },
+    {
+        "unit": "ent-u3",
+        "id": "ent-2025-q19",
+        "year": 2025,
+        "number": "19",
+        "type": "SA-II",
+        "marks": 4,
+        "question": "Explain four considerations of vendor management.",
+        "answer": "Four considerations of vendor management:\n1. Quality Standards: Ensuring supplied raw materials or goods consistently meet required quality specifications.\n2. Price and Credit Terms: Negotiating competitive pricing, bulk discounts, and favourable payment windows.\n3. Reliability & Delivery Lead Time: Verifying timely deliveries and backup capacity to prevent stock-outs.\n4. Reputation & Responsiveness: Choosing financially stable, ethical vendors who respond quickly to urgent needs or complaints."
+    },
+    {
+        "unit": "ent-u6",
+        "id": "ent-2025-q20",
+        "year": 2025,
+        "number": "20",
+        "type": "SA-II",
+        "marks": 4,
+        "question": "Define venture capital. State three considerations of venture finance.",
+        "answer": "Definition (1 mark): Venture capital is equity-based, high-risk, long-term financing provided by specialized investors to innovative startups and early-stage businesses with high growth potential.\n\nThree considerations of venture finance (3 marks):\n1. High Growth & Market Potential: The business must target a large, scalable market.\n2. Strong Entrepreneur / Management Team: Competent, committed founders with domain expertise and integrity.\n3. Viable Exit Strategy & Returns: Clear potential for profitable exit via IPO, acquisition, or buyback within 3–7 years."
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q21a",
+        "year": 2025,
+        "number": "21a",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "Write any six recent technological changes of Indian market.",
+        "answer": "Six recent technological changes transforming the Indian market:\n1. Digital Payments & UPI: Instant, cashless mobile transactions revolutionizing retail and small businesses.\n2. E-Commerce & Quick Commerce: Online marketplaces and 10–15 minute delivery apps expanding market reach across Tier 2/3 towns.\n3. Artificial Intelligence & Automation: Chatbots, predictive analytics, and automated manufacturing boosting efficiency.\n4. Cloud Computing & SaaS: Affordable subscription software enabling startups to scale without heavy IT hardware.\n5. Social Media & Digital Marketing: Instagram, YouTube, and influencer commerce powering low-cost brand building.\n6. Green & Renewable Technology: Growth in electric vehicles (EVs), solar energy, and sustainable packaging."
+    },
+    {
+        "unit": "ent-u1",
+        "id": "ent-2025-q21b",
+        "year": 2025,
+        "number": "21b",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "“Problem identification helps in spotting opportunity and creating a business idea”. Explain.",
+        "answer": "Every successful business begins by solving a real problem. Problem identification helps entrepreneurs spot opportunities and generate viable ideas in six ways:\n1. Uncovers Unmet Customer Needs: Frustrations with existing products highlight exact gaps in the market.\n2. Sparks Creative Thinking: Looking closely at 'why' something fails pushes entrepreneurs to design simpler, faster, or cheaper alternatives.\n3. Validates Market Demand Early: A genuine problem guarantees that customers are actively searching and willing to pay for a solution.\n4. Defines Target Customers Clearly: Knowing who suffers from the problem helps focus product design and marketing.\n5. Reduces Failure Risk: Ventures anchored in real pain points enjoy higher adoption than ideas built purely on guesses.\n6. Enables Continuous Innovation: Solving one problem often reveals adjacent opportunities to expand the product line."
+    },
+    {
+        "unit": "ent-u5",
+        "id": "ent-2025-q22a",
+        "year": 2025,
+        "number": "22a",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "Explain any six objectives of budgeting.",
+        "answer": "Six objectives of budgeting:\n1. Forward Planning: Converts business goals into clear, quantified targets for revenues, costs, and profits.\n2. Effective Coordination: Aligns sales, production, purchasing, HR, and finance departments around a unified plan.\n3. Cost Control: Sets spending limits and prevents wastage of funds and materials.\n4. Communication of Goals: Clarifies management expectations across all organizational levels.\n5. Performance Evaluation & Motivation: Provides measurable benchmarks to reward achievement and encourage accountability.\n6. Liquidity & Cash Management: Anticipates cash shortfalls or surpluses early so corrective steps can be taken."
+    },
+    {
+        "unit": "ent-u5",
+        "id": "ent-2025-q22b",
+        "year": 2025,
+        "number": "22b",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "Excessive working capital results in unnecessary accumulation of wastage of capital whereas shortage of working capital effects the smooth flow of operating cycle. In the light of the statement, discuss any six factors affecting working capital.",
+        "answer": "Maintaining balanced working capital is vital—too much lowers profitability, while too little disrupts operations. Six key factors determining working capital needs:\n1. Nature of Business: Manufacturing and trading units require more working capital for stock than service enterprises.\n2. Scale of Operations: Larger firms need greater cash, debtors, and inventory to support higher sales volumes.\n3. Operating / Production Cycle: Longer production-to-cash cycles tie up funds longer, increasing working capital requirements.\n4. Credit Policy: Liberal customer credit raises debtors (higher WC); strict cash sales or supplier credit lower WC needs.\n5. Seasonal Fluctuations: Seasonal businesses need extra stock and cash during peak demand or harvest periods.\n6. Business Cycle & Growth: Expansion and boom phases require additional working capital compared to slowdowns."
+    },
+    {
+        "unit": "ent-u6",
+        "id": "ent-2025-q23a",
+        "year": 2025,
+        "number": "23a",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "Write six functions of IDBI.",
+        "answer": "Six functions of the Industrial Development Bank of India (IDBI):\n1. Direct Financial Assistance: Grants term loans, subscribes to shares/debentures, and underwrites industrial capital issues.\n2. Refinance Assistance: Refinances medium- and long-term loans given by banks, SFCs, and cooperative institutions.\n3. Bills Discounting & Rediscounting: Helps machinery manufacturers offer deferred credit to buyers.\n4. Seed Capital & Modernization Loans: Supports new entrepreneurs and revival/modernization of industrial units.\n5. Technical & Promotional Support: Conducts industrial surveys, project appraisals, and entrepreneurship training.\n6. Apex Coordination: Coordinates operations and policies of other development financial institutions in India."
+    },
+    {
+        "unit": "ent-u6",
+        "id": "ent-2025-q23b",
+        "year": 2025,
+        "number": "23b",
+        "type": "LA-I",
+        "marks": 6,
+        "question": "Explain the main features of venture capital.",
+        "answer": "Six main features of venture capital:\n1. Equity-Oriented Finance: Invests primarily through equity or convertible securities instead of collateral-backed debt.\n2. High Risk, High Return: Targets innovative, early-stage startups with uncertain outcomes but high growth upside.\n3. Long-Term Horizon: Capital remains invested patiently for 3–7 years before realizing gains.\n4. Active Value-Add & Mentoring: VCs bring strategic advice, industry networks, governance, and hiring support.\n5. Staged Financing: Funds are released in rounds (seed, Series A, B) upon hitting key performance milestones.\n6. Planned Exit Mechanism: Returns are realized through IPOs, strategic acquisitions, or share buybacks."
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q24a",
+        "year": 2025,
+        "number": "24a",
+        "type": "LA-II",
+        "marks": 8,
+        "question": "Explain the benefits of private company over public company.",
+        "answer": "Eight benefits of a private company over a public company:\n1. Fewer Members & Directors: Needs only 2 members and 2 directors (vs. 7 members and 3 directors for a public company).\n2. No Prospectus Required: Exempt from issuing a prospectus to invite public subscription.\n3. Faster Commencement: Can launch operations immediately upon incorporation.\n4. Privacy & Confidentiality: Financial and strategic affairs are less exposed to public and competitors.\n5. Quick Decision-Making: Closely held ownership enables agile governance and faster approvals.\n6. Lower Compliance Burden: Exempt from several strict statutory disclosures and meeting formalities.\n7. Protection Against Hostile Takeovers: Restricted share transfer keeps control firmly with founders.\n8. No Minimum Subscription Delay: Can allot shares without waiting for 90% public subscription."
+    },
+    {
+        "unit": "ent-u2",
+        "id": "ent-2025-q24b",
+        "year": 2025,
+        "number": "24b",
+        "type": "LA-II",
+        "marks": 8,
+        "question": "“Financial plan is a critical section of business plan as it translates all the other parts of business in anticipated financial results”. Do you agree? Explain various components of financial plan.",
+        "answer": "Yes, I agree (1 mark). The financial plan converts marketing, operational, and staffing plans into measurable numbers—proving whether the venture is profitable, liquid, and bankable.\n\nSeven major components of a financial plan (7 marks):\n1. Proforma Investment Decisions: Details capital needed for fixed assets and working capital.\n2. Proforma Financing Decisions: Identifies funding mix—owner's equity, bank loans, subsidies, or VC funds.\n3. Proforma Income Statement: Forecasts revenues, expenses, taxes, and net profit/loss over 1–3 years.\n4. Proforma Cash Flow Statement: Tracks anticipated cash inflows and outflows to prevent liquidity crunches.\n5. Proforma Balance Sheet: Projects future assets, liabilities, and owner's equity.\n6. Break-Even Analysis: Pinpoints the sales volume where total revenue equals total cost.\n7. Financial Ratios & Economic Variables: Evaluates ROI, ROE, profit margins, and debt-equity ratio."
+    },
+    {
+        "unit": "ent-u3",
+        "id": "ent-2025-q25a",
+        "year": 2025,
+        "number": "25a",
+        "type": "LA-II",
+        "marks": 8,
+        "question": "Define channels of distribution. Explain seven functions of distribution channels.",
+        "answer": "Definition (1 mark): Channels of distribution are the network of intermediaries (wholesalers, retailers, agents, digital platforms) through which goods and services move from producers to final consumers.\n\nSeven functions of distribution channels (7 marks):\n1. Sorting & Grading: Grouping goods into uniform categories by size, quality, or type.\n2. Accumulation: Pooling small outputs from multiple producers into larger marketable quantities.\n3. Allocation (Breaking Bulk): Dividing large factory shipments into smaller lots convenient for retailers and buyers.\n4. Assorting: Combining diverse products so customers can shop conveniently at one place.\n5. Product Promotion: Assisting with displays, demonstrations, local ads, and point-of-sale recommendations.\n6. Negotiation & Transfer of Title: Agreeing on price, credit, and terms while transferring ownership smoothly.\n7. Risk Taking & Feedback: Bearing risks of price drops, damage, or spoilage, and passing market feedback back to manufacturers."
+    },
+    {
+        "unit": "ent-u3",
+        "id": "ent-2025-q25b",
+        "year": 2025,
+        "number": "25b",
+        "type": "LA-II",
+        "marks": 8,
+        "question": "In spite of best efforts of entrepreneurs and management, a business may fail. In the light of the statement, explain any eight causes of business failure.",
+        "answer": "Eight major causes of business failure:\n1. Poor Planning & Research: Starting without a realistic business plan or reliable demand forecast.\n2. Inadequate Working Capital: Cash flow shortages preventing timely payment of rent, wages, and suppliers.\n3. Weak Marketing & Low Demand: Failure to differentiate, build brand trust, or reach the right audience.\n4. Faulty Pricing Strategy: Underpricing (eroding margins) or overpricing (losing buyers to rivals).\n5. Poor Managerial Competence: Inexperience, weak leadership, or inability to control operations.\n6. Intense Competition & No Innovation: Ignoring competitors and failing to modernize products or tech.\n7. Unsuitable Location: Low footfall, excessive rent, or poor transport connectivity.\n8. Poor Credit & Inventory Control: Excessive bad debts, slow-moving stock, and uncontrolled overheads."
+    },
+]

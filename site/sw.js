@@ -1,6 +1,6 @@
 /* For Arpita ♥ — offline cache. App shell + question data cached on first visit,
    so the hub works without internet once opened. */
-const CACHE = "arpita-hub-v3";
+const CACHE = "arpita-hub-v4";
 const SHELL = [
   "./",
   "./index.html",
