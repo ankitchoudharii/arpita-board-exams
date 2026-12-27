@@ -334,6 +334,16 @@
           "rationale": "Matches NBSE's shift to applied/competency-based 2-mark questions (2024 Q11).",
           "confidence": "Medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "ent-exp-ch5-1",
+          "question": "Explain the eight business opportunities available in food and other service areas in India, with special reference to Northeast India.",
+          "answer": "Eight major business opportunities in food and service areas in India:\n1. Fast Food & QSR (Quick Service Restaurants): Growing urbanization and busy lifestyles boost demand for affordable, hygienic takeaway and delivery foods.\n2. Catering & Cloud Kitchens: Delivery-only kitchens and event catering offer low overhead and high scalability.\n3. Organic & Health Food Ventures: Rising health awareness drives demand for millet-based, organic, gluten-free, and plant-based foods.\n4. Agro-Processing & Packaged Foods: Pickles, jams, spices, snacks, and ready-to-eat foods add value to farm produce and reduce wastage.\n5. Bakery, Confectionery & Cafés: Specialty coffee shops, artisan bakeries, and dessert parlours thrive among youth and urban consumers.\n6. Tourism, Hospitality & Homestays: Eco-tourism, boutique hotels, and local homestays (especially in Nagaland and Northeast) offer strong potential.\n7. Education, Skill Training & EdTech: Coaching centres, vocational institutes, and digital learning services address huge youth demand.\n8. Healthcare, Wellness & Beauty Services: Diagnostic labs, fitness studios, salons, and elder-care services are expanding rapidly.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit V carries 6m LA-I* but OR alternative with LA-II (8m) is frequent. 2022 Q22 asked 8 opportunities in food/service area - this expands that with Northeast India focus. Matches NBSE's competency-based shift.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [

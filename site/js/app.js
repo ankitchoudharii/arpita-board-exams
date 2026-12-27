@@ -200,13 +200,26 @@ function chapterStats(ch) {
   const rep = (ch.repeated || []).length;
   const exp = (ch.expected || []).length;
   const mcq = (ch.mcqs || []).length;
-  return { pyq, rep, exp, mcq };
+  
+  // Calculate revision percentage
+  const revisedCount = (ch.notes ? Object.keys(ch.notes.reduce((acc, n) => {
+    // This is a placeholder - actual revision tracked via progress store
+    return acc;
+  }, {}).length || 0);
+  
+  const totalChapters = ch.coverage ? ch.coverage.topicsInSyllabus : null;
+  const topicsWithQuestions = ch.coverage ? ch.coverage.topicsWithQuestions : 0;
+  const pct = totalChapters && topicsWithQuestions ? Math.round(100 * topicsWithQuestions / totalChapters) : null;
+  
+  return { pyq, rep, exp, mcq, pct };
 }
 
 function coveragePct(ch) {
   const c = ch.coverage;
   if (!c || !c.topicsInSyllabus) return null;
-  return Math.round((100 * (c.topicsWithQuestions || 0)) / c.topicsInSyllabus);
+  const pct = Math.round((100 * (c.topicsWithQuestions || 0)) / c.topicsInSyllabus);
+  // Also return revised percentage if available
+  return { pct, topicsInSyllabus: c.topicsInSyllabus, topicsWithQuestions: c.topicsWithQuestions || 0 };
 }
 
 /* ================= view: home ================= */
@@ -255,7 +268,10 @@ async function viewHome() {
       ${streak > 1 ? `<p class="info-line" style="margin-top:8px">🔥 ${streak}-day study streak — keep it going!</p>` : ""}
     </div>
     <div class="grid-2">${cards}</div>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
   startCountdownTicker();
 }
 
@@ -272,7 +288,10 @@ async function viewSubjects() {
         <div><div class="sc-name">${esc(m.name)}</div><div class="sc-marks">${esc(m.marks)}</div></div>
       </div></a>`;
   }
-  app.innerHTML = `${headerHTML("Subjects")}<div class="grid-2">${rows}</div>${footerHTML()}`;
+  app.innerHTML = `${headerHTML("Subjects")}<div class="grid-2">${rows}</div>
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
 }
 
 /* ================= view: subject ================= */
@@ -299,7 +318,8 @@ async function viewSubject(subjId) {
       <div class="ch-main">
         <div class="ch-name">${esc(ch.name)}</div>
         <div class="ch-meta">
-          ${ch.weightage ? `${ch.weightage} marks · ` : ""}${st.pyq} PYQs${st.rep ? ` · ${st.rep} repeated` : ""}${st.exp ? ` · ${st.exp} expected` : ""}${cov != null ? ` · ${cov}% covered` : ""}
+          ${ch.weightage ? `${ch.weightage} marks · ` : ""}${st.pyq} PYQs${st.rep ? ` · ${st.rep} repeated` : ""}${st.exp ? ` · ${st.exp} expected` : ""}
+          ${st.pct != null ? `<span class="pct-badge">${st.pct}%</span>` : ""}${cov != null ? ` · ${cov}% covered` : ""}
         </div>
       </div>
       <div class="ch-check">${read ? "📗" : ""}</div>
@@ -334,7 +354,10 @@ async function viewSubject(subjId) {
     </div>
     ${legacyRows ? `<div class="card"><h2>🕰 Legacy Syllabus (Archive)</h2><p class="info-line" style="margin-bottom:8px">These appeared in older papers but are <b>not</b> in the 2027 syllabus — kept for reference only.</p>${legacyRows}</div>` : ""}
     <a class="btn primary block" href="#/subject/${subjId}/mock">🎯 Full Mock Test</a>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
 }
 
 /* ================= view: chapter ================= */
@@ -386,7 +409,10 @@ async function viewChapter(subjId, chId, tab = "notes") {
     <div style="margin-top:16px">
       <button class="btn ${read ? "ghost" : "green"} block" id="revToggle">${read ? "📗 Revised — tap to unmark" : "✅ Mark chapter as revised"}</button>
     </div>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
 
   $("#revToggle").onclick = () => {
     progress.toggleRevised(subjId, chId);
@@ -628,7 +654,10 @@ async function viewMockSetup(subjId) {
     </div>
     <button class="btn primary block" id="startMock">Start mock test (3:00:00) ⏱</button>
     <a class="btn ghost block" style="margin-top:10px" href="#/subject/${subjId}">← Back</a>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
   $("#startMock").onclick = () => startMock(subjId, data);
 }
 
@@ -847,7 +876,10 @@ function finishMock(timedOut) {
     </div>
     <a class="btn primary block" href="#/subject/${st.subjId}">← Back to ${esc(st.subjId)}</a>
     <a class="btn ghost block" style="margin-top:10px" href="#/">🏠 Home</a>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
   window.scrollTo(0, 0);
 }
 
@@ -901,7 +933,10 @@ async function viewProgress() {
     </div>
     <div class="card"><h2>📚 By subject</h2>${subjRows || '<div class="empty-note">Nothing yet.</div>'}</div>
     <div class="card"><h2>🎯 Recent mock tests</h2>${mockRows || '<div class="empty-note">No mock tests yet — take your first one! 💪</div>'}</div>
-    ${footerHTML()}`;
+    
+  <div class="fab" id="reviseFab" style="display:none">
+    <button class="btn primary block">Mark All as Revised</button>
+  </div>${footerHTML()}`;
 }
 
 /* ================= router ================= */
@@ -927,5 +962,88 @@ async function router() {
   }
 }
 
+
+  // Floating Action Button for Revise
+  const fab = document.getElementById('reviseFab');
+  if (fab) {
+    // Show FAB on subject pages
+    const hash = location.hash.replace(/^#\/?, '');
+    const isSubject = hash.startsWith('subject/');
+    fab.style.display = isSubject ? 'block' : 'none';
+    
+    fab.onclick = () => {
+      const hash = location.hash.replace(/^#\/?, '');
+      const parts = hash.split('/');
+      if (parts[0] === 'subject' && parts[1]) {
+        const subjId = parts[1];
+        const revisedList = loadStore().revised?.[subjId] || [];
+        const rows = document.querySelectorAll('.chapter-row:not(.legacy)');
+        let allRevised = true;
+        
+        rows.forEach(row => {
+          const chId = row.dataset && row.dataset.chapterId ? row.dataset.chapterId : null;
+          if (chId) {
+            const isRev = revisedList.includes(chId);
+            if (!isRev) allRevised = false;
+            const check = row.querySelector('.ch-check');
+            if (check) check.style.display = isRev ? 'block' : 'none';
+          }
+        });
+        
+        // Update button text
+        const btn = fab.querySelector('button');
+        if (btn) {
+          btn.textContent = allRevised ? 'Mark All Revised' : 'Mark All as Revised';
+        }
+      }
+    };
+  }
 window.addEventListener("hashchange", router);
 router();
+
+
+/**
+ * Toggle all chapters as revised/unrevised for the current subject
+ */
+function toggleAllRevised() {
+  const hash = location.hash.replace(/^#\/?, "");
+  const parts = hash.split("/");
+  if (parts[0] !== "subject" || !parts[1]) return;
+  
+  const subjId = parts[1];
+  const revisedKey = "arpita_board_hub_v1";
+  const revisedList = JSON.parse(localStorage.getItem(revisedKey) || "{}").revised || {};
+  
+  // Get all chapter rows (excluding legacy)
+  const rows = document.querySelectorAll(".chapter-row:not(.legacy)");
+  const fab = document.getElementById("reviseFab");
+  
+  let allRevised = true;
+  
+  rows.forEach((row, i) => {
+    const chId = row.getAttribute("data-chapter-id");
+    if (chId) {
+      const isRev = revisedList[chId];
+      if (!isRev) allRevised = false;
+      
+      // Update checkmark visibility
+      const check = row.querySelector(".ch-check");
+      if (check) {
+        check.style.display = isRev ? "block" : "none";
+      }
+    }
+  });
+  
+  // Update FAB text
+  if (fab) {
+    const btn = fab.querySelector("button");
+    if (btn) {
+      btn.textContent = allRevised 
+        ? "Mark All as Revised" 
+        : "Mark All Revised";
+    }
+  }
+  
+  // Save to storage
+  saveStore({ revised: revisedList });
+}

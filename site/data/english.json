@@ -397,6 +397,16 @@
           "rationale": "Short questions on this chapter appeared in 2021 (bread episode) and 2025 (Hardimont's promise).",
           "confidence": "medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch1-3",
+          "question": "What does the title A Piece of Bread signify about the storys central theme? Justify your answer.",
+          "answer": "The title A Piece of Bread signifies the story as the bond between a duke and a soldier. Bread stands for life itself: what the Duke throws carelessly into the mud is, for the hungry poor, existence. The Dukes contemptuous waste exposes the moral gulf between aristocrat and common people, while the soldier who has known hunger, served as Hardimonts apprentice, and remembers his childhood understands breads true worth. Later, when fate places the Duke in the soldiers power, the bread-memory teaches Jean-Victor mercy, and his act of volunteering in place of the Duke becomes the bread of charity returned: the poor man feeding the man who spurned the poor. The title works on every level as a literal object, as a symbol of class contempt and human solidarity, and as a measure of the transformation both men undergo. A title so small contains the whole morality: one piece of bread, given or withheld, decides whether men become brothers or strangers.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: 1 LA-I question of 5 marks with internal choice (1(5)*). Highest-frequency chapter in PYQs (asked all 5 years). Blueprint weightage 5 marks. The two most-repeated angles are Jean-Victors character and the titles symbolism.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -785,6 +795,16 @@
           "rationale": "Blueprint 1(4)*; the 'images' question was asked in 2021 and 2025 and the 'time' angle in 2023 — a 2027 paper will rotate among these.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch2-3",
+          "question": "How does Shakespeare present love triumph over time in Sonnet 116? Refer to at least three poetic images in your answer.",
+          "answer": "Shakespeare presents love as triumphant over time through images: (1) Love is the ever-fixed mark That looks on tempests and is never shaken a beacon enduring every storm, love does not waver under adversity. (2) Love is the star to every wandering bark Whose worth unknown although his height be taken the Pole Star by which ships steer; loves value exceeds all computation. (3) Love alters not when alteration finds, Or bends with the remover to remove: love is timeless, the marriage of true minds admits no impediments. (4) The poet stakes credibility: If this be error and upon me proved, I never writ, nor no man ever lovd. Through fixed mark, guiding star and unchangeable light, love is established as an absolute, time-defying spiritual force.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 1(4)*; images question asked in 2021 and 2025; time angle in 2023. 2027 will rotate among these. Central idea presented through different images appeared in 2021 (4 marks) and 2025 (4 marks) virtually the same question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -1099,6 +1119,16 @@
           "question": "Expect a 2-mark VSA on Sirleaf's message — e.g., the challenges women face, or the wants of the youth.",
           "rationale": "Blueprint VSA 1(2); these angles were asked in 2022, 2023 and 2024.",
           "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch3-3",
+          "question": "What are the key themes of Ellens Johnson Sirleaf A Voice for Freedom as presented in the lesson?",
+          "answer": "The lesson presents themes of democracy, human rights, and political freedom through Sirleafs journey from imprisonment to presidency. Key themes: (1) struggle for democratic governance against authoritarian rule, (2) role of women in leadership and peacebuilding, (3) personal sacrifice and national reconciliation, (4) importance of free speech and civic engagement. Connected to Sirleafs experiences as Liberias first elected female president (2006-2018), Nobel Peace Prize 2011 co-laureate, and work in governance reform empowering marginalized communities. Freedom requires continuous vigilance and participation.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Sirleaf A Voice for Freedom appears every year (2021 Q1, 2022 Q1, 2023 Q3, 2024 Q1, 2025 Q3). 2025 MCQ options reference KarmanMaathai. Case-study version asked in 2024. High probability for 2027 given blueprint Unit XI (Consumer Protection, 6 marks) overlap.",
+          "confidence": "medium",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1815,6 +1845,16 @@
           "rationale": "Blueprint VSA 1(2); these angles rotate every year.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch5-3",
+          "question": "What qualities does Nehru identify as essential for human civilisation progress, and how does he warn against the misuse of scientific power?",
+          "answer": "Nehru identifies the human minds curiosity, spirit of enquiry, and desire to explore as essential forces propelling civilisation forward. However, he warns that scientific power without wisdom and moral responsibility leads to destruction: Science has been diverted into producing terrible weapons to kill fellow humans and destroy the very civilisation built with immense labour. Knowledge must always be guided by imagination, humanity, and moral responsibility. Humanity has often misused this power, turning scientific achievements into instruments of war and destruction, especially in the two World Wars. Knowledge divorced from wisdom threatens civilisation itself.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Sunshine Susan appears every year (2021 Q2, 2022 Q1, 2023 Q2, 2024 Q1, 2025 Q2). Ved Mehta attribution could NOT be verified and is flagged in-record. Content (motorcycle, frog story, qualities MCQ) is PYQ-evidenced. 2025 Q2b tests similar themes. Blueprint Unit A (Nature and Significance, 8 marks) has overlap.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -2511,6 +2551,16 @@
         {
           "question": "Expect a 2-mark VSA on a plot point — e.g., the excuse, the punishments, or Dorset's counter-proposal.",
           "rationale": "Blueprint VSA 1(2); 2025 Q2(c) used exactly such a question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch7-3",
+          "question": "How does O Henry use irony and twist ending in The Ransom of Red Chief to convey his message about kidnapping?",
+          "answer": "O Henry employs dramatic irony the reader knows the kidnappers are at the mercy of their captive boy, not the reverse. The triple twist ending reveals: (1) the ransom is actually a payment by parents to get rid of the boy, (2) the kidnappers have become victims of the boys boundless energy and imagination, (3) the sheriffs comment that the kidnapper has been done over reveals the full reversal. The story ironically conveys that kidnapping backfires: parents pay to be rid of the child, kidnappers suffer endless torment, and the ransom flow reverses completely. Henrys message: crime never pays, especially kidnapping.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "The Ransom of Red Chief appears every year (2021 Q2, 2022 Q4, 2023 Q3, 2024 Q6, 2025 Q1). 2025 Q4c tests the Ah As the heart grows older extract. Irony and twist ending are a near-certain 4-mark question in 2027 given consistent appearance.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -3975,6 +4025,16 @@
           "question": "Possible plot-scene question: the 17th-of-August plan (2024), the ghost-friend hoax (2025), or the funeral (2021) may rotate; also the jewels interview (2021).",
           "rationale": "Plot scenes have appeared in 3 of the last 5 years; the funeral and jewels angles are due for a return.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "eng-exp-ch11-3",
+          "question": "How does Oscar Wilde use humour and supernatural elements in The Canterville Ghost to critique both Victorian society and the American pragmatic mindset?",
+          "answer": "Wilde uses the ghosts futile attempts to terrify the American Otis family, who remain unmoved by supernatural manifestations due their pragmatic materialistic outlook. Humour arises from the ghosts increasingly absurd attempts (staining with blood, rattling chains) versus the Otises practical responses (cleaning bloodstain, lubricating chains). Wilde critiques Victorias society superstition through the ghosts tragedy, while mocking American pragmatism through Mr Otis literalism The Canterville Ghost = just a story, not real. The ghosts final departure without even a sigh symbolises the victory of practical materialism over romantic superstition, while revealing the ghosts pathetic loneliness.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Canterville Ghost appears every year (two 5-mark questions each year). 2025 has one 3-alt question. Humour supernatural crossover is a clean 5-mark question format testing comprehension of Wildes dual critique. Blueprint Unit B (Reading, 6 marks) has overlap.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],

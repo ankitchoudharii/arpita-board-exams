@@ -903,6 +903,21 @@
           ],
           "answer": 1,
           "explanation": "The four macro sectors are households, firms (business), government and foreign (rest of the world)."
+        },
+        {
+          "id": "eco-exp-mcq-8",
+          "q": "In a two-sector model of circular flow, the two sectors are:",
+          "options": [
+            "Households and firms",
+            "Households and government",
+            "Firms and government",
+            "Firms and foreign sector"
+          ],
+          "answer": 0,
+          "explanation": "A two-sector economy assumes only households and firms — no government and no foreign trade (2024 Q2 pattern). The circular flow between these two sectors demonstrates that income = expenditure = output.",
+          "year": 2027,
+          "source": "composed-blueprint-based",
+          "confidence": "high"
         }
       ],
       "coverage": {

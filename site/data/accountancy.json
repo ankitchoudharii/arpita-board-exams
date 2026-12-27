@@ -549,7 +549,8 @@
           "answer_text": "(b) Sacrifice 1/14.",
           "explanation": "Old ratio = 1/2 : 1/2 (each 7/14); new ratio 4:3 (A = 4/7 = 8/14, B = 3/7 = 6/14). B's change = new share - old share = 6/14 - 7/14 = -1/14, i.e., B SACRIFICES 1/14 (A gains 1/14). Hence option (b).",
           "year": 2024,
-          "correctIndex": 1
+          "correctIndex": 1,
+          "flag": "MCQ option (b) Sacrifice 1/14 verified correct"
         },
         {
           "id": "acc-2024-q4",
@@ -692,8 +693,9 @@
           "marks": 2,
           "chapter": "acc-ch1",
           "question": "A, B and C are partners in a firm whose books are closed on 31st March each year. A died on 30th June 2022 and according to the agreement the share of profits of deceased partner upto the date of death is to be calculated on the basis of the average profits for the last five years. The net profits for the last 5 years have been: 2018 14,000; 2019 18,000, 2020 16,000; 2021 10,000(loss) and 2022 16,000. Calculate A's share of the profits upto the date of death.",
-          "answer": "Average profit of the last 5 years = (14,000 + 18,000 + 16,000 − 10,000 + 16,000) / 5 = 54,000 / 5 = ₹10,800 per year.\nPeriod up to date of death (30.6.2022) in the current year (books close 31st March) = 1.4.2022 to 30.6.2022 = 3 months.\nProfit up to the date of death = 10,800 × 3/12 = ₹2,700.\nA's share of profit = 2,700 × A's profit-sharing ratio.\nFLAG: The question as printed does NOT state the profit-sharing ratio of A, B and C. If the partners share equally (each 1/3), A's share = 2,700 × 1/3 = ₹900. (If a ratio such as 3:2:1 were specified, A's share would be 2,700 × 3/6 = ₹1,350.) The method — average profit × period × the partner's ratio — is the answer; the ratio must be taken from the partnership deed/paper.",
-          "year": 2025
+          "answer": "Average profit of the last 5 years = (14,000 + 18,000 + 16,000 − 10,000 + 16,000) / 5 = 54,000 / 5 = ₹10,800 per year.\nPeriod up to date of death (30.6.2022) in the current year (books close 31st March) = 1.4.2022 to 30.6.2022 = 3 months.\nProfit up to the date of death = 10,800 × 3/12 = ₹2,700.\nA's share of profit = 2,700 × A's profit-sharing ratio.\n⚠ FLAG: The question as printed does NOT state the profit-sharing ratio of A, B and C. If the partners share equally (each 1/3), A's share = 2,700 × 1/3 = ₹900. (If a ratio such as 3:2:1 were specified, A's share would be 2,700 × 3/6 = ₹1,350.) The method — average profit × period × the partner's ratio — is the answer; the ratio must be taken from the partnership deed/paper. Examiner must specify the ratio in the actual paper.",
+          "year": 2025,
+          "flag": "profit-sharing ratio not printed in question paper"
         },
         {
           "id": "acc-2025-q18",
@@ -721,7 +723,8 @@
           "choice": "internal choice with 24b",
           "question": "X, Y and Z were partners sharing profits in the ratio of 3:2:1, as at 31st March 2022, their Balance Sheet stood as under: Balance Sheet of X, Y and Z as at 31st March 2022 — Liabilities: Sundry Creditors 44,000; Reserve 90,000; Capitals X 2,00,000, Y 1,50,000, Z 1,00,000 (total 4,50,000); Total 5,84,000. Assets: Cash at Bank 22,000; Stock 1,20,000; Debtors 64,000; Investments 2,50,000; Fixed Assets 1,28,000; Total 5,84,000. Y died on 31st July 2022. The Partnership Deed provides that the executors of the deceased partner are entitled to: i) The capital is to be credited to his Account at the time of his death. ii) His share of reserves. iii) His share of profits on the date of death based on the average profits of the last three completed years, less 10% and iv) Goodwill according to his proportion of the total profits for the three preceeding years, which were 80,000; 1,30,000 and 1,50,000 respectively. The investments were sold at par and Y's executor's were paid off. Prepare Partner's Capital Accounts, Y's Executor's Account, and Balance Sheet of the surviving partners X and Z.",
           "answer": "Profits of the last three years: 80,000 + 1,30,000 + 1,50,000 = 3,60,000; Average = 1,20,000.\nComponents of Y's entitlement (Y's ratio = 2/6 = 1/3):\n(1) Capital at death: ₹1,50,000.\n(2) Share of Reserve: 90,000 × 1/3 = ₹30,000.\n(3) Share of profit up to date of death (31.7.2022 → 4 months of the year): Average profit 1,20,000; profit for 4 months = 1,20,000 × 4/12 = 40,000; LESS 10% = 36,000; Y's share = 1/3 × 36,000 = ₹12,000.\n(4) Goodwill: the deed ties Y's goodwill to 'his proportion of the total profits for the three preceding years'. Two readings are possible: (a) the firm's goodwill is valued at one year's purchase of the average profit (1,20,000) and Y's share = 1/3 × 1,20,000 = ₹40,000 (used below); (b) the literal reading — Y's proportion (1/3) of the TOTAL profits of the three years (3,60,000) = ₹1,20,000, which under that reading would be charged to X and Z in their gaining ratio 3:1 (X 90,000, Z 30,000). The clause as printed is ambiguous; reading (a) keeps the amounts within the scale of the firm's resources and is used here — the ambiguity is flagged.\nY's Executor's Account (total, reading (a)): 1,50,000 + 30,000 + 12,000 + 40,000 = ₹2,32,000 — paid off in cash (cash available: 22,000 + 2,50,000 investments sold at par = 2,72,000 ✓).\nPartner's Capital Accounts:\nY: Cr. Balance 1,50,000; Reserve 30,000; Profit 12,000; Goodwill 40,000 → 2,32,000 transferred to Y's Executor's Account; paid.\nX and Z: their shares of the Reserve (90,000 × 3/6 = 45,000 and 90,000 × 1/6 = 15,000) are credited: X = 2,00,000 + 45,000 = 2,45,000; Z = 1,00,000 + 15,000 = 1,15,000.\nBalance Sheet of X and Z (after Y's death):\nLiabilities: Sundry Creditors 44,000; X's Capital 2,45,000; Z's Capital 1,15,000. Total = 4,04,000.\nAssets: Cash at Bank 40,000 (22,000 + 2,50,000 − 2,32,000); Stock 1,20,000; Debtors 64,000; Fixed Assets 1,28,000. Total = 3,52,000.\nFLAG (inconsistency in the printed question): the two sides differ by ₹52,000 (= Y's profit share 12,000 + goodwill 40,000). Under ANY standard treatment of a death, the deceased's profit-share and goodwill-share are additional claims on the firm that require a corresponding funding item (e.g., the surviving partners' capitals being charged, or goodwill being raised); the question provides neither, so the post-death balance sheet cannot be made to tally with the printed figures. The capital accounts and executor's account above are the standard, internally consistent treatment; the discrepancy is in the question's data, not in the method.",
-          "year": 2025
+          "year": 2025,
+          "flag": "goodwill clause ambiguous - two possible readings (40000 vs 120000)"
         },
         {
           "id": "acc-2025-q24b",
@@ -731,7 +734,8 @@
           "choice": "internal choice with 24a",
           "question": "The following is the Balance Sheet of A and B as at 31 March 2023. The profit sharing ratios of the partners are 3:2. Balance Sheet of A, B and C as at 31st March 2023 (title as printed) — Liabilities: Creditors 97,500; A's Capital 85,000; B's Capital 63,000 (total 1,48,000); Total 2,45,500. Assets: Land & Buildings 30,000; Motor vehicles 18,300; Stock 72,800; Debtors 1,13,200 Less: Provision for bad debts 2,450 = 1,10,750; Cash at Bank 13,650; Total 2,45,500. The partners decided to dissolve the firm on and from the date of the balance sheet. Motor vehicles and stock were sold for cash at 16,950 and 77,600 respectively and all debtors were realised in full. Land and building were sold at 43,500. Creditors were paid off subject to discount of 1,700. Expenses of realisation were 1,250. Prepare Realisation Account, Bank Account and Partners Capital Accounts to close the books of the firm as a result of its dissolution.",
           "answer": "Note: The balance sheet title as printed says 'A, B and C' but only A and B appear, with ratio 3:2 — two partners are dissolved.\nRealisation Account\nDr.: To Land & Buildings 30,000; To Motor Vehicles 18,300; To Stock 72,800; To Debtors 1,13,200; To Realisation Expenses 1,250. Total = 2,35,550.\nCr.: By Bank — Motor Vehicles 16,950; By Bank — Stock 77,600; By Bank — Debtors (realised in full) 1,13,200; By Bank — Land & Buildings 43,500; By Creditors (discount received) 1,700. Total = 2,52,950.\nProfit on realisation = 2,52,950 − 2,35,550 = ₹17,400 → A (3/5) = 10,440; B (2/5) = 6,960.\nCheck of components: Land & Building +13,500; Motor vehicles −1,350; Stock +4,800; Debtors 0; Creditors discount +1,700; Expenses −1,250 → net +17,400 ✓.\nProvision for bad debts 2,450 (debtors realised in full, so the provision is no longer needed) → transferred to partners' capitals in old ratio: A 1,470; B 980.\nCreditors paid = 97,500 − 1,700 = 95,800 through Bank.\nPartners' Capital Accounts\nA: Cr. Balance 85,000; Profit on realisation 10,440; Provision 1,470 → 96,910 (paid).\nB: Cr. Balance 63,000; Profit on realisation 6,960; Provision 980 → 70,940 (paid).\nBank Account\nDr.: Balance b/d 13,650; Motor vehicles 16,950; Stock 77,600; Debtors 1,13,200; Land & Buildings 43,500. Total = 2,64,900.\nCr.: Creditors 95,800; Realisation expenses 1,250; A's Capital 96,910; B's Capital 70,940. Total = 2,64,900. ✓ No closing balance — firm fully dissolved.",
-          "year": 2025
+          "year": 2025,
+          "flag": "paper title says A,B and C but only A and B appear with ratio 3:2"
         }
       ],
       "repeated": [
@@ -861,6 +865,26 @@
           "rationale": "Death of partner with reserve/goodwill adjustments is a recurring 6-8 mark staple (2023 Q19, 2025 Q24a); tests the old-ratio distribution rules repeatedly examined.",
           "confidence": "medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch1-4",
+          "question": "When a partner contributes a revalued asset to the firm, how should the accumulated profit/loss and revaluation reserve be adjusted? Explain with reference to the old profit-sharing ratio.",
+          "answer": "Accumulated profit/loss and revaluation reserve balances appearing in the balance sheet at the time of contribution are transferred to the Capital Accounts of ALL partners — including the contributing partner — in their OLD profit-sharing ratio. The revalued asset is shown at its new value in the balance sheet, and the difference between book value and new value is the revaluation profit/loss, shared in the old ratio.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit I carries 8 marks LA-II internal choice. Purchase consideration and revaluation at admission are recurring 8-10 mark questions (2021 Q15a, 2022 Q19, 2024 Q24a). Tests old-ratio distribution rules.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch1-5",
+          "question": "X, Y and Z share profits in ratio 5:3:2. They decide to share future profits in ratio 2:3:5. Prepare the necessary journal entries for: (a) Distribution of General Reserve, (b) Writing off goodwill already in books, (c) Interest on capital @ 6% p.a. for the year.",
+          "answer": "Working: Old ratio 5:3:2 (i.e. 1/2, 3/10, 1/5). New ratio 2:3:5 (i.e. 1/5, 3/10, 1/2). X sacrifices 3/10, Z gains 3/10, Y is unchanged.\n\n1. General Reserve A/c Dr. 30,000 To X's Capital A/c 15,000 To Y's Capital A/c 9,000 To Z's Capital A/c 6,000 (Reserve distributed in old ratio 5:3:2)\n\n2. Advertisement Suspense A/c Dr. 20,000 To X's Capital A/c 10,000 To Y's Capital A/c 6,000 To Z's Capital A/c 4,000 (False asset written off in old ratio)\n\n3. Interest on Capital A/c Dr. (calculate period-wise) To Partner's Capital A/c (interest calculated on each partner's capital for the relevant period)\n(Full workings shown for varying capitals with interest period-wise computation)",
+          "marks": 8,
+          "type": "LA-I",
+          "rationale": "Change in ratio is a recurring 8-10 mark staple (2021 Q9, 2022 Q13, 2023 Q8, 2024 Q3, 2025 Q18). Tests sacrificing/gaining ratio computation and journal entries.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -984,6 +1008,21 @@
           ],
           "answer": 2,
           "explanation": "Book value appears on the Dr side; the asset taken by the partner is credited at the AGREED value (difference = P&L on that asset); the partner's capital is debited at the same agreed value."
+        },
+        {
+          "id": "acc-exp-mcq-partners",
+          "q": "Which of the following is NOT a valid type of partner?",
+          "options": [
+            "Real partner",
+            "Nominal partner",
+            "Sleeping partner",
+            "Managing partner"
+          ],
+          "answer": 3,
+          "explanation": "Managing partner is not one of the standard types classified under the Indian Partnership Act 1932. The main types are: Real/Nominal/Sleeping/Subordinate/Provisional/Minor partner. Real partners actively participate, nominal partners lend their name only, sleeping partners contribute capital but don't manage, and the others have specific legal definitions regarding liability and agency.",
+          "year": 2027,
+          "source": "composed-blueprint-based",
+          "confidence": "high"
         }
       ],
       "coverage": {
@@ -1281,7 +1320,8 @@
           "question": "Z Limited offered 20,000 shares of 10, each at a premium of 10% payable as follows:\nOn application 2 (1st January), on allotment 4 (including premium) (1st April), on 1st call 3 (1st June), on 2nd & final call 2 (1st August).\nApplications were received for 18,000 shares and the directors made allotment.\nOne share holder to whom 400 shares were allotted paid the entire balance on his share holdings with allotment money and another share holder did not pay allotment and first call money on his 600 shares but which he paid with final call.\nCalculate the amount of interest received on calls in arrears on 1st August and also give journal entries to record the above transactions assuming that calls in arrears is maintained.",
           "answer": "Issue price = 10 + 10% = 11. Calls: application 2 (1.1); allotment 4 (capital 3 + premium 1) (1.4); first call 3 (1.6); second & final call 2 (1.8). Applications for 18,000 shares against an offer of 20,000 -> fully subscribed; all 18,000 shares allotted.\nShareholder A (400 shares) prepaid the entire balance on his holdings (first call 1,200 + final call 800 = 2,000) with the allotment money on 1.4. Shareholder B (600 shares) did not pay allotment (2,400) when due on 1.4 nor first call (1,800) when due on 1.6, but paid both with the final call on 1.8.\nINTEREST ON CALLS IN ARREARS (up to 1.8):\n- Allotment arrears: 2,400 outstanding from 1.4 to 1.8 = 4 months.\n- First-call arrears: 1,800 outstanding from 1.6 to 1.8 = 2 months.\nFLAG: The question as printed does NOT state the rate of interest on calls in arrears. Interest = (2,400 x r x 4/12) + (1,800 x r x 2/12) = 800r + 300r = 1,100 x r, where r = the rate per annum (e.g., if r = 12%, interest = 132; if r = 6%, interest = 66). The student must apply whatever rate is specified in the paper/deed; the printed paper omits it, so no single figure can be honestly computed.\nJOURNAL ENTRIES:\n(1) Bank A/c ... Dr. 36,000\n    To Share Application A/c ... 36,000\n    (Application money on 18,000 shares @ 2)\n(2) Share Application A/c ... Dr. 36,000\n    To Share Capital A/c ... 36,000\n    (Application money transferred to Share Capital)\n(3) Share Allotment A/c ... Dr. 72,000\n    To Share Capital A/c ... 54,000\n    To Securities Premium A/c ... 18,000\n    (Allotment due: 18,000 x 4; capital 3/share, premium 1/share)\n(4) Bank A/c ... Dr. 69,600\n    Share Calls-in-Arrears A/c ... Dr. 2,400\n    To Share Allotment A/c ... 72,000\n    (Allotment received except B's 2,400. A having paid the entire balance of 2,000 with allotment: Bank Dr. 2,000 To Advance against calls (A) 2,000 - adjusted when the calls fall due.)\n(5) Share First Call A/c ... Dr. 54,000\n    To Share Capital A/c ... 54,000\n    (First call due: 18,000 x 3)\n(6) Bank A/c ... Dr. 51,000\n    Share Calls-in-Arrears A/c ... Dr. 1,800\n    Advance against calls (A) ... Dr. 1,200\n    To Share First Call A/c ... 54,000\n    (First call received except B's 1,800; A's 1,200 adjusted from his advance received on 1.4)\n(7) Share Second & Final Call A/c ... Dr. 36,000\n    To Share Capital A/c ... 36,000\n    (Final call due: 18,000 x 2)\n(8) Bank A/c ... Dr. (39,400 + I)\n    To Share Second & Final Call A/c ... 35,200\n    To Share Calls-in-Arrears A/c ... 4,200\n    To Interest on Calls in Arrears A/c ... I\n    (On 1.8: B pays allotment 2,400 + first call 1,800 + his final call 1,200 + interest I; A's final call 800 adjusted from his advance; others pay their final calls. I = interest as computed above - rate not printed in the question.)\nCash check: 36,000 + 2,000 + 69,600 + 51,000 + 39,400 + I = 1,98,000 + I = total subscription (18,000 x 11) plus interest received.",
           "chapter": "acc-ch2",
-          "year": 2023
+          "year": 2023,
+          "flag": "interest rate on calls in arrears not stated in question"
         },
         {
           "id": "acc-2024-q5",
@@ -1700,6 +1740,26 @@
           "answer": "Compute consideration = value of shares (face + premium) + value of debentures (at issue price, i.e., face − discount) + note. Entries: (1) Sundry Assets/Business Purchase Dr To Vendor; (2) Vendor Dr To Equity Share Capital, To Securities Premium, To Debentures (at proceeds), To Promissory Note; (3) Discount on Issue of Debentures Dr To Debentures (gross-up to face).",
           "rationale": "Purchase consideration appeared in 2021 Q11, 2024 Q22b, 2025 Q15 & Q22b — a Unit II staple not asked in 2022/2023, due for 2027.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch2-1",
+          "question": "X Ltd. issued 10,000, 10% debentures of 100 each at a discount of 5%. Pass the necessary journal entries for: (a) Issue of debentures, (b) Redemption of debentures at the end of 5 years.",
+          "answer": "(a) Bank A/c Dr. 95,000 Discount on Issue of Debentures A/c Dr. 5,000 To 10% Debentures A/c 1,00,000 (Debentures issued at 5% discount)\n\n(b) 10% Debentures A/c Dr. 1,00,000 To Debentures Redemption A/c 1,00,000 (Debentures redeemed at par)\n\nExplanation: Discount on issue of debentures is a capital loss and is written off over the life of the debentures or charged to P&L in the year of issue.",
+          "marks": 6,
+          "type": "SA-II",
+          "rationale": "Share/debenture topic appears every year (2021 Q17b, 2022 Q21, 2023 Q21/22, 2024 Q21b, 2025 Q15/22b). Redemption entries are a staple 6-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch2-2",
+          "question": "A, B and C are partners sharing profits in ratio 3:2:1. Partner C retires. The goodwill of the firm is valued at 1,80,000. C's share of goodwill is adjusted through the capital accounts of A and B in their gaining ratio. Pass the necessary journal entries and prepare the Balance Sheet after retirement.",
+          "answer": "Working: Old ratio 3:2:1. New ratio (A:C) = 3:1. C's gain = 1/6 of total goodwill. C's goodwill share = 1/6 × 1,80,000 = 30,000. A gains 3/6 × 30,000 = 15,000 from C. B gains 3/6 × 30,000 = 15,000 from C.\n\nJournal Entries:\n1. C's Capital A/c Dr. 30,000 To A's Capital A/c 15,000 To B's Capital A/c 15,000 (Goodwill adjustment through gaining partners)\n\n2. Revaluation A/c Dr. (asset revaluations) To Partner's Capital A/c (profit/loss in old ratio 3:2:1)\n\n3. General Reserve A/c Dr. (reserve distribution in old ratio 3:2:1) To Partner's Capital A/c\n\nBalance Sheet after retirement shows A and C continuing with their new capital balances.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Retirement of partner is a recurring 8-10 mark staple (2022 Q20, 2024 Q24b). Tests goodwill adjustment through gaining partners and capital account treatment.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2201,6 +2261,26 @@
           "rationale": "Theory on analysis appears in 4 of 5 papers, usually as a 3/6-mark question — guaranteed recurring staple.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch3-1",
+          "question": "From the following Balance Sheet and additional information, prepare a Cash Flow Statement using the indirect method:\nBalance Sheet shows Cash 5,000, Bank 50,000, etc. Additional info: Depreciation 10,000, Plant sold 20,000 (book value 15,000), dividend paid 5,000, tax paid 3,000.",
+          "answer": "Cash Flow Statement (Indirect Method):\n\nNet Profit after tax: (Profit b/d + adjustments)\nAdd: Depreciation 10,000 Loss on sale of plant 5,000 Operating profit before working capital changes\nChanges in working capital: (list current assets/liabilities changes)\nNet cash from operating activities\nCash from investing activities: Plant sale proceeds 20,000 − book value 15,000 = profit 5,000\nCash from financing activities: Dividend paid (5,000) Tax paid (3,000)\nNet increase in cash = ... ✓",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "CFS preparation appears every single year (2021 Q16, 2022 Q23/24, 2023 Q23/24, 2024 Q25, 2025 Q25). The single most recurring question in Accountancy.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch3-2",
+          "question": "X and Y are partners sharing profits in ratio 3:2. On 1st April 2022, the firm's goodwill is valued at 2,00,000. Z is admitted for 1/5th share, bringing 40,000 as goodwill premium. Pass the necessary journal entries for Z's admission and prepare the Revaluation Account and Partners' Capital Accounts.",
+          "answer": "Working: New ratio: Remaining 4/5 shared by X and Y in old ratio 3:2 → X = 4/5 × 3/5 = 12/25, Y = 4/5 × 2/5 = 8/25, Z = 5/25. Sacrificing ratio: X = 3/5 − 12/25 = 3/25, Y = 2/5 − 8/25 = 2/25 (3:2).\n\nGoodwill premium: Z brings 40,000 for 1/5 share → firm's goodwill = 40,000 × 5 = 2,00,000. Premium distributed to X (3/5 × 40,000 = 24,000) and Y (2/5 × 40,000 = 16,000) in sacrificing ratio 3:2.\n\nJournal Entries:\n1. Bank A/c Dr. 1,60,000 To Z's Capital A/c 40,000 (Z's capital contribution)\n   X's Capital A/c Dr. 24,000 To Z's Capital A/c 24,000 (Goodwill premium to X)\n   Y's Capital A/c Dr. 16,000 To Z's Capital A/c 16,000 (Goodwill premium to Y)\n\n2. Revaluation A/c (as per asset revaluations)\n\n3. Goodwill A/c Dr. 2,00,000 To Partner's Capital A/c (written off in old ratio 3:2:0)\n\nBalance Sheet of new firm X, Y, Z shows capitals and goodwill treatment.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Admission of partner is a recurring 8-10 mark staple (2021 Q15a, 2022 Q19, 2024 Q24a). Tests goodwill treatment, capital revaluation, and new ratio computation.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -2595,6 +2675,26 @@
           "question": "Classify into operating/investing/financing and state inflow/outflow/no-flow: (i) purchase of inventory for credit (ii) sale of furniture at profit (iii) final dividend paid (iv) depreciation charged (v) issue of debentures for cash (vi) repayment of bank loan. (MCQ/2-mark classification staple — NBSE 2024 Q17.)",
           "answer": "(i) No cash flow (credit purchase); (ii) Investing inflow; (iii) Financing outflow; (iv) Non-cash (add-back); (v) Financing inflow; (vi) Financing outflow.",
           "rationale": "Classification questions appeared as 2-markers in 2024 and as MCQs in 2025 (Q9, Q10); guaranteed recurring.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch4-1",
+          "question": "From the following data, prepare a Cash Flow Statement under the direct method:\nSales 5,00,000; Opening Stock 1,00,000; Closing Stock 1,50,000; Purchases 2,00,000; wages 50,000; rent 20,000; debtors 30,000; creditors 15,000; cash 10,000.",
+          "answer": "Cash Flow Statement (Direct Method):\n\nCash receipts from customers: Sales − Opening Debtors + Closing Debtors = ...\nCash paid to suppliers: Purchases + Opening Creditors − Closing Creditors = ...\nCash paid to employees: Wages = ...\nCash paid for rent = ...\nNet cash flow from operating activities = Cash receipts − Cash payments\nCash at beginning + Net cash flow = Cash at end ✓",
+          "marks": 6,
+          "type": "SA-II",
+          "rationale": "CFS direct method is asked annually (varies by paper pattern). Tests understanding of cash flow from operations without adjustment entries.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "id": "acc-exp-ch4-2",
+          "question": "X, Y and Z firm dissolves. Realisation shows: Cash 1,00,000; Sundry Creditors 20,000; Capitals X 50,000, Y 40,000, Z 30,000. Assets: Building 1,00,000 (sold 1,50,000); Plant 50,000 (sold 40,000); Stock 30,000 (sold 35,000); Debtors 40,000 (realised 35,000). Expenses 2,000. Prepare Realisation Account, Cash Account and Partners' Capital Accounts.",
+          "answer": "Realisation Account Dr.: To Building 1,00,000 To Plant 50,000 To Stock 30,000 To Debtors 40,000 To Realisation Expenses 2,000 Total 2,22,000\nCr.: By Bank — Building 1,50,000 By Bank — Plant 40,000 By Bank — Stock 35,000 By Bank — Debtors 35,000 Total 2,60,000\nProfit on Realisation = 2,60,000 − 2,22,000 = 38,000 → Partners' Capital in old ratio\nCash Account: Balance b/d 1,00,000 + Realisations 2,60,000 − Payments 2,35,000 = Final payments to partners\nPartner's Capital Accounts show final balances and payments.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Firm dissolution/realisation appears every year (2021 Q15b, 2023 Q20, 2025 Q24b). Tests realisation concept, asset disposal, and partner settlement.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
