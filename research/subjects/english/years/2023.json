@@ -1,0 +1,464 @@
+{
+ "year": 2023,
+ "source": "official",
+ "sourceFile": "research/extracted/pyq-2023-hsslc-compiled.txt (English section, lines 1-262)",
+ "paperNote": "Full marks: 80, 14 questions, 6 printed pages.",
+ "questions": [
+  {
+   "id": "eng-2023-q1a",
+   "year": 2023,
+   "qno": "1(a)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch1",
+   "question": "Jean-Victor developed an admiration for Hardimont. Why?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Jean-Victor came to admire Hardimont, the chair mender, because the master showed him a kind of humanity he had rarely met: instead of treating the boy as a servant or a burden, Hardimont took an interest in him, taught him his trade and, on learning of Jean-Victor's past life, promised to help him (see 2025 Q2(a)). In a world that had been hard to him, Hardimont's fairness, skill and quiet generosity won the boy's lasting admiration — Hardimont became the model of the honest, self-respecting craftsman, and the reason Jean-Victor grew up valuing work, honour and loyalty above rank.",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2023-q1b",
+   "year": 2023,
+   "qno": "1(b)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch3",
+   "question": "Which experiences transformed the life of Ellen Johnson Sirleaf?",
+   "answer": "Several experiences transformed Ellen Johnson Sirleaf's life (as related in 'A Voice for Freedom'): her education — leaving Liberia to study in the United States, returning to serve as Liberia's Minister of Finance; the brutal military coup of 1980 that overthrew President Tolbert and whose violence and corruption she witnessed at first hand; her years in opposition — house arrest, a sentence of imprisonment for sedition after openly criticising the Doe regime, and eventual exile; the devastations of Liberia's two civil wars, in which women were raped, widowed and displaced; and finally her own election, in 2005, as the first democratically elected woman president in Africa, followed by the Nobel Peace Prize in 2011. Each experience — privilege, persecution, war and victory — hardened her conviction that freedom must be spoken for, above all by women, who have suffered most from oppression yet possess the greatest power to heal nations.",
+   "confidence": "medium — verified biographical facts (Sirleaf: Finance Minister 1979-80; imprisoned for sedition 1985; exile; first woman president of Africa 2006; Nobel Peace Prize 2011 — Wikipedia); the chapter's exact selection to be verified"
+  },
+  {
+   "id": "eng-2023-q1c",
+   "year": 2023,
+   "qno": "1(c)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch5",
+   "question": "Describe Susan's experience of learning to drive the motorbike.",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Susan's experience of learning to drive the motorbike was a hard-won education in courage. At first the machine seemed monstrous and the task impossible: she was frightened, she fell, and the watching neighbours laughed, certain that 'the girl' would fail. But Susan was stubborn in the best sense — remembering her grandmother's teaching about patience and repeated effort, she got up after every fall, practised patiently, and slowly her fear turned into skill and her skill into confidence. By the time she could ride cleanly and steadily, the experience had changed her: she had learned that obstacles are conquered only by trying, and that self-belief is built deed by deed. Mastery of the motorbike became the proof of her new self-image — the girl who would become known to everyone as 'Sunshine girl'.",
+   "confidence": "low-medium — flagged for human review"
+  },
+  {
+   "id": "eng-2023-q1d",
+   "year": 2023,
+   "qno": "1(d)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch7",
+   "question": "What punishment was pronounced by Red Chief for Bill and Sam?",
+   "answer": "Red Chief pronounced capital punishments on his captives in his game of Indian captivity: Bill, as 'Old Hank, the Trapper', was sentenced 'to be scalped at daybreak' — and the sentence was executed in earnest at dawn, with the boy sitting on Bill's chest, one hand twined in Bill's hair, 'industriously and realistically' trying to take his scalp with the bacon's sharp case-knife. Sam, as 'Snake-eye, the Spy', was condemned 'to be broiled at the stake at the rising of the sun', which Bill later tauntingly reminds him of: 'You was to be burned at sunrise, and you was afraid he'd do it.'",
+   "sourceText": "verified against O. Henry, 'The Ransom of Red Chief' (Project Gutenberg, Whirligigs)"
+  },
+  {
+   "id": "eng-2023-q1e",
+   "year": 2023,
+   "qno": "1(e)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch8",
+   "question": "What is neuro- leadership?",
+   "answer": "Neuro-leadership, as explained in 'Self Measure in the Making of Brilliant Leaders', is the application of findings from neuroscience — the study of how the brain works — to the practice of leadership. It means understanding the social brain: how people's minds respond to threat and trust, to fairness and recognition, and how a leader's own emotions and behaviour literally shape the brain chemistry of those who follow him. A neuro-leader therefore communicates in ways that calm fear and engage motivation, builds psychological safety, manages stress in oneself and others, and aligns teams emotionally as well as intellectually — leadership grounded not in intuition alone but in knowledge of the human brain.",
+   "confidence": "medium — standard definition of neuroleadership; exact wording to be verified against the lesson"
+  },
+  {
+   "id": "eng-2023-q1f",
+   "year": 2023,
+   "qno": "1(f)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch8",
+   "question": "What type of leaders does our modern complex society call for?",
+   "answer": "Our modern, fast-changing and complex society calls for a leader who possesses the qualities listed in the lesson: one who can collaborate with others rather than dominate; who is humble enough to accept feedback and criticism; who is decisive in action; and who is analytical in approach — able to process information, weigh evidence and solve problems. Such a leader combines emotional intelligence with vision: self-aware, empathetic, adaptable and ethical. The commanding, one-man 'great man' of the past gives way, the chapter argues, to the facilitator who draws intelligence out of teams — the 'self-measured' leader produced by the development of EQ."
+  },
+  {
+   "id": "eng-2023-q2a",
+   "year": 2023,
+   "qno": "2(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch3",
+   "question": "According to Sirleaf, what are the challenges women still face in many parts of the world?",
+   "answer": "According to Sirleaf, the challenges women still face in many parts of the world are both deep-rooted and worldwide. In the family and society, women are denied equal education, equal pay and equal opportunity; their voices are excluded from the councils — political and traditional — where decisions about their lives are made; and their bodies are treated as instruments of violence, as the wars of Liberia, Sierra Leone and elsewhere showed in rape campaigns that were used as weapons of war. In economy, women — who grow much of the food and perform much of the informal work — remain the poorest of the poor, with least access to land, credit and technology. In politics, women hold a tiny fraction of leadership posts, though Sirleaf herself has proved that Africa can and does elect women presidents. And even where laws change, attitudes change slowly: custom and discrimination survive on paper-free but powerful. Yet Sirleaf's answer to every challenge is the same — women themselves must organise, speak and vote; the 'voice for freedom' must be raised by the very people it serves, for, as the Liberian women's movement demonstrated, no peace endures that excludes the mothers of the nation.",
+   "confidence": "medium — thematically faithful to Sirleaf's public positions; exact lesson content to be verified"
+  },
+  {
+   "id": "eng-2023-q2b",
+   "year": 2023,
+   "qno": "2(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch7",
+   "question": "Write the character sketch of Red Chief. (repeated theme — see 2021 Q2(a))",
+   "answer": "The Red Chief — Johnny Dorset, ten-year-old only son of the respectable 'mortgage fancier' Ebenezer Dorset — is the comic engine of O. Henry's story. Outwardly he is a formidable little savage: hair 'the colour of the cover of the magazine you buy at the news-stand when you want to catch a train', bas-relief freckles, a buzzard tail-feather stuck in his red hair, and a vocabulary of war-whoops, scalping parties and burning at the stake. He christens himself 'Red Chief, the terror of the plains', calls Sam 'Snake-eye, the Spy' and pronounces death-sentences — Bill as 'Old Hank, the Trapper' to be scalped at daybreak, Sam to be broiled at the stake. He is ferocious in play: kicks, bites, hurls rocks ('a sling... an egg-sized niggerhead rock' that catches Bill behind the ear), puts a red-hot boiled potato down Bill's back, and keeps the whole camp awake for hours with 'Hist! pard' in their ears.\n\nBeneath the paint and bravado, however, he is simply a lonely, boisterous child. He hates school ('I hate to go to school... I don't have any fun at home'), confounds his captives with a torrent of childish questions ('Do oxen make any noise? Why are oranges round?'), and begs not to be taken back. When Bill finally drags him home, he raises 'a howl like a calliope' and clings to Bill's leg 'as tight as a leech'. The story's supreme irony is that his 'savagery' is so unbearable that his own father counter-offers two hundred and fifty dollars to take him back — the kidnappers end up paying for the privilege of releasing their victim, while the pursued boy refuses to be rescued. O. Henry thus sketches, with inimitable irony, a child so tireless and so unhomelike that even professional criminals pray to be rid of him; the Red Chief is at once tyrant, tomboy and victim of his own boundless energy — and a satirist's comment on the impossibility of managing modern children.",
+   "sourceText": "verified against the original story"
+  },
+  {
+   "id": "eng-2023-q2c",
+   "year": 2023,
+   "qno": "2(c)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch1",
+   "question": "'A Piece of Bread' is the story of the bond between a duke and a soldier. Justify the title.",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] The title 'A Piece of Bread' is exactly appropriate, because the humble piece of bread is the instrument by which the whole bond between the Duke and the soldier Jean-Victor is created, tested and sealed. Bread, in the story, stands for life itself: what the Duke throws carelessly into the mud is, for the hungry poor, existence. The Duke's contemptuous waste exposes the moral gulf between the aristocrat and the common people, while the soldier — a man who has himself known hunger, who has served as an apprentice to Hardimont the chair mender and who remembers his childhood days — understands bread's true worth. Later, when fate places the Duke in the soldier's power, the bread-memory teaches Jean-Victor what mercy means, and his act of volunteering in place of the Duke becomes the bread of charity returned: the poor man feeding the man who spurned the poor. The title therefore works on every level of the story — as a literal object, as a symbol of class contempt and human solidarity, and as a measure of the transformation both men undergo. A title so small contains the whole morality of the story: that one piece of bread, given or withheld, decides whether men become brothers or strangers.",
+   "confidence": "low-medium — flagged for human review"
+  },
+  {
+   "id": "eng-2023-q3a",
+   "year": 2023,
+   "qno": "3(I)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "Read the lines: \"Let me not to the marriage of true minds / Admit impediments. Love is not love / Which alters when it alteration finds,\" — What is meant by the 'marriage of true minds'?",
+   "passage": "Let me not to the marriage of true minds\nAdmit impediments.\nLove is not love\nWhich alters when it alteration finds,",
+   "answer": "The 'marriage of true minds' means a union of two souls whose love is spiritual and intellectual — a match of true minds that admits no obstacle ('impediment'). The phrase echoes the wedding liturgy ('let me not... admit impediments'), but Shakespeare's marriage is between minds, not social ranks: true love joins kindred spirits and is therefore indestructible."
+  },
+  {
+   "id": "eng-2023-q3b",
+   "year": 2023,
+   "qno": "3(I)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "Why is the poet not ready to admit any kind of hindrance in love?",
+   "passage": "Let me not to the marriage of true minds\nAdmit impediments.\nLove is not love\nWhich alters when it alteration finds,",
+   "answer": "Because, in the poet's definition, love that admits hindrances is not love at all: anything that can be broken by distance, change or calamity was never constant. Since true love is 'an ever-fixed mark' that 'looks on tempests and is never shaken', the poet refuses to admit any impediment — love must be absolute, or it is nothing."
+  },
+  {
+   "id": "eng-2023-q3c",
+   "year": 2023,
+   "qno": "3(I)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "When is love not love?",
+   "passage": "Let me not to the marriage of true minds\nAdmit impediments.\nLove is not love\nWhich alters when it alteration finds,",
+   "answer": "Love is not love when it 'alters when it alteration finds' — i.e., when it changes in response to change: when it fades with beauty, fails with adversity, or 'bends with the remover to remove'. Fickleness dissolves love into something else; what changes was never love."
+  },
+  {
+   "id": "eng-2023-q3d",
+   "year": 2023,
+   "qno": "3(II)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "Read the lines: \"I am not yet born; provide me / With water to dandle me, grass to grow for me, trees to talk to me, sky to sing to me, birds and a white light in the back of my mind to guide me.\" — What does the unborn child want?",
+   "passage": "I am not yet born; provide me\nWith water to dandle me, grass to grow for me, trees to talk to me, sky to sing to me, birds and a white light in the back of my mind to guide me.",
+   "answer": "The unborn child wants the nourishment and companionship of nature — water to be dandled in, grass to grow for, trees to talk to, sky to sing to, and birds — together with 'a white light in the back of my mind' to guide it. It asks, in short, for a world of natural beauty and a guiding light of purity and hope before it is born."
+  },
+  {
+   "id": "eng-2023-q3e",
+   "year": 2023,
+   "qno": "3(II)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "Is the speaker a lover of nature?",
+   "passage": "I am not yet born; provide me\nWith water to dandle me, grass to grow for me, trees to talk to me, sky to sing to me, birds and a white light in the back of my mind to guide me.",
+   "answer": "Yes. The speaker longs for water, grass, trees, sky, birds and a white light — nature personified as friend and mother. The very list of his petitions proves that he is a lover of nature, and that he fears a world that would deny him this fellowship."
+  },
+  {
+   "id": "eng-2023-q3f",
+   "year": 2023,
+   "qno": "3(II)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "What does the poet refer to as 'a white light'?",
+   "passage": "I am not yet born; provide me\nWith water to dandle me, grass to grow for me, trees to talk to me, sky to sing to me, birds and a white light in the back of my mind to guide me.",
+   "answer": "'A white light in the back of my mind' is the poet's symbol of purity, hope and guiding conscience — an inner light of innocence and truth that will direct the child through the darkness, hatred and violence of the world into which he is about to be born."
+  },
+  {
+   "id": "eng-2023-q3g",
+   "year": 2023,
+   "qno": "3(III)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "Read the lines: \"Ah! As the heart grows older / It will come to such sights colder / By and by, nor spare a sigh / Though worlds of wanwood leafmeal lie; / And yet you will weep and know why. / Now no matter, child, the name / Sorrow's springs are the same.\" — What is the narrator assuring the child?",
+   "passage": "Ah! As the heart grows older\nIt will come to such sights colder\nBy and by, nor spare a sigh\nThough worlds of wanwood leafmeal lie;\nAnd yet you will weep and know why.\nNow no matter, child, the name\nSorrow's springs are the same.",
+   "answer": "The narrator assures the child that as she grows older she will grow accustomed to sights like autumn's desolation — she will 'come to such sights colder' and not spare a sigh even over 'worlds of wanwood leafmeal' — yet, strangely, she will still weep, and will 'weep and know why': the source of sorrow will become understood even when it ceases to shock. In the meantime, 'sorrow's springs are the same' — the wellspring of grief in the child's heart is the same ancient spring that has flowed since the fall of man."
+  },
+  {
+   "id": "eng-2023-q3h",
+   "year": 2023,
+   "qno": "3(III)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "Why will the child be 'colder' and 'not spare a sigh'?",
+   "passage": "Ah! As the heart grows older\nIt will come to such sights colder\nBy and by, nor spare a sigh\nThough worlds of wanwood leafmeal lie;\nAnd yet you will weep and know why.\nNow no matter, child, the name\nSorrow's springs are the same.",
+   "answer": "Because with age comes familiarity: the grown heart, having seen decay and death many times, becomes inured to them and no longer wastes sighs on the falling leaves. The 'coldness' is the numbing habituation of maturity — yet the narrator promises that even then the child will weep, because she will finally understand the deeper meaning of her tears."
+  },
+  {
+   "id": "eng-2023-q3i",
+   "year": 2023,
+   "qno": "3(III)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "What according to the narrator is sorrow's springs?",
+   "passage": "Ah! As the heart grows older\nIt will come to such sights colder\nBy and by, nor spare a sigh\nThough worlds of wanwood leafmeal lie;\nAnd yet you will weep and know why.\nNow no matter, child, the name\nSorrow's springs are the same.",
+   "answer": "'Sorrow's springs' are the origins — the single ancient fountain — of all human grief: the fall of man in Eden, with its inherited blight of death and decay. Whatever name we give our sorrows, the spring from which they rise is the same for every human heart."
+  },
+  {
+   "id": "eng-2023-q3j",
+   "year": 2023,
+   "qno": "3(IV)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "Read the lines: \"Plunged in the battery-smoke / Right thro' the line they broke; / Cossack and Russian / Reel'd from the sabre-stroke / Shatter'd and sunder'd. / Then they rode back, but not / Not the six hundred.\" — What does 'battery-smoke' refer to here?",
+   "passage": "Plunged in the battery-smoke\nRight thro' the line they broke;\nCossack and Russian\nReel'd from the sabre-stroke\nShatter'd and sunder'd.\nThen they rode back, but not\nNot the six hundred.",
+   "answer": "'Battery-smoke' refers to the smoke of the enemy's guns (the artillery battery) — the thick, powder-filled haze of battlefield in which the Light Brigade plunges as they break right through the enemy line."
+  },
+  {
+   "id": "eng-2023-q3k",
+   "year": 2023,
+   "qno": "3(IV)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "Who rode back and why not the whole Brigade of the six hundred?",
+   "passage": "Plunged in the battery-smoke\nRight thro' the line they broke;\nCossack and Russian\nReel'd from the sabre-stroke\nShatter'd and sunder'd.\nThen they rode back, but not\nNot the six hundred.",
+   "answer": "Some of the six hundred — 'those who rode back' — returned from the charge; but not the whole Brigade, 'Not the six hundred', because the overwhelming cannonade, sabre-strokes and musketry from every side had killed or disabled the rest. They rode forward knowing the odds; very few came back alive."
+  },
+  {
+   "id": "eng-2023-q3l",
+   "year": 2023,
+   "qno": "3(IV)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "Identify the poetic device used in lines 4 and 5. (Reel'd from the sabre-stroke / Shatter'd and sunder'd.)",
+   "passage": "Plunged in the battery-smoke\nRight thro' the line they broke;\nCossack and Russian\nReel'd from the sabre-stroke\nShatter'd and sunder'd.\nThen they rode back, but not\nNot the six hundred.",
+   "answer": "Alliteration and rhyme: the repeated hard 's' sound in 'sabre-stroke', 'Shatter'd' and 'sunder'd' (sibilance/alliteration), together with the rhyming couplet 'stroke/sunder'd'-style assonance-rhyme, imitate the hissing stroke of sabres; 'Shatter'd and sunder'd' also uses the doubling (epitheton/pleonasm) of broken words to echo the shattered enemy."
+  },
+  {
+   "id": "eng-2023-q4a",
+   "year": 2023,
+   "qno": "4(a)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch4",
+   "question": "What message does the poem 'Prayer before Birth' convey to the readers?",
+   "answer": "Louis MacNeice's 'Prayer Before Birth' conveys a grave message about the conditions of human existence and the responsibility each of us carries. Written in the voice of an unborn child praying to God before it is born, the poem first asks for the gifts that make a human being: 'I am not yet born; O fill me / With strength against those who would freeze my humanity'; to be given 'the strength to resist / The dragoonings of a lethal automaton... to be a cog in a machine'. It asks for water, grass, trees, sky, birds and 'a white light' — the simplicity and purity of nature — and against the 'hate' that will be taught it: 'the hate that is not in me... the hate that I will learn'. The child foresees the world's cruelties — old men lecturing, bureaucrats hectoring, lovers laughing, the beggar refusing its gift, its own children cursing it — and prays 'forgive me / For the sins that in me the world shall commit'. The message is threefold. (1) Evil is not innate but learned: the child asks forgiveness in advance 'for the sins that in me the world shall commit' — we are born good, and society manufactures our monsters; therefore societies, ideologies and generations are responsible for the violence they pass on. (2) Human dignity must be defended continuously: the prayer for strength against becoming 'a lethal automaton' or 'a cog in a machine' is a warning against allowing any system — totalitarian, mechanical, dehumanising — to extinguish conscience and individuality. (3) Love and solidarity are the only answer: the poem closes with the child's plea to be given 'a white light' and the affirmation that despite everything, 'I will be of those men who have loved and suffered... and I will be of them who have not turned away'. In an age of two world wars and rising fascism, MacNeice's poem speaks to every generation: before birth, before violence, before hatred — choose love; and recognise that the sin you fear in the child is the sin your world is already committing."
+  },
+  {
+   "id": "eng-2023-q4b",
+   "year": 2023,
+   "qno": "4(b)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch2",
+   "question": "How has the poet described love with reference to the concept of time in the poem, 'Let Me Not to the Marriage of True Minds'? (alternative)",
+   "answer": "In Sonnet 116 Shakespeare sets true love against time and defines it by its triumph over both. Love, he says, 'is an ever-fixed mark, / That looks on tempests and is never shaken' — a being outside the reach of change; and, most explicitly, 'It is the star to every wandering bark, / Whose worth's unknown although his height be taken' — a fixed point in a moving heavens. The sonnet's central definition is temporal: love 'alters not when it alteration finds, / Or bends with the remover to remove: / O no! it is an ever-fixed mark... / That looks on tempests and is never shaken'. Love therefore 'is the star' that every changing thing measures itself by, but which itself never changes. The poet insists that love is not subject to time's corroding power: 'an ever-fixed marking... that e'en to the edge of all cases' — love's 'edge' is eternity — 'the marriage of true minds' admits no impediment, no lapse of years, no removal of the beloved. Where all earthly things 'alter' — beauty fades, youth departs, constancy is tried — love alone stands outside the process: 'the ever-fixèd mark' against 'the remover'. Finally the poet stakes the whole of time on this claim: 'If this be error and upon me prov'd, / I never writ, nor no man ever lov'd' — meaning that unless love is timeless and unchangeable, neither his writing nor his life's experience has any meaning. Thus Shakespeare's love is not a feeling that time erodes but a principle that time itself cannot touch: it was, it is, and it shall be — 'the marriage of true minds' written against the clock."
+  },
+  {
+   "id": "eng-2023-q5a",
+   "year": 2023,
+   "qno": "5(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch10",
+   "question": "Read the lines: \"I came to bury Caesar, not to praise him. / The evil that men do lives after them, / The good is oft interred with the bones; / So let it be with Caesar. The noble Brutus. / Hath told you Caesar was ambitious;\" — Who is the speaker?",
+   "passage": "I came to bury Caesar, not to praise him.\nThe evil that men do lives after them,\nThe good is oft interred with the bones;\nSo let it be with Caesar. The noble Brutus.\nHath told you Caesar was ambitious;",
+   "answer": "The speaker is Mark Antony, addressing the Roman citizens gathered in the Forum to speak at Caesar's funeral — and, as the famous inversion shows, he has come precisely to praise him."
+  },
+  {
+   "id": "eng-2023-q5b",
+   "year": 2023,
+   "qno": "5(b)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "Who is Brutus and why does the speaker call him noble?",
+   "passage": "I came to bury Caesar, not to praise him.\nThe evil that men do lives after them,\nThe good is oft interred with the bones;\nSo let it be with Caesar. The noble Brutus.\nHath told you Caesar was ambitious;",
+   "answer": "Brutus is one of the conspirators who assassinated Caesar, and the leader whose honour the Romans most admire. Antony calls him 'the noble Brutus' with heavy irony — openly praising him to the crowd while actually questioning his motives; each repetition of 'honourable Brutus' in the speech turns the phrase into its opposite and planting the seed of doubt in the citizens' minds."
+  },
+  {
+   "id": "eng-2023-q5c",
+   "year": 2023,
+   "qno": "5(c)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "Does the speaker really believe that Caesar was ambitious? Give evidence.",
+   "passage": "I came to bury Caesar, not to praise him.\nThe evil that men do lives after them,\nThe good is oft interred with the bones;\nSo let it be with Caesar. The noble Brutus.\nHath told you Caesar was ambitious;",
+   "answer": "No. Antony's entire speech is a demonstration that Caesar was not ambitious: he wept when the poor cried ('When that the poor have cried, Caesar hath wept; / Ambition should be made of sterner stuff'), and he thrice refused the kingly crown offered him on the Lupercal ('Which he did thrice refuse: was this ambition?'). Antony's repeated, ironic refrain — 'Brutus is an honourable man... so are you all... good men of Rome' — and his final appeal to the citizens' own love of Caesar prove that he believes the charge of ambition false and is using it only to turn the mob against the conspirators."
+  },
+  {
+   "id": "eng-2023-q5d",
+   "year": 2023,
+   "qno": "5(d)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch10",
+   "question": "Antony uses Caesar's will to turn his audience completely in his favour and against the injustice of the assassination. Write a short note on this incident. (alternative)",
+   "answer": "The reading of Caesar's will is the turning point of the third scene of Julius Caesar Act III and of the whole play — the moment when Antony's art transforms a mournful crowd into a rioting mob.\n\nAntony first announces the will with simulated reluctance: 'Let but the commons hear this testament — / Which, pardon me, I do not mean to read — / And they would go and kiss dead Caesar's wounds, / And dip their napkins in his sacred blood...' The very refusal whets the crowd's curiosity until they cry, 'Read the will, Antony, we shall not abide it' — and with their consent he holds the parchment over the flames, teasing, 'I have not read it... yet.'\n\nThen he reveals its contents: Caesar has left every Roman citizen his private walks, his private arbours and new-planted orchards on this side of the Tiber, 'to the people, / And to their heirs forever — common pleasures, / To walk abroad and recreate yourselves'. The effect is electrical: the citizens suddenly remember that Caesar loved them enough to leave them his beloved gardens as public parks. Grief turns to gratitude, gratitude to guilt, and guilt to fury. the crowd's sorrow becomes a torch-lit lynching: 'We will be revenged... Revenge, — about, — seek, — burn, — fire, — kill, — slay, — let not a traitor live!' — and by the scene's end the citizens are carrying Caesar's body off to burn 'with the brands fire the traitors' houses', while the conspirators flee for their lives.\n\nThe incident is a masterclass in Elizabethan dramaturgy and in Shakespeare's study of mob psychology: Antony never once tells the crowd to rise; he simply lets Caesar's own generosity — and their own memories — do the work. The will converts abstract grief into concrete self-interest, and self-interest into vengeance. It also reveals Antony's genius and his danger: he wields the crowd as a weapon and cannot easily put it down — the riots he unleashes lead directly to the proscriptions, the deaths of Cicero and others, and finally to the battles of Philippi. In one short scene, Shakespeare shows how a document — a piece of paper, a will — can overturn a republic."
+  },
+  {
+   "id": "eng-2023-q6a",
+   "year": 2023,
+   "qno": "6(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Describe in detail how the ghost speaks of the Garden of Death and how he explains the verse on the library window.",
+   "answer": "The meeting takes place in the Tapestry Chamber, after Virginia's torn habit carries her past the open door. She finds the ghost sitting by the window, 'watching the ruined gold of the yellowing trees fly through the air', his attitude 'one of extreme depression'. When she offers pity instead of fear, he confesses his weariness: 'I want to go to sleep and I cannot... I have not slept for three hundred years... and I am so tired.'\n\nPressed by Virginia's gentle question — 'Poor, poor Ghost... have you no place where you can sleep?' — the ghost speaks of the Garden of Death: 'Far away beyond the pine-woods there is a little garden. There the grass grows long and deep, there are the great white stars of the hemlock flower, there the nightingale sings all night long. All night long he sings, and the cold crystal moon looks down, and the yew-tree spreads out its giant arms over the sleepers.' Virginia, with instinct deeper than her years, supplies the name: 'You mean the Garden of Death.' The ghost answers with the poem's central meditation on death: 'Yes, death. Death must be so beautiful. To lie in the soft brown earth, with the grasses waving above one's head, and listen to silence. To have no yesterday, and no to-morrow. To forget time, to forget life, to be at peace. You can help me. You can open for me the portals of death's house, for love is always with you, and love is stronger than death is.'\n\nHe then asks whether she has ever read the old prophecy painted on the library window — the six lines in 'curious black letters': 'When a golden girl can win / Prayer from out the lips of sin, / When the barren almond bears, / And a little child gives away its tears, / Then shall all the house be still / And peace come to Canterville.' Virginia knows the lines by heart but does not know their meaning; the ghost explains: they mean 'that you must weep with me for my sins, because I have no tears, and pray with me for my soul, because I have no faith, and then, if you have always been sweet, and good, and gentle, the angel of death will have mercy on me.' He warns her that she will see 'fearful shapes in darkness' and hear 'wicked voices', but that 'against the purity of a little child the powers of Hell cannot prevail'. Virginia rises, pale but resolute — 'I am not afraid... and I will ask the angel to have mercy on you' — and the ghost, overjoyed, kisses her hand and leads her, past the warning tapestry huntsmen and the staring carven lizards, through the fading wall into the secret passage; the wainscoting closes behind them and the Tapestry Chamber is empty. The scene thus binds the two great symbols of the book — the Garden of Death (rest through pardon) and the library-window prophecy (the conditions of that pardon: a golden girl's prayer, a child's tears given away) — into the instrument of the ghost's redemption."
+  },
+  {
+   "id": "eng-2023-q6b",
+   "year": 2023,
+   "qno": "6(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Write a note on the humour and satirical elements in 'The Canterville Ghost'.",
+   "answer": "The humour of 'The Canterville Ghost' is the humour of incongruity — the collision between the solemn machinery of gothic terror and the blunt pragmatism of modern America — and Wilde wields it with satirical purpose.\n\nThe comic situations are built on reversal: the ghost, author of three centuries of horror, is the story's victim. His chains are offered Tammany Rising Sun Lubricator; his bloodstain is scoured with Pinkerton's Champion Stain Remover until it mockingly changes colour — 'a dull red, then vermilion, then a rich purple... a bright emerald-green' — provoking family bets rather than awe. His grand entrance in a suit of armour ends with him 'barking both his knees severely'; his 'celebrated peal of demoniac laughter', said to have turned Lord Raker's wig grey, is diagnosed by Mrs. Otis as indigestion, for which she offers 'Doctor Dobell's tincture'; and his final disguise as 'Reckless Rupert, or the Headless Earl' is wrecked by a jug of water dropped from above — 'he had not brought his head with him, for, had he done so, the consequences might have been very serious'. The twins supply the arsenal of American boyhood: pea-shooters fired 'with that accuracy of aim which can only be attained by long and careful practice on a writing-master', strings across corridors, a butter-slide, nutshells, and a shrilled 'BOO!' that drives the ghost into an unlit iron stove to escape 'through the flues and chimneys'.\n\nThe satire is sharper than the jokes. Wilde mocks the OLD WORLD first: Canterville's hauntings are listed with the deadpan pedantry of a family business — 'the ghost has been seen by several living members of my family, as well as by the rector of the parish, the Rev. Augustus Dampier, who is a Fellow of King's College, Cambridge' — and the aristocracy's credulity is matched only by its snobbery. He mocks the NEW WORLD next: Mr. Otis, to whom a ghost is merely 'a show' for 'our public museums', and who proposes to 'charge' a fainting servant 'like breakages'; the ministering angel of commerce to whom everything has a price, a discount or a detergent. The famous opening exchange — 'I will take the furniture and the ghost at a valuation... I have come from a modern country, where we have everything that money can buy' — is the thesis of the book: modernity buys even the supernatural and finds it poor goods. There is also gentle satire on both sexes and on romance: Virginia, the 'wonderful Amazon' who raced old Lord Bilton and won, and the little Duke sent back to Eton 'in floods of tears' after proposing; and, finally, Wilde's tenderest joke — the redeemed ghost whose last 'performance' is to die, and whose funeral, with its eight black horses and purple pall, is attended by the very family that tormented him.\n\nUnderneath the comedy, Wilde is satirising the very idea of 'ghost stories': the supernatural is deflated into slapstick precisely so that what remains — Virginia's pity, the ghost's three hundred sleepless years, the almond-blossom prophecy — can be seen as something the old terror-machines never were: real. The humour is thus never mere froth; it is the solvent in which Wilde dissolves two thousand years of aristocratic pretension, and the means by which he lets a love story walk out of a haunted castle unharmed."
+  },
+  {
+   "id": "eng-2023-q6c",
+   "year": 2023,
+   "qno": "6(c)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Give a detailed character sketch of Sir Simon the ghost.",
+   "answer": "Sir Simon de Canterville, the ghost of Canterville Chase, is Wilde's most original creation: a spectre with a conscience, an artist with an ego, and a sinner who earns his peace.\n\nHis history is the standard gothic history, told with deadpan precision: in 1575 he murdered his wife Lady Eleanore on the library floor ('It is the blood of Lady Eleanore de Canterville, who was murdered on that very spot by her own husband, Sir Simon de Canterville, in 1575'), survived her nine years, then 'disappeared suddenly under very mysterious circumstances' — his guilty spirit bound to the Chase ever since, appearing 'before the death of any member of' the family. His crimes are catalogued with a fiendish pride: the Dowager Duchess frightened into a fit, four housemaids in hysterics, the rector 'a perfect martyr to nervous disorders' under Sir William Gull, Madame de Tremouillac confined six weeks with brain fever, Lord Canterville choked with the knave of diamonds he had sworn the ghost made him swallow, Lady Stutfield's burnt throat-mark and the carp-pond.\n\nYet Simon is fundamentally a theatrical temperament. He reviews his 'brilliant and uninterrupted career of three hundred years' with 'the enthusiastic egotism of the true artist', recalling his celebrated impersonations — 'Red Reuben, or the Strangled Babe', 'Guant Gibeon, the Blood-sucker of Bexley Moor', 'Black Isaac, or the Huntsman of Hogley Woods', 'Jonas the Graveless', 'the Vampire Monk, or the Bloodless Benedictine' — with the pride of a matinee idol; he is 'most conscientious in all things connected with the supernatural', and even his evil life is balanced by a ghostly sense of duty: he resolves to appear 'in the corridor once a week, and to gibber from the large oriel window on the first and third Wednesdays in every month'. When the Otises treat him with commercial scorn, his feelings are those of a wounded professional: 'no ghost in history had ever been treated in this manner'.\n\nHis defeats are comic and humanising: oiling his chains with the Rising Sun Lubricator (a humiliation he adopts anyway 'because there is a great deal to be said for the invention'), tripping on butter-slides, receiving a jug of water, being tricked by the twins' dummy 'Ye Otis Ghoste' placard ('Beware of Ye Imitationes'), and finally being hemmed in the hall by Washington with the big garden-syringe. But beneath the buffoonery Wilde plants the tragedy: 'I have not slept for three hundred years... and I am so tired.' The ghost is a soul denied rest by his own unabsolved sin, and his confession to Virginia — 'I quite admit it... I did kill her... I am so lonely and so unhappy, and I really don't know what to do' — is the moment the comedy deepens into morality. His plea — 'You can open for me the portals of death's house, for love is always with you, and love is stronger than death is' — and his explanation of the library-window prophecy complete his arc from murderer to penitent. Virginia's tears, prayer and companionship through the secret passage win his release; he dies a freed spirit, leaves his jewels to his deliverer, and is buried with heraldic honours under the yew-tree. Sir Simon is thus a character of layers — mediaeval criminal, vain artist, comic casualty, penitent soul — through whom Wilde proves that even the oldest sinner is reachable by the youngest purity."
+  },
+  {
+   "id": "eng-2023-q7",
+   "year": 2023,
+   "qno": "7",
+   "type": "SA-II",
+   "marks": 6,
+   "chapter": "eng-ch12",
+   "question": "Read the passage on over-indulgent parenting (children who respond greedily to advertisements; the study of over-indulged adults; why today's kids want more; parents unprepared; balance between affluence and life lessons) and answer: (a) What values do parents and teachers want children to learn? (1) (b) What are the results of giving the children too much too soon? (1) (c) Why do today's children want more? (2) (d) What is the balance which the parents need to have in today's world? What is the necessity to set limits for children? (1+1=2) — II. Give the antonyms of the words from the passage: (a) Sanity (b) Impoverished (2x1=2)",
+   "passage": "Too many parents these days can't say no. As a result, they find themselves raising 'children' who respond greedily to the advertisements aimed right at them. Even getting what they want doesn't satisfy some kids; they only want more. Now, a growing number of psychologists, educators and parents think it's time to stop the madness and start teaching kids about what's really important: values like hard work, contentment, honesty and compassion. The struggle to set limits has never been tougher—and the stakes have never been higher. One recent study of adults who were over-indulged as children, paints a discouraging picture of their future: when given too much too soon, they grow up to be adults who have difficulty coping with life's disappointments. They also have distorted sense of entitlement that gets in the way of success in the work place and in relationships.\n\nPsychologists say that parents, who over-indulge their kids, set them up to be more vulnerable to future anxiety and depression. Today's parents themselves raised on values of thrift and self-sacrifice, grew up in a culture where 'no' was a household word. Today's kids want much more, partly because there is so much more to want. The oldest members of this generation were born in the late 1980s, just as PCs and video games were making their assault on the family room. They think of MP3 players and flat screen TV as essential utilities, and they have developed strategies to get them. One survey of teenagers found that when they crave for something new, most expect to ask nine times before their parents give in. By every measure, parents are shelling out record amounts. In the heat of this buying blitz, even parents who desperately need to say no find themselves reaching out for their credit cards.\n\nToday's parents aren't equipped to deal with the problem. Many of them, raised in the 1960s and 70s, swore they'd act differently from their parents and have closer relationships with their own children. Many even wear the same designer clothes as their kids and listen to the same music. And they work more hours; at the end of a long week, it's tempting to buy peace with 'yes' and not mar precious family time with conflict. Anxiety about the future is another factor. How do well-intentioned parents say no to all the sports gear and arts and language lessons they believe will help their kids thrive in an increasingly competitive world? Experts agree: too much love won't spoil a child. Too few limits will.\n\nWhat parents need to find, is a balance between the advantages of an affluent society and the critical life lessons that come from waiting, saving and working hard to achieve goals. That search for balance has to start early. Children need limits on their behaviour because they feel better and more secure when they live within a secured structure.\n\nOlder children learn self-control by watching how others, especially parents act. Learning how to overcome challenges is essential to becoming a successful adult. Few parents ask kids to do chores. They think their kids are already overburdened by social and academic pressures. Every individual can be of service to others, and life has meaning beyond one's own immediate happiness. That means parents eager to teach values have to take a long, hard look at their own.",
+   "answers": {
+    "a": "Parents and teachers want children to learn the values of hard work, contentment, honesty and compassion — 'what's really important'.",
+    "b": "Giving children too much too soon makes them grow into adults who have difficulty coping with life's disappointments and who have a distorted sense of entitlement that gets in the way of success in the workplace and in relationships; they also become more vulnerable to future anxiety and depression.",
+    "c": "Today's children want more partly because there is so much more to want: they were born into an age of PCs, video games, MP3 players and flat-screen TVs, which they regard as essential utilities, and they have even developed strategies (asking up to nine times) to extract wants from their parents. Add advertising aimed directly at them, and the craving is constantly fed.",
+    "d": "Parents need a balance between the advantages of an affluent society and the critical life lessons that come from waiting, saving and working hard to achieve goals. Limits are necessary because children feel better and more secure when they live within a secure structure; without limits they do not learn self-control, and 'too few limits will' spoil a child even if too much love never will."
+   },
+   "antonyms": {
+    "a_sanity": "insanity / madness",
+    "b_impoverished": "rich / affluent / wealthy"
+   }
+  },
+  {
+   "id": "eng-2023-q8",
+   "year": 2023,
+   "qno": "8",
+   "type": "LA-II",
+   "marks": 7,
+   "chapter": "eng-ch13",
+   "question": "Read the following passage and prepare notes on the contents of the passage and summarize in about 80 words using the notes that you have made: (passage on stupidity — three levels: harmless absent-mindedness, serious stupidity, moral stupidity) 4+3=7",
+   "passage": "Although stupidity is commonly defined as a lack of normal intelligence, stupid behaviour is not the behaviour of a person lacking in intelligence but the behaviour of a person not showing good judgement or sense. In fact, stupidity comes from the Latin word that means 'senseless'. Therefore, stupidity can be defined as the behaviour of a person of normal intelligence who acts in a particular situation as if he or she isn't very bright. Stupidity exists at three levels of seriousness.\n\nFirst is the simple, relatively harmless level. Behaviour at this level is often amusing. It is humorous when someone places the food from a fast food restaurant on the roof of the car while unlocking the door and drives away with the food still on the roof. We call this absent-mindedness. The person's good sense or intelligence was temporarily absent. At this level, other than causing inconvenience or embarrassment, no one is hurt by stupid behaviour. The next type – serious stupidity - is more dangerous. Practical jokes such as putting sugar in the salt shakers are at this level. The intention is humorous, but there is a chance of harm. Irresponsible advice given to others is also serious stupidity. An example is a person who plays psychiatrist on the basis of an introductory psychology course or doing a TV program on psychiatry. The intention may be to help, but if the victim really needs psychiatric help, an amateur will only worsen the situation.\n\nEven worse is the third kind of stupidity. Kind people, who would never injure another living being, stupidly throw away a box of six-week old kittens along a country road. Lacking the heart to kill the poor things, they sentence them to almost certain death from wild animals, infections, exposure or the wheels of a passing vehicle. Yet, they are able to tell themselves that 'they will find nice homes' or 'animals can get along in the wild'. Another kind of this stupidity is the successful local business man who tries to have as many office affairs as he can get away with. He risks the loss of his business and home. He fails to see that what he is doing is wrong. His is the true moral stupidity of a person not willing to think about the results of his actions or to take responsibility for them. The common defense of a person guilty of stupidity is –'But I didn't think….' This, however, is not proper excuse, especially when serious or harmful stupidity is involved.",
+   "modelNotes": {
+    "title": "The Three Levels of Stupidity",
+    "I_definition": [
+     "Stupidity = behaviour of a normally intelligent person not showing good judgement/sense",
+     "From Latin meaning 'senseless'",
+     "Exists at three levels of seriousness"
+    ],
+    "II_level1_harmless": [
+     "Simple, relatively harmless, often amusing",
+     "Example: fast-food left on car roof while unlocking door — absent-mindedness",
+     "Good sense only temporarily absent; inconvenience/embarrassment only, no one hurt"
+    ],
+    "III_level2_serious": [
+     "More dangerous — chance of harm though intention is humorous",
+     "Examples: sugar in salt shaker (practical joke); irresponsible advice",
+     "Amateur 'psychiatry' from an intro course or TV programme worsens a real case"
+    ],
+    "IV_level3_moral": [
+     "Worst kind: kind people abandoning six-week-old kittens to certain death, self-excusing ('they'll find nice homes')",
+     "The businessman risking business and home with office affairs, unable to see wrong",
+     "True moral stupidity: unwilling to think about results of actions or take responsibility",
+     "Common defence 'But I didn't think…' is no proper excuse, especially when harm is involved"
+    ]
+   },
+   "modelSummary": "Stupidity is not low intelligence but the absence of good sense in a normally intelligent person, and it exists at three levels. The first is harmless and often amusing — mere absent-mindedness, like driving off with the fast food still on the car roof; no one is hurt. The second, serious level carries a chance of harm: sugar-in-salt-shaker jokes and irresponsible advice, like amateur psychiatry, can worsen real situations. The third and worst is moral stupidity — kind people condemning kittens to death by abandoning them, or businessmen risking home and livelihood through affairs while refusing to see the wrong. Their excuse, 'I didn't think', is no excuse at all when serious harm is involved."
+  },
+  {
+   "id": "eng-2023-q9",
+   "year": 2023,
+   "qno": "9",
+   "type": "LA-I",
+   "marks": 4,
+   "chapter": "eng-ch14",
+   "question": "You are the Manager of Authentic Pick, a family clothing showroom, Dimapur. Draft a suitable advertisement to be published in the local dailies, offering 50% discount on all garments. Or — Read the following paragraph and express your opinion in not more than 50 words on whether you agree or disagree with the ideas mentioned in it: 'Social media plays a very important role in today's life...'",
+   "modelAnswerA": "AUTHENTIC PICK — GRAND SEASON SALE!\n\nFamily clothing showroom, Main Road, Dimapur, announces a FLAT 50% DISCOUNT on ALL GARMENTS — men's, women's and children's wear. Latest designs in silks, cottons, suitings and party wear at half the price. Genuine quality, family prices — for a limited period only. Hurry, before sizes run out!\n\nVisit Authentic Pick today, or call [phone number].\n\n— The Manager",
+   "modelAnswerB": "I agree with the views expressed. Social media indeed connects and informs people, making communication simpler and opening windows to new ideas and people. Yet the same platforms breed mental-health problems, insecurity, time-waste, bullying and harassment. Its value, therefore, depends wholly on how responsibly it is used — awareness and self-discipline must keep pace with its reach.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2023-q10",
+   "year": 2023,
+   "qno": "10",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch15",
+   "question": "You are John, the secretary of the students union of Riverdale High, Kiphire. Of late discipline is going down in your school, therefore the principal has asked you to give a speech on the relevance of 'Discipline shapes the future of a student', to be delivered in the morning assembly. You wish to reiterate the importance of Discipline in one's life. Write the speech that you would make on such an occasion in about 150-200 words. Or — You are Vivi/Charlie, a special correspondent for 'The Herald'. Write a newspaper report in about 150 words on 'Mokokchung Music Club wins First in India's Got Talent'.",
+   "modelAnswerA": "DISCIPLINE SHAPES THE FUTURE OF A STUDENT\n\nRespected Principal, teachers and dear friends,\n\nI am John, Secretary of the Students' Union, Riverdale High, Kiphire, and today I speak on a topic that concerns every one of us: 'Discipline shapes the future of a student'.\n\nDiscipline is not punishment; it is the training of our own powers. It is punctuality that makes a doctor reach the operating table on time, honesty that makes an engineer's bridge stand, and self-control that turns a talented idler into a finisher. Look anywhere in nature or history: the river that cuts its canyon is the river that keeps one course; the athlete who wins is the one who keeps the same routine when nobody is watching.\n\nOf late, discipline in our school has been slipping — late arrivals, unfinished homework, noise in the corridors. Let us ask honestly: where will these habits take us after school? A student who cannot govern himself today will be governed by failure tomorrow.\n\nDiscipline, however, is not imposed from outside; it is chosen. It begins with small things — being on time, finishing what we start, respecting the rules even when no one sees. Let each of us promise today to be one percent more disciplined than yesterday, for discipline is the bridge between our dreams and our days.\n\nThank you. Jai Hind!",
+   "modelAnswerB": "MOKOKCHUNG MUSIC CLUB WINS FIRST IN 'INDIA'S GOT TALENT'\n\nSpecial Correspondent, The Herald\n\nKohima/Dimapur, [date]: The Mokokchung Music Club created history on the national television stage last night when it won the first prize of 'India's Got Talent', defeating finalists from across the country and bringing the first trophy from the show to Nagaland.\n\nThe club, a volunteer group of young singers from Mokokchung town, performed Naga folk harmonies arranged in a contemporary style, and moved the judges to praise their 'soulful arrangement and maturity beyond their years'. The grand finale was telelive to millions of viewers.\n\nThe group, formed four years ago under the guidance of music teacher Temjen, practises weekly and has been preparing for auditions since last year. On hearing the result, members wept and sang in spontaneous celebration.\n\nThe Deputy Commissioner, mayor of the municipal council and school authorities congratulated the winners, who dedicated the prize to their late founder. The club will now represent India in an international youth music festival next year.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2023-q11",
+   "year": 2023,
+   "qno": "11",
+   "type": "LA-II",
+   "marks": 6,
+   "chapter": "eng-ch16",
+   "question": "You are Leno/Noke, the Secretary of the Students' Forum of Shepherd School, Wokha. Your school has planned an excursion to Delhi during summer vacation. Write a letter to the General Manager, Northern Railways, asking for reservation of a bogie for 60 students from Dimapur to Delhi and back, supplying all the necessary information. (6)",
+   "modelAnswer": "Shepherd School, Students' Forum\nWokha, Nagaland\n\nDated: [any date]\n\nTo\nThe General Manager\nNorthern Railways\nDimapur Division\n\nSub: Reservation of a bogie for a school excursion — Dimapur to Delhi and back — reg.\n\nRespected Sir,\n\nOn behalf of the Students' Forum of Shepherd School, Wokha, I have the honour to request you to kindly reserve one bogie (or, if more than one bogie is needed for 60 students, two bogies) on the train from Dimapur to New Delhi and the return journey during the summer vacation, that is, between [date] and [date].\n\nThe excursion is being organised for sixty (60) students of Classes XI and XII, accompanied by five teachers, under the supervision of the undersigned. The details are as follows:\n\n1. Number of students: 60 (with 5 accompanying teachers)\n2. From station: Dimapur; To station: New Delhi; Return: New Delhi to Dimapur\n3. Date of outward journey: [date]; date of return: [date]\n4. Class of accommodation: Second sleeping/second class (or as advised by you)\n5. Purpose: educational excursion for students\n\nWe shall be obliged if you kindly confirm the reservation, the charges, and the procedure of advance payment at the earliest, so that the necessary arrangements can be made. Any concession available for educational institutions will be highly appreciated.\n\nThanking you.\n\nYours faithfully,\nLeno/Noke\nSecretary, Students' Forum\nShepherd School, Wokha\nContact: [phone]",
+   "note": "Business/official request letter format: sender's address, date, addressee, subject, salutation, body with particulars, closing."
+  },
+  {
+   "id": "eng-2023-q12",
+   "year": 2023,
+   "qno": "12",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch17",
+   "question": "Rewrite the following as directed: (a) The boy speaks the truth. (Present Continuous Tense) (b) I ______ (work) on this project for four months by May. (Future Perfect Continuous Tense) (c) Aaron was helping mother with the cooking. His friends called. (Combine the sentences using Past Perfect Continuous Tense) 3x1=3",
+   "answers": {
+    "a": "The boy is speaking the truth. (Present Continuous: is/are/am + -ing.)",
+    "b": "I will have been working on this project for four months by May. (Future Perfect Continuous: will have been + -ing — action continuing up to a future point.)",
+    "c": "Aaron had been helping mother with the cooking when his friends called. (Past Perfect Continuous: had been + -ing — action in progress before another past action.)"
+   }
+  },
+  {
+   "id": "eng-2023-q13",
+   "year": 2023,
+   "qno": "13",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch18",
+   "question": "Use the following idioms and phrases to make sentences of your own: (a) In the nick of time (b) Wolf in sheep's clothing (c) Like chalk and cheese 3x1=3",
+   "answers": {
+    "a": "IN THE NICK OF TIME — at the very last moment; just in time. Sentence: The ambulance reached the accident victim in the nick of time.",
+    "b": "WOLF IN SHEEP'S CLOTHING — a dangerous person hiding behind a harmless or friendly appearance. Sentence: The fraudster looked like a helpful banker, but he was a wolf in sheep's clothing.",
+    "c": "LIKE CHALK AND CHEESE — utterly different; completely dissimilar. Sentence: The two brothers are like chalk and cheese — one is silent and serious, the other talkative and cheerful."
+   }
+  },
+  {
+   "id": "eng-2023-q14",
+   "year": 2023,
+   "qno": "14",
+   "type": "VSA",
+   "marks": 4,
+   "chapter": "eng-ch19",
+   "question": "Fill in the blanks with correct modals: (a) One____ keep one's promise. (b) I _____ rather read a novel than watch that stupid movie. (c) Tom_____ attend the service in the evening. (d) Till last year, I _______ read without glasses. 4x1=4",
+   "answers": {
+    "a": "One should keep one's promise. ('should' — duty/moral obligation)",
+    "b": "I would rather read a novel than watch that stupid movie. ('would rather' — preference)",
+    "c": "Tom must attend the service in the evening. ('must' — strong obligation/necessity; 'has to' also possible)",
+    "d": "Till last year, I could not read without glasses. ('could' — past ability; negative: was unable to)"
+   }
+  }
+ ]
+}

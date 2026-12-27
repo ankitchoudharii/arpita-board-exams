@@ -1,0 +1,209 @@
+{
+  "id": "acc-ch1",
+  "name": "Accounting for Partnership Firm",
+  "blueprintUnit": "I",
+  "weightage": 24,
+  "syllabusTopics": [
+    "Partnership and its essentials; Partnership Deed (Articles of Partnership); provisions of the Indian Partnership Act, 1932 in the absence of a deed; partners' rights, duties and liabilities (unlimited, joint)",
+    "Profit & Loss Appropriation Account: partner's salaries, commissions, interest on capital, interest on drawings; divisible profit",
+    "Change in Profit Sharing Ratio among existing partners: sacrificing/gaining ratio; Revaluation Account; treatment of reserves, accumulated profits and miscellaneous income; goodwill adjustment",
+    "Admission of a Partner: new profit sharing and sacrificing ratio; treatment of goodwill (premium method, reserve method); revaluation; capital; Balance Sheet of the new firm",
+    "Retirement and Death of a Partner: revaluation; accumulated profits/reserves; goodwill; deceased partner's entitlements (capital, share of reserves, share of profit up to death on average basis, goodwill); Executor's Account; payment by instalments with interest (Partner's Loan Account)",
+    "Dissolution of a Partnership Firm: Realisation Account; Bank/Cash Account; Partners' Capital Accounts; treatment of loans, reserves and deficiencies; dissolution by Court (grounds)"
+  ],
+  "notes": [
+    {
+      "section": "1. Partnership — Basic Concepts",
+      "points": [
+        "Partnership (Section 4, Indian Partnership Act, 1932): the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all. Persons = partners; the association = firm.",
+        "Essential elements: (i) two or more persons; (ii) an agreement (contract — oral or written; a deed is NOT mandatory); (iii) business; (iv) agreement to share profits (sharing of losses follows the profit ratio); (v) mutual agency — every partner is both an agent and a principal of the firm.",
+        "Partnership Deed (Articles of Partnership): the document containing the terms of the agreement — name, place, partners, commencement, profit-sharing ratio, capital, salary, commission, interest on capital/drawings, rent, methods of accounts, dispute resolution, etc.",
+        "In the absence of a Partnership Deed (Section 13): (i) no interest on capital; (ii) no salary/commission to partners; (iii) profit and loss shared EQUALLY; (iv) no interest on drawings; (v) a partner's LOAN to the firm carries interest @ 6% p.a.; (vi) a drawing by a partner bears no interest unless the deed says so.",
+        "Types of partners: incoming, outgoing (retiring/deceased), continuing; secret partner (not shown to third parties); nominal partner (lends name only); sleeping partner; partner in profits only / in losses only; minor partner (with benefit of contract — admitted to benefits only).",
+        "Nature of partners' liability: UNLIMITED and JOINT — firm's property is first applied; if insufficient, partners' private assets are used. A retiring partner remains liable for pre-retirement debts (unless novation); a deceased partner's estate is liable only up to the estate assets.",
+        "Fixed vs Fluctuating capital method: fixed — capital account stays fixed, a separate Current/Drawings Account carries adjustments; fluctuating — everything (drawings, interest, salary, commission, profits) goes through one Capital Account.",
+        "Mutual agency: a act done by a partner in the ordinary course of business binds the firm and the other partners (firm is liable even for a partner's fraud/wrongful act committed in the apparent course of business)."
+      ],
+      "formulas": [],
+      "examples": [
+        {
+          "title": "Provisions in absence of deed",
+          "problem": "A and B are partners with capitals ₹2,00,000 and ₹1,00,000. There is no partnership deed. B advanced a loan of ₹20,000 to the firm on 1.10. The profit for the year is ₹60,000. State the treatment.",
+          "solution": "No deed → (1) No interest on capital for A or B. (2) Interest on B's loan @ 6% p.a. for 6 months = 20,000 × 6% × 6/12 = ₹600 (charged against profit). (3) Profit shared equally: (60,000 − 600) = 59,400 → ₹29,700 each. (4) No salary, commission or interest on drawings."
+        }
+      ]
+    },
+    {
+      "section": "2. Profit & Loss Appropriation Account",
+      "points": [
+        "Prepared after the Profit & Loss Account; it shows how the net profit is APPROPRIATED among partners (as against the P&L A/c which shows how profit is EARNED).",
+        "Items on the debit side: partner's salary, partner's commission, interest on capital, interest on drawings (added on credit side or shown as deduction), loss on P&L (if any), and the divisible profit transferred to Capital/Current Accounts.",
+        "Interest on drawings: calculated on each withdrawal for the period it remains with the partner. Period from date of withdrawal to year-end; for equal withdrawals at fixed intervals use the average period: beginning-of-period withdrawals → average period = (n+1)/2 × interval; end-of-period → (n−1)/2 × interval; irregular → sum of individual periods.",
+        "Commission 'on net profit before charging such commission' = Rate × (Profit before such commission). Commission 'on net profit after charging such commission': let C = commission; C = Rate × (Profit − other commissions − C) → solve the equation (C = Rate × Base ÷ (1 + Rate)).",
+        "Divisible profit is transferred to partners' Capital Accounts in the gaining/sacrificing ratio (or the agreed ratio; if nothing is stated, the profit-sharing ratio applies)."
+      ],
+      "formulas": [
+        "Interest on Drawings = Drawings × Rate/100 × Period/12 (period per withdrawal)",
+        "Average period (equal interval withdrawals, n withdrawals per year of length m months): beginning of each period = (m/2) × (n+1)/n ... use sum-of-periods method for safety",
+        "Commission on profit after charging itself: C = R × (P − C) ⇒ C = R×P/(1+R), where R is the rate as a fraction"
+      ],
+      "examples": [
+        {
+          "title": "Appropriation with salary and commission (NBSE 2022 pattern)",
+          "problem": "X gets salary ₹2,000 p.m. and 10% commission on net profit before charging any commission; Y gets salary ₹5,000 p.a. and 10% commission on net profit after charging all commissions. Net profit before any commission = ₹55,000. Prepare the Appropriation A/c (ratio not given — divide equally).",
+          "solution": "X's salary = 24,000; Y's salary = 5,000. X's commission = 10% × 55,000 = 5,500. Y's commission C: C = 10% × (55,000 − 5,500 − C) → 1.1C = 4,950 → C = 4,500. Divisible profit = 55,000 − 24,000 − 5,000 − 5,500 − 4,500 = 16,000 → ₹8,000 each. Appropriation A/c: Dr. Salaries 29,000, Commissions 10,000, Profit to capital 16,000; Cr. By Net Profit 55,000."
+        },
+        {
+          "title": "Interest on drawings — equal quarterly withdrawals",
+          "problem": "Calculate interest on drawings @ 8% p.a. for year ended 31.3: (a) ₹5,000 at the beginning of each quarter; (b) ₹6,000 at the end of each quarter. (NBSE 2024)",
+          "solution": "(a) Periods 12, 9, 6, 3 months: 5,000 × 8% × (12+9+6+3)/12 = 400 × 30/12 = ₹1,000. (b) Periods 9, 6, 3, 0: 6,000 × 8% × 18/12 = 480 × 1.5 = ₹720."
+        }
+      ]
+    },
+    {
+      "section": "3. Change in Profit Sharing Ratio",
+      "points": [
+        "Sacrificing share = Old share − New share (if positive, the partner sacrifices); Gaining share = New share − Old share (if positive). Sacrificing ratio is used for goodwill compensation among the sacrificing partners.",
+        "Revaluation Account (temporary, nominal): revalues assets/liabilities at the new agreement. Gains (appreciation, liability reduction, excess provisions reversed) on the CREDIT side; losses (depreciation, fresh provisions, fresh liabilities) on the DEBIT side. Net profit/loss is shared by ALL old partners in the OLD ratio.",
+        "Treatment of reserves and accumulated profits appearing in the Balance Sheet: General Reserve, P&L balance (Dr. or Cr.), WCR (excess over claim), FARG, etc. — distributed/adjusted among OLD partners in the OLD (sacrificing) ratio; they never go to the new arrangement.",
+        "Miscellaneous income expenditure and expenses (unrecorded) — adjusted against old partners' capital in old ratio.",
+        "Goodwill adjustment (when value is given): gaining partners compensate sacrificing partners in the GAINING ratio. Two methods: (a) adjust through Capital Accounts only (premium method — preferred when goodwill is not to appear in the books); (b) raise Goodwill A/c at full value, credit all partners in old ratio, then debit gaining partners (goodwill method). Existing goodwill in books is written off in the old ratio if it is not to appear in the new arrangement.",
+        "Memorandum Revaluation Account is an alternative presentation showing revaluation effects partner-wise without opening a separate account."
+      ],
+      "formulas": [
+        "Sacrificing share = Old share − New share",
+        "Gaining share = New share − Old share",
+        "Goodwill compensation = Gaining partner's gaining share × Value of firm's goodwill"
+      ],
+      "examples": [
+        {
+          "title": "Goodwill adjustment on change in ratio (NBSE 2023 pattern)",
+          "problem": "M, N, O share 5:3:2 and decide to share equally. Goodwill valued at ₹1,08,000; goodwill in books ₹18,000. Show the treatment.",
+          "solution": "Old: M 1/2, N 3/10, O 1/5. New: 1/3 each. M sacrifices 1/2 − 1/3 = 1/6 (5/30); N gains 1/30; O gains 4/30. (1) Write off existing goodwill 18,000 in old ratio: M 9,000, N 5,400, O 3,600. (2) N and O compensate M in gaining ratio 1:4: N Dr. 3,600 (1/30 × 1,08,000), O Dr. 14,400 (4/30 × 1,08,000), To M 18,000."
+        }
+      ]
+    },
+    {
+      "section": "4. Admission of a Partner",
+      "points": [
+        "New profit sharing ratio: new partner's share is taken from old partners — either in their old ratio (sacrificing ratio = old ratio) or in an agreed ratio; if the question says the share is 'contributed equally by A and B', each old partner sacrifices equally.",
+        "Goodwill of the new firm: (i) implied by the amount brought by the new partner for his share (Firm's goodwill = premium brought ÷ new partner's share); (ii) given directly (value or years' purchase of super profits); (iii) by average profit method.",
+        "Super Profit = Average Profit − Normal Profit; Goodwill = Super Profit × Number of years' purchase. Normal Profit = Rate of normal return × Capital employed (or actual capital employed).",
+        "Goodwill premium brought in cash by the new partner: credited to sacrificing (old) partners in their sacrificing ratio. The cash REMAINS in the business (Bank Dr.); the capital adjustment merely redirects the new partner's claim — this keeps the new Balance Sheet tallying.",
+        "Revaluation Account at admission: revalue assets/liabilities; profit/loss in OLD ratio. Workmen's Compensation Fund: claim provided; excess transferred to old partners' capitals in old ratio. Employees' Provident Fund, gratuity etc. are liabilities — no revaluation unless stated.",
+        "New partner's capital: his share of the NEW firm's capital (if given, the new firm's total capital is fixed and old capitals are adjusted in the new ratio; excess/shortfall is brought in/paid).",
+        "Accumulated profits/reserves: distributed to old partners in old ratio (never to the new partner unless expressly agreed)."
+      ],
+      "formulas": [
+        "Firm's goodwill (implied) = Goodwill premium brought by new partner ÷ New partner's share",
+        "New partner's capital = New firm's total capital × New partner's share",
+        "Super Profit = Average Profit − Normal Profit; Normal Profit = Normal Rate of Return × Capital Employed"
+      ],
+      "examples": [
+        {
+          "title": "Admission — full working (NBSE 2021 pattern)",
+          "problem": "A and B share 3:1. C admitted for 2/5 share; brings ₹8,000 capital and ₹2,000 goodwill. Investments (5,000) worth 4,500; WCR 2,000 with claim 1,000; goodwill in books 1,000 not to appear in new firm. Prepare Revaluation A/c, Capital A/cs and new Balance Sheet (other data: A 6,000, B 2,000, Creditors 1,000, Reserve 4,000, EPF 1,000; Bank 1,000, Debtors 6,000, Stock 3,000).",
+          "solution": "New ratio: C 2/5; A 9/20, B 3/20 → 9:3:8. Sacrifice A 3/10, B 1/10 (3:1). Firm's goodwill = 2,000 ÷ 2/5 = 5,000; premium: A 1,500, B 500. Revaluation: Dr. Investments 500, Goodwill 1,000; Cr. WCF 1,000 → net loss 500 (A 375, B 125). Reserve 4,000: A 3,000, B 1,000. Capitals: A 6,000+3,000+1,500−375 = 10,125; B 2,000+1,000+500−125 = 3,375; C 8,000. Bank = 1,000 + 10,000 = 11,000. Balance Sheet totals: Liabilities 1,000+1,000+1,000+21,500 = 24,500 = Assets 11,000+6,000+3,000+4,500 ✓."
+        },
+        {
+          "title": "Goodwill by super profit (NBSE 2024 pattern)",
+          "problem": "Average profit of last 3 years ₹2,20,000; normal profit with capital employed ₹1,40,000. C admitted for 1/4 share, contributing equally by A and B; C brings ₹3,30,000 for capital and goodwill. Find goodwill and C's capital.",
+          "solution": "Super profit = 2,20,000 − 1,40,000 = 80,000. Goodwill = 4 years' purchase of super profit = 4 × 80,000 = ₹3,20,000 (the NBSE 2024 question specifies 4 years' purchase). C's share = 1/4 × 3,20,000 = 80,000 (premium; A 40,000, B 40,000 equally). C's capital = 3,30,000 − 80,000 = ₹2,50,000."
+        }
+      ]
+    },
+    {
+      "section": "5. Retirement / Death of a Partner",
+      "points": [
+        "Revaluation Account at retirement/death: all assets and liabilities revalued; profit/loss in OLD ratio (including the retiring/deceased partner).",
+        "Accumulated profits, General Reserve, WCR (excess over claim), FARG etc. → credited to ALL partners' capitals (including retiring/deceased) in OLD ratio.",
+        "Goodwill: firm's goodwill valued at X — retiring/deceased partner's share = X × his old share; debited to CONTINUING (gaining) partners in their GAINING ratio; gaining ratio = New ratio − Old ratio of continuing partners (when the incoming adjustment is not stated, gains are in the old ratio of the survivors).",
+        "Deceased partner's entitlements (Executor's Account): (i) capital balance; (ii) share of reserves/accumulated profits; (iii) share of profit up to date of death — usually on the basis of average profit of the last few completed years (sometimes reduced by a % as a provision), for the part-year period, × his old ratio; (iv) share of goodwill (as per deed — can be a proportion of total profits or the valued goodwill); (v) salary/commission up to death, interest on capital/drawings if provided.",
+        "The amount due to the retiring/deceased partner is paid in cash, or transferred to a LOAN Account (Partner's Loan / Executor's Loan) when cash is insufficient or instalments are agreed; instalments carry interest as per terms (interest computed on the outstanding balance for the period each instalment remains outstanding).",
+        "Profit up to death on average basis: Average profit = total profits of given years (adjusting losses) ÷ number of years; share = Average × (months up to death/12) × old ratio."
+      ],
+      "formulas": [
+        "Deceased/retiring partner's goodwill share = Firm's goodwill × Old share",
+        "Profit up to death = Average profit × Period/12 × Old ratio",
+        "Interest on Partner's Loan instalments = Outstanding balance × Rate × Period/12"
+      ],
+      "examples": [
+        {
+          "title": "Retirement with loan (NBSE 2022/2024 pattern)",
+          "problem": "A, B, C share 5:3:2 (capitals 80,000:40,000:40,000). B retires: building appreciated 20%; provision for doubtful debts raised to 15% on debtors 20,000; machinery depreciated 20%; goodwill 72,000; new capital fixed at 1,20,000; general reserve 20,000. (NBSE 2022)",
+          "solution": "Old ratio by capitals 2:1:1; new A:C = 2:1; gaining A 1/6, C 1/12 (2:1). Revaluation: Cr. Building 20,000; Dr. Machinery 10,000, Provision 2,000 → profit 8,000 (A 4,000, B 2,000, C 2,000). Reserve 20,000: A 10,000, B 5,000, C 5,000. B's goodwill = 1/4 × 72,000 = 18,000 (A 12,000, C 6,000). B's capital = 40,000+2,000+5,000+18,000 = 65,000 → transferred to B's Loan (bank only 14,000). A = 82,000, C = 41,000; capital fixed at 1,20,000 → draw 3,000 (A 2,000, C 1,000). Balance Sheet after retirement: 2,06,000 (Creditors 21,000 + B's Loan 65,000 + A 80,000 + C 40,000 = Assets 1,20,000+40,000+18,000+17,000+11,000)."
+        },
+        {
+          "title": "Death — profit up to death on average basis (NBSE 2025 pattern)",
+          "problem": "X:Y:Z = 3:2:1. Y dies 31.7.22. Deed: executors get capital, share of reserves, profit up to death on average of last three years' profits (80,000; 1,30,000; 1,50,000) less 10%, and goodwill = his proportion of total profits of those years.",
+          "solution": "Average = 1,20,000; less 10% = 1,08,000. Y's 4-month profit share = 1,08,000 × 4/12 × 2/6 = 12,000. Reserve 90,000 → Y 30,000 (X 45,000, Z 15,000). Goodwill = 2/6 × 3,60,000 = 1,20,000 (X 90,000, Z 30,000 in gaining ratio 3:1). Y's total = 1,50,000 + 30,000 + 12,000 + 1,20,000 = 3,12,000 → Executor's A/c; paid 2,72,000 (bank 22,000 + investments at par 2,50,000), balance 40,000 as Executor's Loan."
+        }
+      ]
+    },
+    {
+      "section": "6. Dissolution of a Partnership Firm",
+      "points": [
+        "Dissolution of a partnership FIRM vs dissolution of any PARTNER: the firm may continue with remaining partners (retirement/death/change) or be dissolved (business sold/closed).",
+        "Dissolution by Court (grounds, Indian Partnership Act): insanity/incapacity/misconduct/wilful breach of agreement; transfer of whole interest/goodwill to a third party; business working at only loss; just and equitable clause.",
+        "Realisation Account (temporary/nominal): Dr. side — assets taken over at BOOK value, liabilities paid (Bank), realisation expenses; Cr. side — liabilities taken over (at book value), amounts realised (Bank), assets taken over by partners (at agreed value). Profit/loss on realisation → all partners in sacrificing (gaining/old) ratio.",
+        "Simplified (modern) format: only assets and expenses on Dr.; liabilities paid directly (Creditors Dr., To Bank) and assets realised (Bank Dr., To Realisation) — profit is the same; external liabilities need not pass through Realisation if paid directly, but the symmetric format is safest for exams.",
+        "Bank/Cash Account: opening balance + realisations − payments of liabilities and expenses − payments to partners' capitals. It closes with the final payment to partners.",
+        "Partners' Capital Accounts: credit — opening capital, realisation profit, reserves (WCR/FARG excess), accumulated profits, partner's LOANS (loans are paid BEFORE capitals — shown separately); debit — losses, assets taken by partners, realisation expenses borne, accumulated losses (P&L Dr.), drawings, final payment through Bank.",
+        "Partner's loan accounts are paid in full before capital accounts (loans rank above capital). Deficit (debit) capital balances of partners are recovered from them (or adjusted).",
+        "If assets are insufficient to pay all capitals, the loss is borne by partners in their profit-sharing ratio (capital deficiency scheme under Indian Contract Act Sec. 49 — for exams: share the shortfall in the PSR).",
+        "Joint Life Policy: if surrendered, surrender value received is credited to Realisation (gain); if the policy is the firm's asset, its book value/surrender value is dealt with accordingly.",
+        "Sequence of preparation: Realisation A/c → Bank/Cash A/c → Partners' Capital A/cs → Partners' Loan A/cs (loans settled with capitals; the Cash A/c reflects the final distribution and is closed last among the ledger accounts in the MCQ sense of 'last prepared' = Cash Account per NBSE 2024 MCQ)."
+      ],
+      "formulas": [
+        "Profit/Loss on Realisation = (Liabilities taken over + Amounts realised + Assets taken by partners) − (Book value of assets + Liabilities paid + Realisation expenses)",
+        "Discount on early payment of creditors = Amount × Rate × Period/12"
+      ],
+      "examples": [
+        {
+          "title": "Dissolution — complete (NBSE 2025 pattern)",
+          "problem": "A and B (3:2). Balance Sheet: Creditors 97,500; A 85,000; B 63,000; L&B 30,000; Motor vehicles 18,300; Stock 72,800; Debtors 1,13,200 less provision 2,450; Bank 13,650. Dissolved: MV sold 16,950; stock 77,600; debtors realised in full (1,13,200); L&B 43,500; creditors paid subject to discount 1,700; realisation expenses 1,250.",
+          "solution": "Realisation: Dr. Assets (book) 30,000+18,300+72,800+1,10,750 = 2,31,850; Bank (creditors paid 95,800 + expenses 1,250) 97,050 → 3,28,900. Cr. Creditors 97,500; Bank (16,950+77,600+1,13,200+43,500) 2,51,250 → 3,48,750. Profit 19,850 → A 11,910, B 7,940. Capitals: A 96,910; B 70,940. Bank: 13,650 + 2,51,250 − 97,050 = 1,67,850 = capitals ✓ (verified by ledger simulation)."
+        },
+        {
+          "title": "Dissolution with unmentioned items (NBSE 2021 pattern)",
+          "problem": "X and Y (ratio not given — equal). Dissolution: X takes stock at 20% discount and promises to pay Mrs. X's loan; Y takes half investments at 10% discount and furniture (written off) for 300; debtors (20,000 less 2,000 provision) due after 10 months realised at 6% p.a. discount; creditors & BP (38,000) paid at 6% discount for 1 month; FA 71,000; remaining investments 4,500; realisation expenses 1,000 paid by X; Mrs. Y's loan 10,000, WCR 10,000, FAR 1,000, P&L Dr. 3,000, Adv. suspense 500 unmentioned.",
+          "solution": "Assumptions: equal PSR; Mrs. Y's loan paid; WCR & FAR to capitals equally; P&L Dr. & Adv. suspense to capitals equally; whole creditors eligible for 1-month discount (190); X's expense advanced on firm's behalf; Mrs. X's loan paid by X personally → credited to his capital. Realisation profit 30,490 (X 15,245, Y 15,245). Capitals: X 30,995; Y 24,495; Bank closes at 55,490 ✓ (all accounts close exactly — verified by double-entry simulation; see REPORT.md)."
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {"q": "The Indian Partnership Act was enacted in:", "options": ["1929", "1932", "1956", "1961"], "answer": 1, "explanation": "The Indian Partnership Act, 1932 came into force on 1 October 1932 and governs partnership firms in India."},
+    {"q": "In the absence of a partnership deed, interest on a partner's loan to the firm is allowed at:", "options": ["nil", "6% p.a.", "9% p.a.", "12% p.a."], "answer": 1, "explanation": "Section 13(b) of the Indian Partnership Act, 1932 allows interest @ 6% p.a. on loans made by a partner to the firm, even without a deed. Interest on CAPITAL, however, is not allowed without a deed."},
+    {"q": "Accumulated profits and general reserve at the time of a change in ratio are transferred to old partners' capital accounts in the:", "options": ["New ratio", "Old ratio", "Equal ratio", "Sacrificing ratio of the new partner"], "answer": 1, "explanation": "Accumulated profits/reserves earned before the change belong to the old partners in their OLD profit-sharing ratio; the new partner gets no share unless expressly agreed."},
+    {"q": "A Revaluation Account is prepared at the time of:", "options": ["Dissolution only", "Admission of a partner only", "Change in profit-sharing ratio, admission, retirement or death", "Issue of shares"], "answer": 2, "explanation": "Revaluation A/c is opened whenever assets/liabilities are to be revalued due to a change in the partnership arrangement (ratio change, admission, retirement, death) — but NOT at dissolution (there a Realisation A/c is used)."},
+    {"q": "The Realisation Account is a:", "options": ["Real account", "Personal account", "Nominal account", "Representative personal account"], "answer": 2, "explanation": "Realisation A/c is a temporary/nominal account opened at dissolution to ascertain profit or loss on dissolution; its balance is transferred to capital accounts."},
+    {"q": "Goodwill brought in by a new partner in cash for his share is distributed among the old partners in their:", "options": ["New ratio", "Capital ratio", "Sacrificing ratio", "Loan ratio"], "answer": 2, "explanation": "The goodwill premium compensates the partners who sacrifice their share — i.e., it is distributed in the sacrificing ratio (which equals the old ratio when the share is taken in the old ratio)."},
+    {"q": "On dissolution of a firm, a partner's loan account is:", "options": ["Transferred to Realisation A/c", "Paid before the partners' capital accounts", "Paid after the capital accounts", "Written off"], "answer": 1, "explanation": "Partner's loans carry priority over capital — they are repaid in full before any payment is made to the partners' capital accounts."},
+    {"q": "The profit or loss on Revaluation Account at the time of admission of a partner is distributed among the old partners in the:", "options": ["New ratio", "Old ratio", "Gaining ratio", "Capital ratio"], "answer": 1, "explanation": "Revaluation effects relate to the old arrangement; they are shared by ALL old partners in the OLD ratio (including, for death/retirement, the retiring/deceased partner)."},
+    {"q": "Super profit is:", "options": ["Average profit − Normal profit", "Average profit + Normal profit", "Actual profit − Average profit", "Normal profit − Actual profit"], "answer": 0, "explanation": "Super profit = Average (actual) profit earned − Normal profit expected on capital employed at the normal rate of return; goodwill by super profit method = Super profit × years' purchase."},
+    {"q": "At the time of dissolution, the account prepared last is:", "options": ["Realisation Account", "Partners' Capital Account", "Cash/Bank Account", "Partner's Loan Account"], "answer": 2, "explanation": "Per the NBSE 2024 MCQ (and standard answer keys): the Cash/Bank Account is prepared last — it records the final distribution of cash only after the capital accounts are finalised."},
+    {"q": "A retiring partner's share of goodwill is debited to the continuing partners in their:", "options": ["Old ratio", "Gaining ratio", "New ratio", "Capital ratio"], "answer": 1, "explanation": "The retiring partner's goodwill share is compensated by the partners who GAIN — debited to them in their gaining ratio (New ratio − Old ratio of continuing partners)."},
+    {"q": "Interest on drawings is charged in the:", "options": ["Profit & Loss Account", "Profit & Loss Appropriation Account", "Capital Account directly", "Balance Sheet"], "answer": 1, "explanation": "Interest on drawings is an appropriation of profit — it is recorded in the Profit & Loss Appropriation Account (credited there or adjusted against the partner's capital via the appropriation A/c)."}
+  ],
+  "repeated": [
+    {"question": "Admission of a partner — Revaluation A/c, Capital A/cs, new Balance Sheet (goodwill premium, WCR, reserve distribution)", "years": [2021, 2022, 2024], "pattern": "10/10/8-mark numerical; always includes revaluation of 2-3 assets, a reserve distribution, and goodwill premium by the new partner", "answer": "Template: new ratio → sacrificing ratio → goodwill (implied or given) → revaluation (old ratio) → reserves to old partners → capital accounts → new balance sheet (must tally). See acc-2021-q15a, acc-2022-q19, acc-2024-q24a."},
+    {"question": "Retirement / Death of a partner — Revaluation, capital accounts, goodwill, loan/executor's account", "years": [2022, 2023, 2024, 2025], "pattern": "Appears every year (retirement 2022, 2024; death 2023, 2025); includes goodwill share via gaining ratio and payment terms (instalments with interest / executor's account)", "answer": "Template: old ratio → gaining ratio of survivors → revaluation (old ratio incl. retiring/deceased) → reserves/accumulated profits (old ratio) → goodwill share of outgoing partner (gaining ratio) → outgoing partner's capital → loan/executor's account with interest if instalments. See acc-2022-q20, acc-2023-q19, acc-2024-q24b, acc-2025-q24a."},
+    {"question": "Dissolution of a firm — Realisation A/c, Bank A/c, Capital A/cs", "years": [2021, 2023, 2025], "pattern": "LA-II (10/10/8 marks); assets taken by partners, discounts on early payment, joint life policy (2023), unmentioned liabilities", "answer": "Template: realisation (book values vs realisations) → profit in sacrificing ratio → bank closes with capital payments → loans paid first. See acc-2021-q15b, acc-2023-q20, acc-2025-q24b."},
+    {"question": "Sacrificing ratio vs Gaining ratio — points of difference", "years": [2023, 2025], "pattern": "3-mark and 4-mark theory", "answer": "See acc-2023-q10 and acc-2025-q19; staple difference question: meaning, perspective, formula, use in goodwill."},
+    {"question": "Goodwill adjustment on change in profit-sharing ratio (journal treatment)", "years": [2021, 2023], "pattern": "3-mark journal/treatment question", "answer": "Old vs new shares → sacrificing/gaining → write off existing goodwill in old ratio → gaining partners compensate sacrificing partner in gaining ratio. See acc-2021-q9, acc-2023-q9."},
+    {"question": "Interest on capital (with mid-year additions/withdrawals)", "years": [2023, 2025], "pattern": "3-mark and 4-mark computation", "answer": "Compute period-wise on each capital change; see acc-2023-q8, acc-2025-q18."},
+    {"question": "Partnership deed / provisions in absence of deed", "years": [2021, 2024, 2025], "pattern": "1-mark MCQ/VSA and definitions", "answer": "Deed = Articles of Partnership (2024 MCQ); non-mandatory (2025 MCQ); no interest on capital without deed, 6% on partner's loan (2024 MCQ). See acc-2021-q3, acc-2024-q1/q2, acc-2025-q1/q12."},
+    {"question": "Profit & Loss Appropriation Account (salary + commission on profit before/after commission)", "years": [2021, 2022], "pattern": "VSA (why prepared) + 6-mark preparation", "answer": "See acc-2021-q4, acc-2022-q13; commission-on-after-profit requires solving C = R × (Base − C)."}
+  ],
+  "expected": [
+    {"question": "Prepare Revaluation Account, Partners' Capital Accounts and the Balance Sheet after the admission/retirement/death of a partner (full numerical with goodwill, revaluation, reserves — 8 marks, internal choice).", "answer": "This is the guaranteed LA-II staple of Unit I: NBSE has asked an admission/retirement/death numerical in 2021, 2022, 2023, 2024 and 2025 (alternating admission vs retirement/death). Follow the template in 'repeated' above; ensure the final Balance Sheet tallies.", "rationale": "Blueprint 2027 Unit I = 4 MCQ(1) + 2 SA-I(2) + 2 SA-II(4) + 1 LA-II(8 with internal choice); PYQ frequency of a full admission/retirement/death numerical is 5/5 years.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Prepare Realisation Account, Bank Account and Partners' Capital Accounts on dissolution (with partner-taken assets, discounts, and a joint life policy or loan).", "answer": "Dissolution appeared in 2021, 2023 and 2025 — the odd-year pattern suggests a 2027 appearance. Use the symmetric Realisation format; remember partner's loans are paid before capitals and the Bank Account must close exactly.", "rationale": "Dissolution is the natural partner for Unit I's 8-mark LA-II slot (the only LA of the unit); asked 2021, 2023, 2025 — alternates with admission/retirement/death.", "confidence": "medium", "source": "composed-blueprint-based"},
+    {"question": "Calculate interest on capital and/or interest on drawings for the year (mid-year additions, withdrawals at quarter-end/beginning).", "answer": "Compute each capital/drawing change for its exact period; NBSE asked interest on capital in 2023 (3 marks) and 2025 (4 marks) and interest on drawings in 2024 (2+2 marks). A 2-mark SA-II in 2027 is very likely.", "rationale": "Blueprint 2027 Unit I has two 2-mark SA-I and two 4-mark SA-II slots; computation staples rotate; interest on capital asked 2023 (3) and 2025 (4), interest on drawings 2024 (2+2).", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Distinguish between sacrificing ratio and gaining ratio / state the treatment of goodwill on a change in ratio.", "answer": "Asked in 2023 (3 marks), 2025 (4 marks) and embedded in 2021/2023 numericals. A 2-mark or 4-mark version is likely in 2027.", "rationale": "Recurring theory staple at 2-4 marks; Unit I has 2×SA-I(2) + 2×SA-II(4) slots.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "MCQ/short: (a) provision in absence of partnership deed (interest on capital/loan); (b) nature of Revaluation/Realisation Account; (c) distribution of accumulated reserves; (d) new profit sharing ratio computation.", "answer": "Unit I gets 4 MCQs (1 mark each) in Blueprint 2027. Recent MCQs: deed = Articles of Partnership (2024), no interest on capital without deed (2024), realisation = nominal (2025), deed non-mandatory (2025). Expect ratio-computation and treatment-of-reserves MCQs.", "rationale": "4 MCQ slots; topic rotation across the unit's basics.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Prepare Profit & Loss Appropriation Account with partner's salary, commission (before/after) and interest on capital/drawings.", "answer": "Asked in 2022 (6 marks) and embedded in 2021 (VSA). With Unit I at 24 marks, a 4-mark appropriation question is a plausible 2027 candidate, especially if dissolution takes the 8-mark slot.", "rationale": "Core unit topic; not asked in 2023-2025 as a standalone — 'not asked recently' + high weightage raises probability; fits a 4-mark SA-II slot.", "confidence": "medium", "source": "composed-blueprint-based"},
+    {"question": "State the grounds of dissolution by Court / nature of partners' liability (unlimited, joint).", "answer": "Asked in 2022 (grounds by Court) and 2025 (nature of liability, ambiguous wording). A 2-mark theory version may appear.", "rationale": "Law portion of Unit I; rotates in SA slots.", "confidence": "medium", "source": "composed-blueprint-based"}
+  ],
+  "coverage": {"topicsInSyllabus": 6, "topicsWithQuestions": 6, "note": "All six Unit-I topic clusters are covered by 2021-2025 PYQs."}
+}

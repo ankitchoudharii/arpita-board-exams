@@ -1,0 +1,71 @@
+{
+  "id": "legacy-syl-npo",
+  "name": "Accounting for Non-Profit Organizations (LEGACY SYLLABUS — not in 2026/2027 blueprints)",
+  "blueprintUnit": null,
+  "weightage": 0,
+  "legacyFlag": true,
+  "syllabusTopics": [
+    "Meaning and features of NPOs (clubs, societies, charities); motive — service, not profit; capital fund vs revenue",
+    "Receipts & Payments Account: features, format, capital vs revenue items",
+    "Income & Expenditure Account: features, accrual adjustments, surplus/deficit",
+    "Balance Sheet of an NPO (Capital Fund + Liabilities vs Properties/Assets)",
+    "Subscription accounting: subscription for the year, adjustments for advance/outstanding/arrears (income received in advance, outstanding expenses)",
+    "Legacy, donation, entrance/admission fee, life membership fee — capital vs revenue treatment",
+    "Profit and Loss Adjustment Account (older syllabus item — nature: nominal account)"
+  ],
+  "notes": [
+    {
+      "section": "1. Why this chapter is here",
+      "points": [
+        "The 2021 paper (NB/XII/ACC (NC)/1 — 'New Course') and the 2022 paper contained NPO questions (legacy/donation, motive of NPO, entrance fee, advance subscription, Receipts & Payments features, Income & Expenditure preparation, P&L Adjustment Account).",
+        "The Blueprint 2026 and Blueprint 2027 for Accountancy contain only four units — Partnership Firm, Companies, Analysis of Financial Statements, Cash Flow Statement. NPO accounts are NOT in the 2026/2027 syllabus and were not asked in 2023, 2024 or 2025 papers.",
+        "These questions are retained (flagged) for practice and for older-textbook reference; they do NOT count toward 2027 preparation weightage.",
+        "Classification uncertainty: 2022 Q3 'Profit and Loss Adjustment Account' is most plausibly from the NPO unit (it fits the 2022 paper's NPO cluster) but could also be intended in a partnership sense; flagged in REPORT.md. Either way it is a nominal account."
+      ],
+      "formulas": [],
+      "examples": []
+    },
+    {
+      "section": "2. Receipts & Payments Account vs Income & Expenditure Account",
+      "points": [
+        "Receipts & Payments Account: summary of the cash/bank book; records ALL cash receipts and payments (capital AND revenue; current, past and future periods) on CASH basis; REAL account; starts/ends with cash & bank balances; never shows outstanding/prepaid items.",
+        "Income & Expenditure Account: like the P&L Account of a business; records only REVENUE income and expenses of the CURRENT year on ACCRUAL basis; nominal account; excess of income over expenditure = SURPLUS (added to Capital Fund); excess of expenditure = DEFICIT.",
+        "Capital receipts (legacy, donation if so decided, entrance fee, life membership fee, sale of assets, capital subscription) → Capital Fund (Balance Sheet). Capital payments (purchase of assets, investments) → assets side of Balance Sheet.",
+        "Adjustments while converting R&P to I&E: add outstanding expenses (due but unpaid), prepaid income (received in advance — deduct), income received in advance for earlier years (add to income of that year... standard: income belonging to current year includes opening-in-advance and closing-outstanding logic), accrued income (earned but not received — add), depreciation and bad debts (charge), and items belonging to past/future periods (exclude).",
+        "Subscription computation (NBSE 2022 Q8 pattern): Subscription for the year = members × rate; advance subscription (closing) = opening advance + advance received during year − advance utilised; work through 'received during year' split by year of belonging using opening/closing outstanding and arrears.",
+        "Balance Sheet of NPO: Liabilities & Capital Fund side — Capital Fund (opening + legacy/donations capitalised + entrance fees capitalised + surplus) and liabilities; Assets side — properties/assets (land, building, furniture, investments) + closing cash/bank + outstanding subscriptions (if shown as asset) etc."
+      ],
+      "formulas": [
+        "Surplus/Deficit = Total revenue income − Total revenue expenditure (I&E Account)",
+        "Subscription for the year = Number of members × Annual subscription rate",
+        "Cash received split by year: received = (opening outstanding collected) + (current-year collections) + (advances received)"
+      ],
+      "examples": [
+        {
+          "title": "Income & Expenditure with capital/revenue split (NBSE 2021 Q13b)",
+          "problem": "R.K Sports Club R&P: receipts — cash 10,000, bank 6,500 (opening), donations 10,000, subscriptions 30,000, legacy 8,000, interest 1,400, miscellaneous 3,600; payments — administrative expenses 32,000, repairs 1,600, rent 1,000, investments 8,000, salaries 7,000, furniture 5,200, closing cash 6,000 + bank 8,700. 50% of donations and legacy treated as capital.",
+          "solution": "I&E income: subscriptions 30,000 + interest 1,400 + misc 3,600 + donations 5,000 + legacy 4,000 = 44,000. Expenditure: 32,000 + 1,600 + 1,000 + 7,000 = 41,600. SURPLUS = 2,400. Capital items (Balance Sheet): donations 5,000 + legacy 4,000 added to Capital Fund; investments 8,000 and furniture 5,200 are assets; opening/closing cash-bank are balances. (See acc-2021-q13b.)"
+        },
+        {
+          "title": "Advance subscription (NBSE 2022 Q8)",
+          "problem": "39 members × ₹1,000; received during 2021 ₹50,000; advance at 31.12.2020 ₹10,000; outstanding at 31.12.2021 ₹9,000; outstanding at 31.12.2020 ₹18,000; ₹7,000 of 2020 subscription still in arrears.",
+          "solution": "2020 dues collected in 2021 = 18,000 − 7,000 = 11,000. Cash for 2021 = 39,000 − opening advance 10,000 − closing outstanding 9,000 = 20,000. Advance received during 2021 = 50,000 − 11,000 − 20,000 = 19,000. ADVANCE SUBSCRIPTION AT 31.12.2021 = ₹19,000. (See acc-2022-q8.)"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {"q": "The Receipts and Payments Account is a:", "options": ["Nominal account", "Real account", "Personal account", "Imaginary account"], "answer": 1, "explanation": "It represents cash in hand/bank — a real account (summary of the cash book)."},
+    {"q": "Entrance fee received by a club is:", "options": ["Revenue receipt", "Capital receipt", "Income", "Deferred receipt"], "answer": 1, "explanation": "Entrance fee is a one-time fee on admission — a capital receipt added to the Capital Fund."},
+    {"q": "The excess of income over expenditure in an Income & Expenditure Account is called:", "options": ["Profit", "Surplus", "Gain", "Capital"], "answer": 1, "explanation": "NPOs do not earn 'profit'; the excess is called surplus and is added to the Capital Fund."},
+    {"q": "Income & Expenditure Account is prepared on the basis of:", "options": ["Cash basis", "Accrual basis", "Mixed basis", "Installment basis"], "answer": 1, "explanation": "I&E records income/expenses belonging to the current year whether or not cash is received/paid — accrual basis."},
+    {"q": "Which of the following is a capital receipt?", "options": ["Subscription", "Legacy", "Donation for current expenses", "Rent received"], "answer": 1, "explanation": "Legacy (bequest by will) is a capital receipt unless the body decides to treat part of it as revenue (as in NBSE 2021 Q13b where 50% was treated as revenue)."}
+  ],
+  "repeated": [
+    {"question": "NPO staples (features of R&P / I&E; legacy; entrance fee; motive)", "years": [2021, 2022], "pattern": "2021: legacy (1), motive (1), I&E features (6), I&E preparation (6); 2022: entrance fee (1), P&L Adjustment (1), advance subscription (3), R&P features (3)", "answer": "Asked only in 2021-2022 (the last papers with the older syllabus). Retained for practice; NOT expected for 2027."},
+    {"question": "Income & Expenditure Account preparation from R&P with capital/revenue split", "years": [2021], "pattern": "6 marks (2021 Q13b)", "answer": "See acc-2021-q13b — surplus 2,400."},
+    {"question": "Subscription adjustment (advance/outstanding/arrears)", "years": [2022], "pattern": "3 marks (2022 Q8)", "answer": "See acc-2022-q8 — advance subscription 19,000."}
+  ],
+  "expected": [],
+  "coverage": {"topicsInSyllabus": 7, "topicsWithQuestions": 6, "note": "LEGACY — kept for practice only; not in Blueprint 2026/2027. P&L Adjustment Account classification flagged."}
+}

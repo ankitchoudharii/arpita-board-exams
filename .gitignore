@@ -1,0 +1,17 @@
+# OS noise
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# local server / temp
+*.log
+.node-version
+__pycache__/
+*.pyc
+
+# NOTE: official NBSE PDFs are kept locally on disk in research/sources/
+# (excluded from git push to keep the repo light for GitHub Pages).
+research/sources/

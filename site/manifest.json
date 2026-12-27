@@ -1,0 +1,17 @@
+{
+  "name": "For Arpita — Board Exam Hub",
+  "short_name": "For Arpita",
+  "description": "NBSE Class 12 Commerce board prep: PYQs, repeated & expected questions, notes, quizzes, mock tests.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fdf6f0",
+  "theme_color": "#7c2d4e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

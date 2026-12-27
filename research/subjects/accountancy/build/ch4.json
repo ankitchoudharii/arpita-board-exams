@@ -1,0 +1,106 @@
+{
+  "id": "acc-ch4",
+  "name": "Cash Flow Statement",
+  "blueprintUnit": "IV",
+  "weightage": 10,
+  "syllabusTopics": [
+    "Meaning and features of a Cash Flow Statement; objectives and benefits; Accounting Standard 3 (Revised)",
+    "Cash and cash equivalents; cash flows — inflows and outflows",
+    "Classification of activities: operating, investing and financing activities (with examples, incl. non-cash transactions)",
+    "Preparation: direct method and indirect method; adjustment of net profit for non-cash and non-operating items",
+    "Preparation from Balance Sheets: working notes for purchases/sales of assets, depreciation, dividend, tax, issue/redemption of shares & debentures",
+    "Reconciliation: net increase/decrease in cash = closing cash − opening cash"
+  ],
+  "notes": [
+    {
+      "section": "1. Meaning, Objectives and AS-3",
+      "points": [
+        "Cash Flow Statement (CFS): a statement showing the changes in cash and cash equivalents during a period, classified under operating, investing and financing activities. Prescribed by Accounting Standard 3 (Revised) — NBSE 2025 MCQ.",
+        "Objectives: (i) to provide information on the historical changes in cash and cash equivalents; (ii) to assess the enterprise's ability to generate cash and utilise it (future cash needs); (iii) to show the financial planning of the enterprise — NBSE treats CFS as prepared for SHORT-RANGE financial planning (2025 MCQ); (iv) to help users evaluate dividends, financing needs and liquidity.",
+        "Cash = cash in hand + demand deposits + money orders; Cash equivalents = short-term, highly liquid investments readily convertible into known amounts of cash (subject to insignificant risk of value change) — e.g., temporary investments with maturity within 3 months.",
+        "Cash deposited into bank / withdrawal from bank = NO cash flow (internal conversion within cash & cash equivalents) — NBSE 2024 Q17(iv).",
+        "Non-cash transactions (e.g., depreciation, transfer to reserves, issue of bonus shares, acquisition of assets by issuing shares) are NOT shown in the CFS; they are disclosed separately if material."
+      ],
+      "formulas": [],
+      "examples": []
+    },
+    {
+      "section": "2. Classification of Activities",
+      "points": [
+        "OPERATING activities: principal revenue-producing activities — cash receipts from sale of goods/services; cash payments for inventory, expenses, tax (unless specifically associated with investing/financing). Items: cash sales/collections, payment to suppliers, operating expenses, income tax paid, interest/idled... (NBSE convention: interest paid on debentures/loans shown as FINANCING outflow; dividend PAID = financing outflow; dividend RECEIVED and interest RECEIVED = investing/operating per AS-3 — NBSE practice varies; follow the paper's internal choice).",
+        "INVESTING activities: purchase and sale of long-term assets and other long-term investments — purchase/sale of fixed assets, intangibles, investments (non-current AND current investments), loans given by the enterprise.",
+        "FINANCING activities: changes in the size and composition of owner's capital and borrowings — issue/repurchase of shares, issue/redemption of debentures and borrowings, raising of long-term/short-term borrowings (cash credit), repayment of borrowings, dividend paid.",
+        "NBSE classification reminders: proceeds from issue of shares = financing INFLOW; redemption of debentures = financing OUTFLOW; purchase of machinery = investing OUTFLOW; sale of machinery/current investments = investing INFLOW; interest paid on debentures = financing OUTFLOW (added back to net profit in the operating section when the indirect method starts from post-interest profit); income tax paid = operating OUTFLOW; proposed dividend provision = non-cash (only the amount actually paid is an outflow).",
+        "Examples drill (NBSE 2024 Q17): purchase of inventory for cash → operating outflow; sale of goods costing 10,000 for 12,000 cash → operating INFLOW of 12,000 (full price); shares issued for cash → financing inflow; cash deposited into bank → no flow."
+      ],
+      "formulas": [],
+      "examples": []
+    },
+    {
+      "section": "3. Preparation — Indirect Method (NBSE standard)",
+      "points": [
+        "Step 1 — Operating section: start with Net Profit (or Loss) before tax/extraordinary items as derived from the movement in Reserves & Surplus (R&S closing − R&S opening + dividend paid + transfers...); ADD back non-cash/non-operating items: depreciation, amortisation/writing off of goodwill, loss on sale of assets, interest paid (if shown in financing), provision creations; DEDUCT: profit on sale of assets, items of investing/financing nature already included in profit.",
+        "Step 2 — Working capital adjustments: increase in current assets (inventories, receivables) = OUTFLOW; decrease = INFLOW; increase in current liabilities (payables, outstanding expenses) = INFLOW; decrease = OUTFLOW. Exclude proposed dividend provision and short-term borrowings (financing items).",
+        "Step 3 — Investing section: purchases/sales of fixed assets and investments (derive purchases from the fixed asset account: opening − depreciation − WDV sold + purchases = closing).",
+        "Step 4 — Financing section: share issue, debenture issue/redemption, borrowings raised/repaid, dividend paid, interest paid.",
+        "Step 5 — Reconcile: A + B + C = net increase/decrease in cash; opening cash + change = closing cash (must match the Balance Sheets).",
+        "Deriving Net Profit: ΔR&S = NP − dividend paid − transfers to reserves...; if a proposed-dividend provision exists: dividend PAID during the year = opening provision (usually); the closing provision is the current proposal (non-cash). NBSE 2023 Q23 required NP = R&S movement without further adjustment for reconciliation — always RECONCILE and adopt the NP figure that ties (documented in the answers).",
+        "Direct method (for completeness): major categories of gross cash receipts and payments (receipts from customers; payments to suppliers, employees, others) — NBSE papers use the indirect method."
+      ],
+      "formulas": [
+        "Net Profit (derived) = Δ Reserves & Surplus + Dividend paid + Transfers (as applicable)",
+        "Purchase of fixed assets = Closing TFA − (Opening TFA − Depreciation − WDV of assets sold)",
+        "Sale proceeds adjustments: Profit on sale = Sale proceeds − WDV (deduct); Loss on sale = WDV − Sale proceeds (add back)",
+        "Reconciliation: Operating + Investing + Financing = Closing cash − Opening cash"
+      ],
+      "examples": [
+        {
+          "title": "Complete CFS with machine sale (NBSE 2022 pattern)",
+          "problem": "Share capital 4,60,000→8,50,000; R&S 2,40,000→1,70,000; 10% debentures 2,00,000→1,80,000; TFA 5,00,000→7,00,000; inventories 2,10,000→2,50,000; receivables 1,40,000→1,90,000; cash 50,000→60,000. Machine costing 70,000 (depreciation 10,000) sold for 50,000; dividend paid 80,000; depreciation 20,000.",
+          "solution": "NP = 1,70,000 − 2,40,000 + 80,000 = 10,000. Loss on sale = 60,000 − 50,000 = 10,000. Purchases = 7,00,000 − (5,00,000 − 60,000 − 20,000) = 2,80,000. Operating: 10,000 + 20,000 + 10,000 − 40,000 − 50,000 = (50,000). Investing: −2,80,000 + 50,000 = (2,30,000). Financing: +3,90,000 − 20,000 − 80,000 = 2,90,000. Net +10,000 = 60,000 − 50,000 ✓. (See acc-2022-q23.)"
+        },
+        {
+          "title": "CFS with accumulated losses and share issue expenses (NBSE 2025 pattern)",
+          "problem": "Sewak Limited: R&S (50,000)→(3,35,000); PP&E 2,00,000→1,40,000; machine costing 70,000 (depreciation 40,000) sold for 30,000; depreciation 1,40,000; share issue expenses 15,000 written off from P&L; debentures 2,00,000→4,00,000; cash credit 30,000→22,000; NCI 3,00,000→5,00,000.",
+          "solution": "NP = −3,35,000 − (−50,000) = loss 2,85,000. Machine WDV 30,000 sold at 30,000 → no profit/loss. PP&E purchases = 1,40,000 − (2,00,000 − 30,000 − 1,40,000) = 1,10,000. Operating: −2,85,000 + 1,40,000 + 15,000 − 50,000 − 70,000 + 48,000 + 10,000 = (1,92,000). Investing: −1,10,000 − 2,00,000 + 30,000 = (2,80,000). Financing: +3,00,000 + 2,00,000 − 8,000 − 15,000 = 4,77,000. Net +5,000 = 25,000 − 20,000 ✓. (See acc-2025-q25a.)"
+        }
+      ]
+    },
+    {
+      "section": "4. CFS Format (NBSE presentation)",
+      "points": [
+        "Heading: 'Cash Flow Statement of ... for the period ended ...'.",
+        "A. Cash Flow from Operating Activities: Net profit before tax & extraordinary items → adjustments (depreciation, amortisation, loss/profit on sale, interest) → operating profit before working capital changes → changes in working capital → cash generated from operations → less: tax paid → NET CASH FROM OPERATING ACTIVITIES.",
+        "B. Cash Flow from Investing Activities: purchase/sale of fixed assets, investments; loans given/repaid (as per terms) → NET.",
+        "C. Cash Flow from Financing Activities: share/debenture issue, borrowings, repayments, dividend paid, interest paid (NBSE convention) → NET.",
+        "Net increase/decrease in cash (A+B+C); Add: opening cash & cash equivalents; Closing cash & cash equivalents — must agree with the Balance Sheet.",
+        "Notes/working notes: derivation of purchases, NP, dividend paid, tax paid; disclosure of non-cash transactions."
+      ],
+      "formulas": [],
+      "examples": []
+    }
+  ],
+  "mcqs": [
+    {"q": "Under which Accounting Standard is the Cash Flow Statement prepared?", "options": ["AS-4 (Revised)", "AS-1 (Revised)", "AS-5 (Revised)", "AS-3 (Revised)"], "answer": 3, "explanation": "AS-3 (Revised) deals with Cash Flow Statements (NBSE 2025 MCQ)."},
+    {"q": "Cash Flow Statement is prepared for financial planning of:", "options": ["Long range", "Medium range", "Short range", "Very long range"], "answer": 2, "explanation": "CFS covers a short accounting period and helps near-term liquidity planning (NBSE 2025 MCQ; standard answer)."},
+    {"q": "Depreciation charged during the year is:", "options": ["An operating inflow", "An operating outflow", "A non-cash item", "An investing outflow"], "answer": 2, "explanation": "Depreciation involves no cash movement — it is added back to net profit in the operating section (NBSE 2022 Q2 asked for two non-cash items)."},
+    {"q": "Cash deposited into bank results in:", "options": ["Cash inflow", "Cash outflow", "No cash flow", "Investing inflow"], "answer": 2, "explanation": "Both cash and bank are within cash & cash equivalents — an internal conversion (NBSE 2024 Q17)."},
+    {"q": "Dividend paid by a company is a cash flow from:", "options": ["Operating activities", "Investing activities", "Financing activities", "Exceptional items"], "answer": 2, "explanation": "Dividend PAID is a financing outflow; dividend RECEIVED may be operating or investing per AS-3."},
+    {"q": "Purchase of machinery is a cash flow from:", "options": ["Operating activities", "Investing activities", "Financing activities", "Non-cash activity"], "answer": 1, "explanation": "Purchase/sale of fixed assets is an investing activity."},
+    {"q": "An increase in current liabilities during the year results in:", "options": ["Cash outflow in operating activities", "Cash inflow in operating activities", "Cash inflow in financing activities", "No cash flow"], "answer": 1, "explanation": "Higher payables/outstandings mean expenses/purchases not yet paid in cash — a source (inflow) in the working-capital adjustment."},
+    {"q": "Which of the following is a cash equivalent?", "options": ["Goodwill", "Short-term investments readily convertible into cash with insignificant risk", "Stock-in-trade", "Trade receivables"], "answer": 1, "explanation": "Cash equivalents are short-term, highly liquid investments readily convertible into known cash amounts (e.g., temporary investments with short maturity)."},
+    {"q": "Interest paid on debentures, as per the NBSE treatment, is shown under:", "options": ["Operating activities", "Investing activities", "Financing activities", "Not shown"], "answer": 2, "explanation": "NBSE solutions show interest paid on debentures/loans as a financing outflow (added back to profit in the operating section when starting from post-interest profit). Classification does not affect the reconciliation."},
+    {"q": "Sale of goods costing ₹10,000 for ₹12,000 in cash results in a cash inflow of:", "options": ["₹2,000", "₹10,000", "₹12,000", "Nil"], "answer": 2, "explanation": "The full sale price (₹12,000) is the cash inflow; the ₹2,000 profit is part of it (NBSE 2024 Q17)."}
+  ],
+  "repeated": [
+    {"question": "Prepare a Cash Flow Statement from two Balance Sheets with additional information", "years": [2021, 2022, 2023, 2024, 2025], "pattern": "TWO questions EVERY year — 2021 Q16a/b (10+10); 2022 Q23/24 (10+10); 2023 Q23/24 (10+10); 2024 Q25a/b (8+8, internal choice); 2025 Q25a/b (8+8, internal choice). Blueprint 2027 keeps one 8-mark LA-II with internal choice in Unit IV.", "answer": "The single most reliable 8-mark question in the paper. Master the 5-step indirect method; derive NP from R&S movement; derive purchases from the fixed asset account; reconcile to the cash movement. See acc-2021-q16a/b, acc-2022-q23/24, acc-2023-q23/24, acc-2024-q25a/b, acc-2025-q25a/b."},
+    {"question": "MCQs on AS-3 / classification / non-cash items", "years": [2022, 2024, 2025], "pattern": "2022 Q2 (non-cash items, 1 mark); 2024 Q17 (inflow/outflow/no flow, 2 marks); 2025 Q9/Q10 (planning range; AS-3, 1 mark each)", "answer": "Unit IV gets 2 MCQ slots in Blueprint 2027 — classification and AS-based questions are near-certain. See acc-2022-q2, acc-2024-q17, acc-2025-q9/q10."},
+    {"question": "Treatment of dividend (paid/proposed provision) and tax in CFS", "years": [2021, 2022, 2023, 2025], "pattern": "Interim dividend 2021; proposed dividend provision 2022/2023; income tax paid + provision 2025", "answer": "Dividend PAID (opening provision) = financing outflow; closing proposed-dividend provision = non-cash appropriation. Tax paid = operating outflow; provision movement gives the current charge. See acc-2021-q16a, acc-2022-q24, acc-2023-q23, acc-2025-q25b."}
+  ],
+  "expected": [
+    {"question": "Prepare a Cash Flow Statement (indirect method) from two Balance Sheets with adjustments (depreciation, sale of asset, dividend/interest/tax) — 8 marks, internal choice.", "answer": "Guaranteed: asked every year 2021-2025, twice in the 2024/2025 papers as an internal-choice pair. The 2027 blueprint keeps exactly one 8-mark LA-II for Unit IV. Expect: NP from R&S movement; one asset sale with profit/loss; one financing flow (dividend/interest/borrowings); working-capital changes; reconciliation to closing cash.", "rationale": "5/5 years; blueprint weightage 10 marks with a dedicated LA-II slot; internal choice means it is one of the two 8-mark questions.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "MCQs (2 × 1 mark): AS reference; classification of a cash flow (inflow/outflow/no flow); cash equivalents; effect of a transaction on activities.", "answer": "Unit IV gets 2 MCQ slots in 2027. Recent: AS-3 (2025), short-range planning (2025), cash-deposit-no-flow (2024). Expect fresh classification items (e.g., tax paid, buy-back, sale of current investments).", "rationale": "Blueprint allocation + 3-year MCQ recurrence.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "State the objectives/benefits of CFS; define cash and cash equivalents; classify a list of transactions.", "answer": "A 2-mark SA-I in Unit IV is possible if the paper uses general choice; the 2024 paper used Q17 (classification, 2 marks) when Unit IV had no SA slot. Watch for a classification table question.", "rationale": "Topic rotation; 2024 precedent.", "confidence": "medium", "source": "composed-blueprint-based"}
+  ],
+  "coverage": {"topicsInSyllabus": 6, "topicsWithQuestions": 6, "note": "All Unit-IV clusters covered; direct method not explicitly asked (indirect method dominates NBSE papers)."}
+}

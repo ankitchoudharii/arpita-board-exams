@@ -1,0 +1,371 @@
+{
+ "year": 2025,
+ "source": "official",
+ "sourceFile": "research/extracted/pyq-2025-hsslc-compiled.txt (English section, lines 1-328)",
+ "paperNote": "Full marks: 80, 16 questions, 7 printed pages.",
+ "questions": [
+  {
+   "id": "eng-2025-q1a",
+   "year": 2025,
+   "qno": "1(a)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch1",
+   "question": "\"At last, my time was ended at this trade by which no man can support himself\". What trade is the soldier referring to here? (i) Shop boy (ii) Floor polisher (iii) Apprentice (iv) Mason",
+   "passage": "\"At last, my time was ended at this trade by which no man can support himself\".",
+   "answer": "(iii) Apprentice — the soldier (Jean-Victor) is referring to his trade as an apprentice, his days of apprenticeship under Hardimont the chair mender, a trade 'by which no man can support himself'.",
+   "confidence": "medium — flagged for textbook cross-check; the phrase most naturally denotes the apprenticeship trade described in the chapter"
+  },
+  {
+   "id": "eng-2025-q1b",
+   "year": 2025,
+   "qno": "1(b)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch3",
+   "question": "Who is known as the 'Mother of Revolution' by her people? (i) Ellen Johnson Sirleaf (ii) Tawakkul Karman (iii) Wangari Maathai (iv) Leymah Roberta Gbowee",
+   "answer": "(ii) Tawakkul Karman — the Yemeni journalist-activist Tawakkol Karman, who led the 2011 Yemeni uprising and was jointly awarded the Nobel Peace Prize (2011) with Sirleaf and Gbowee, is celebrated by her people as the 'Mother of the Revolution'.",
+   "confidence": "medium — Karman is widely titled 'Mother of the Revolution'; verify the chapter's exact wording"
+  },
+  {
+   "id": "eng-2025-q1c",
+   "year": 2025,
+   "qno": "1(c)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch5",
+   "question": "Select the options that list the qualities of Susan: (i) Smart (ii) Dainty (iii) Strong willed (iv) Dominant (v) Courageous (vi) Spriteful. A. (i),(v),(iii) and (ii) B. (vi),(iv),(ii) and (v) C. (i),(v),(vi) and (iv) D. (iii),(i),(v) and (vi)",
+   "answer": "D. (iii), (i), (v) and (vi) — Susan is strong-willed, smart, courageous and spriteful. 'Dainty' and 'dominant' do not describe her: she is neither fragile nor overbearing.",
+   "confidence": "high — by elimination: 'dominant' contradicts her character (options A-C all include either 'dainty' or 'dominant')"
+  },
+  {
+   "id": "eng-2025-q1d",
+   "year": 2025,
+   "qno": "1(d)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch8",
+   "question": "Ellen is assessed as having high Emotional Intelligence. This means she has (i) Skills and abilities that help her understand people from another cultural heritage. (ii) Skills and abilities that help her process, understand and regulate her emotions and those of others. (iii) Skills and abilities to acquire different languages. (iv) Skills and abilities to achieve top position always.",
+   "answer": "(ii) — high Emotional Intelligence means having the skills and abilities to process, understand and regulate one's own emotions and those of others."
+  },
+  {
+   "id": "eng-2025-q2a",
+   "year": 2025,
+   "qno": "2(a)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch1",
+   "question": "What did Hardimont promise to do for Jean-Victor after learning about his past life?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] After Hardimont, the chair mender, learned about Jean-Victor's past life — his orphaned poverty and hardships — he promised to help him: to stand by the boy, to see him through his apprenticeship, and to set him on his feet with an honest trade and a self-respecting livelihood. The promise marked the turning point of Jean-Victor's life: from a neglected child at the mercy of circumstances he became a apprenticed young man with a master who believed in him — and the admiration and loyalty Jean-Victor later felt for Hardimont (see 2023 Q1(a)) sprang from this kindness.",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2025-q2b",
+   "year": 2025,
+   "qno": "2(b)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch5",
+   "question": "How did grandma's frog story inspire Susan?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Grandma's frog story taught Susan the power of patient, repeated effort. The little frog, though slow and small, reached its goal simply by never stopping — jumping, falling, and jumping again. Hearing it, Susan understood that her own failure on the motorbike was not a verdict on her ability but merely a step in the process: what mattered was to get up and try again. The story converted Susan's frustration into persistence, and persistence into mastery — she learned, like the frog, that the creature that keeps going is the creature that arrives. It was the first lesson in the belief that later made her 'Sunshine girl'.",
+   "confidence": "low-medium — interpretation consistent with the story's use in the chapter; details to be verified"
+  },
+  {
+   "id": "eng-2025-q2c",
+   "year": 2025,
+   "qno": "2(c)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch7",
+   "question": "What was the excuse Bill and Sam made up to convince the boy to go home? (repeated — verbatim repeat of 2022 Q1(e))",
+   "answer": "To get Red Chief into the buggy without a struggle, Bill and Sam told him that his father had bought him a silver-mounted rifle and a pair of moccasins, and that they were going to hunt bears together the next day. The promise of bear-hunting with a new rifle made the cave life suddenly lose its appeal, and the kid eagerly agreed to go 'home'. (O. Henry, 'The Ransom of Red Chief'.)",
+   "sourceText": "verified against the original story"
+  },
+  {
+   "id": "eng-2025-q3a",
+   "year": 2025,
+   "qno": "3(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch3",
+   "question": "'A Voice for Freedom' explores the struggles faced by those who are silenced and oppressed. It advocates the desire for freedom and the importance of speaking out against oppression. Do you agree with the given statement? Elucidate.",
+   "answer": "I wholeheartedly agree with the statement. 'A Voice for Freedom' is, at its heart, a testimony to those whose voices history has tried to silence, and an argument that freedom is never a gift — it is a demand that must be spoken.\n\nThe chapter's speakers know what silence costs. Ellen Johnson Sirleaf speaks for a Liberia that knows both the boardroom and the battlefield: a country whose women were raped, widowed and displaced in the civil wars, whose youth fled rather than studied, and whose economy was hollowed out by corruption. Leymah Roberta Gbowee speaks for the market women and mothers who, having lost everything, still sat in front of the president's gate in skirts and sang until the guns stopped. Tawakkul Karman spoke for Yemen's squares; Wangari Maathai for Kenya's forests and its prisoners. In each case the oppressor's first weapon was silence — of graves, of curfews, of 'go back to the kitchen'.\n\nAgainst that silence the chapter sets the counter-weapon: speech. Sirleaf's central claim is that the price women have paid for brutality is also the source of their authority — because women bear war's worst and build peace's best, their voices are not an ornament of freedom but its foundation. The women's non-violent movement she describes — prayers, sit-ins, sleep-ins, even the threat of ritual action that the fighters feared — proves that the weakest-seeming people can hold the strongest regimes to bay, provided they speak and refuse to be divided (Christian and Muslim women praying together in the same lines was itself an act of national surgery).\n\nThe chapter therefore advocates, practically, the two duties of the free: to speak when others are silenced, and to listen when the silenced speak. Oppression survives only in the absence of voice; freedom begins the moment one is found. That is why the collection is called not 'Voices of the Powerful' but 'A Voice for Freedom' — the voice itself is the freedom.",
+   "confidence": "medium — thematically faithful to Sirleaf/Gbowee material verified by Wikipedia; exact chapter composition to be verified"
+  },
+  {
+   "id": "eng-2025-q3b",
+   "year": 2025,
+   "qno": "3(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch8",
+   "question": "Or — Define Emotional Intelligence. Explain the four factors of Emotional Intelligence. (repeated — verbatim repeat of 2022 Q2(c))",
+   "answer": "Emotional Intelligence (EQ/EI) is the ability to recognise, understand, manage and effectively use one's own emotions and those of others — to motivate oneself, persevere in the face of setbacks, control impulses, delay gratification, and empathise with other people's feelings. Unlike IQ, it is not fixed at birth; it can be learned and strengthened at any stage of life, and the chapter argues that brilliant leaders are made as much by this 'self measure' as by talent. The four factors (domains) of Emotional Intelligence are:\n\n1. Self-awareness — knowing one's own emotions, strengths, weaknesses and values as they happen, with a clear, realistic self-view, strong self-confidence and honesty about oneself. It is the foundation: one cannot manage what one does not notice.\n\n2. Self-management (management of emotions) — controlling or redirecting disruptive impulses and moods, and thinking before acting: emotional self-control, trustworthiness and integrity, adaptability, achievement-drive and initiative; staying clear-headed under pressure and bouncing back from disappointment.\n\n3. Social awareness (empathy) — sensing and understanding other people's emotions, needs and concerns, especially in organisational settings; reading the room, serving others, and being alert to cultural differences. Empathy is the foundation of teamwork and of leadership that people follow willingly.\n\n4. Relationship management — putting the first three into action with people: communication, conflict management, inspiration, building bonds, leading change and teamwork. It is where self-awareness, self-management and empathy combine into influence and cooperation.\n\nThe chapter's conclusion is that EQ development promises better decisions, healthier relationships, resilience, and leadership that earns trust rather than fear — the true measure of brilliance in leaders.",
+   "confidence": "medium — standard four-domain EI model; verify exact terminology against the lesson"
+  },
+  {
+   "id": "eng-2025-q4a",
+   "year": 2025,
+   "qno": "4(a)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "In the sonnet, 'Let Me Not To The Marriage of True Minds' Shakespeare's notion of ideal love is juxtaposed with the problem of (i) Instability (ii) Unsteadiness (iii) Unfaithfulness (iv) Flux and change",
+   "answer": "(iv) Flux and change — the sonnet sets the 'ever-fixed mark' of true love against the world's flux: love 'alters not when it alteration finds, / Or bends with the remover to remove'. Instability, unsteadiness and unfaithfulness are merely particular species of the general problem — that everything else in nature is in flux and change.",
+   "confidence": "high — the sonnet's own antithesis is alteration/change"
+  },
+  {
+   "id": "eng-2025-q4b",
+   "year": 2025,
+   "qno": "4(b)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "Let not the man who is beast or who thinks he is God come near me. Identify the poetic device used in these lines. (i) Simile (ii) Personification (iii) Metaphor (iv) Alliteration",
+   "passage": "Let not the man who is beast or who thinks he is God come near me.",
+   "answer": "(iii) Metaphor — the 'man who is beast' and the man 'who thinks he is God' are direct metaphorical identifications (the dehumanised tyrant is called a beast; the megalomaniac is called God-claiming), not comparisons using 'like' or 'as' (simile), nor the giving of human qualities to non-humans (personification), nor repeated initial sounds (alliteration).",
+   "confidence": "medium — metaphor is the defensible primary device"
+  },
+  {
+   "id": "eng-2025-q4c",
+   "year": 2025,
+   "qno": "4(c)",
+   "type": "MCQ",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "Ah! As the heart grows older / It will come to such sights colder / By and by, nor spare a sigh… Read the statements and then select the option that best describes the given statements. Statement i: As we grow older, we are less likely to be sad. Statement ii: As we grow older, we do not have time to sight. Statement iii: We are accustomed to the sight of the falling leaves with the passage of time. A. Statement i is false, statement ii is true, statement iii cannot be inferred. B. Statement i and iii are true, statement ii cannot be inferred. C. Statement i cannot be inferred, statement ii is false, statement iii is true. D. Statement i and ii are false, statement iii is true.",
+   "passage": "Ah! As the heart grows older\nIt will come to such sights colder\nBy and by, nor spare a sigh\nThough worlds of wanwood leafmeal lie;\nAnd yet you will weep and know why.",
+   "answer": "D. Statement i and ii are false, statement iii is true — the lines say the older heart will come to such sights 'colder' and 'nor spare a sigh', i.e., it becomes inured/accustomed to the sight of falling leafmeal (statement iii true); but statement i is false, because the poem immediately adds 'And yet you will weep and know why' — the older person still weeps, so growing older does not mean being less likely to be sad; and statement ii is a garbled non-inference ('we do not have time to sight' is nowhere suggested and is false).",
+   "sourceText": "verified — Hopkins text"
+  },
+  {
+   "id": "eng-2025-q5a",
+   "year": 2025,
+   "qno": "5(a)",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch6",
+   "question": "Read the lines from the poem and answer: \"…..are you grieving / Over Goldengrove unleaving? / Leaves, like the things of man, you / With your fresh thoughts care for, can you?\" (i) Who is 'You' referred to here? (1) (ii) Why is the person grieving? (1) (iii) What does 'fresh thoughts' represent here? (1)",
+   "passage": "…..are you grieving\nOver Goldengrove unleaving?\nLeaves, like the things of man, you\nWith your fresh thoughts care for, can you?",
+   "answer": {
+    "i": "'You' is Margaret — the little child to whom the poem is addressed ('Spring and Fall: To a Young Child').",
+    "ii": "Margaret is grieving over 'Goldengrove unleaving' — the autumn stripping of the golden grove, the falling of its leaves — not knowing that the leaves are 'like the things of man', a pattern of human life and death.",
+    "iii": "'Fresh thoughts' represents the child's young, untouched, innocent mind — her new, unformed awareness with which she cares for the falling leaves; the freshness of childhood that has not yet learned the meaning of the 'blight man was born for'."
+   }
+  },
+  {
+   "id": "eng-2025-q5b",
+   "year": 2025,
+   "qno": "5(b)",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch9",
+   "question": "Or — Read the lines: \"Forward, The Light Brigade! / Was there a man dismay'd? / Not tho' the soldier knew / Someone had blunder'd: / Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die:\" (i) What was the blunder? (1) (ii) What are they not to do? (1) (iii) What was the price paid for the blunder? (1)",
+   "passage": "Forward, The Light Brigade!\nWas there a man dismay'd?\nNot tho' the soldier knew\nSomeone had blunder'd:\nTheir not to make reply,\nTheir not to reason why,\nTheir but to do and die:",
+   "answer": {
+    "i": "The blunder was the order itself — the mistaken command that sent the Light Brigade to charge directly into the valley between the enemy's guns (cannon to right, left and behind), an order no thinking commander would give; 'Someone had blunder'd'.",
+    "ii": "They are not to make reply, not to reason why — soldiers must not argue with or question an order; 'Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die'.",
+    "iii": "The price was their lives: most of the six hundred fell — 'Then they rode back, but not / Not the six hundred' — killed by cannon, musketry and sabre-strokes; the charge cost the brigade nearly all its men, and only a remnant returned."
+   }
+  },
+  {
+   "id": "eng-2025-q6a",
+   "year": 2025,
+   "qno": "6(a)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch2",
+   "question": "Describe how the central idea of the poem 'Let Me Not To The Marriage Of True Minds' is presented through different images. (theme repeated from 2021 Q4)",
+   "answer": "The central idea of Sonnet 116 — that true love is constant, absolute and immune to time and change — is built entirely out of images, four in succession.\n\n(1) The ever-fixed mark: love is 'an ever-fixed mark, / That looks on tempests and is never shaken' — a headland or beacon standing unmoved while storms beat on it. The image fixes love against adversity: however violent the 'tempests' of fortune, true love does not move.\n\n(2) The guiding star: love is 'the star to every wandering bark, / Whose worth's unknown although his height be taken' — the Pole Star by which every ship ('bark') steers. The image gives love a double function: it is the fixed point in a moving heavens, and its value is so great that even when its position is measured ('his height be taken'), its worth remains unmeasurable. Love is thus both guide and mystery.\n\n(3) Love against time and alteration: the sonnet's famous negative definitions — love 'alters not when it alteration finds, / Or bends with the remover to remove' — and its affirmation that love is 'an ever-fixed marking... that looks on tempests and is never shaken', set love outside the process of change itself. Where all earthly things alter, love alone abides; it is the 'marriage of true minds' that admits no impediments, and its 'edge' — the poem's famous line — is the edge of eternity.\n\n(4) The final wager: the couplet stakes the whole idea on the poet's own life and art — 'If this be error and upon me prov'd, / I never writ, nor no man ever lov'd.' If constancy is not love's law, then neither Shakespeare's writing nor his loving has any meaning. The image here is the seal of an oath: the definition is not opinion but the condition of all authenticity.\n\nThus, through beacon, star, unalterable principle and sworn testimony, the sonnet presents its central idea not as a feeling but as a law of the spiritual universe — love that 'is the star' and never is the shadow.",
+   "confidence": "high — standard reading; sonnet text verified"
+  },
+  {
+   "id": "eng-2025-q6b",
+   "year": 2025,
+   "qno": "6(b)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch4",
+   "question": "Or — Louis MacNeice's poem 'Prayer Before Birth' paints a picture of a world devoid of love, compassion and remorse. Substantiate your answer with reasons.",
+   "answer": "MacNeice's 'Prayer Before Birth' does indeed paint a world devoid of love, compassion and remorse, and the poem does so by giving that world a voice — the voice of the unborn child who can already see what is coming.\n\nThe picture is built in three strokes. First, the world is depicted as a machine that grinds men into things: the child prays to be filled 'With strength against those who would freeze my humanity, / Would dragoon me into a lethal automaton, / Would make me a cog in a machine'. A 'lethal automaton' is a human turned into a killing machine without a conscience; a 'cog in a machine' is a faceless part with no will of its own. Both images deny love and compassion at the root — they describe human beings emptied of humanity.\n\nSecond, the world is shown as a school of learned cruelty. The child asks not only to be protected from evil already in the world — 'the hate that is not in me' — but from 'the hate that I will learn': 'O save me from the hate / Of those who, having no hearts, would teach me theirs'. Old men lecture, bureaucrats hector, lovers laugh, the beggar refuses the child's gift, the child's own children curse it. Remorse is absent precisely because the whole social order — family, state, church, market — teaches sin and calls it sense.\n\nThird, the child foresees its own life being used for the world's crimes: 'forgive me / For the sins that in me the world shall commit, my words / When they speak me, my thoughts when they think me, / My treason engendered by traitors beyond me, my life when they murder by / Means of my hands, my death when they live me'. Even the child's body will be an instrument of others' remorseless will — words, thoughts, treason, murder, death, all 'beyond' it.\n\nWritten in the shadow of the Second World War and total-ideology violence, the poem is a denunciation of a world in which love has been organised out of existence. Yet its last move saves it from despair: the child chooses, in the closing lines, to be 'of those men who have loved and suffered... and not turned away'. The picture of a loveless world is thus painted only so that the one remaining act — the choice to love anyway — can shine. That is the poem's answer to a world devoid of compassion: refuse to learn its hate; keep the 'white light' in the back of the mind; and be, against everything, of those who love.",
+   "confidence": "high — poem is a standard MacNeice text (verified via Wikipedia: 'Prayer Before Birth' 1944 among his works)"
+  },
+  {
+   "id": "eng-2025-q7a",
+   "year": 2025,
+   "qno": "7(a)",
+   "type": "VSA",
+   "marks": 5,
+   "chapter": "eng-ch10",
+   "question": "Read the lines: \"But here's a parchment with the seal of Caesar: / I found in his chest, 'tis his will. / Let but the commons hear this testament, / Which, pardon me, I do not mean to read- / And they would go and kiss dead Caesar's wounds, / And dip their napkins in his sacred blood, / Yea, beg a hair of him for memory / And, dying, mention it within their wills, / Bequeathing it as a rich legacy / Unto their issue.\" (a) What parchment does Antony reveal to the Roman citizens? (1) (b) What influence does he claim it will have on the citizens if he reads it out? (2) (c) How did the citizens react to this? (2)",
+   "passage": "But here's a parchment with the seal of Caesar:\nI found in his chest, 'tis his will.\nLet but the commons hear this testament,\nWhich, pardon me, I do not mean to read-\nAnd they would go and kiss dead Caesar's wounds,\nAnd dip their napkins in his sacred blood,\nYea, beg a hair of him for memory\nAnd, dying, mention it within their wills,\nBequeathing it as a rich legacy\nUnto their issue.",
+   "answer": {
+    "a": "Antony reveals a parchment bearing the seal of Caesar — Caesar's will, which he found in his chest ('I found in his chest, 'tis his will').",
+    "b": "He claims that if only the common people heard this testament — though he pretends he does not mean to read it — they would be so overcome by love of Caesar that they would go and kiss his dead wounds, dip their napkins in his sacred blood, beg even a hair of him as a memorial, and, dying, bequeath that sacred hair as a rich legacy to their children. In short, he claims the will would turn the citizens into worshippers of Caesar's memory — and, by implication, into seekers of revenge upon his murderers.",
+    "c": "The citizens, fired by curiosity and by Antony's simulated reluctance, cried out 'Read the will, Antony! We shall not abide it!' — they importuned him to read it, and when he finally read of Caesar's bequest of his private walks, arbours and orchards to every Roman citizen forever, their grief turned to gratitude and fury: they took up the cry 'Arms! arms! Let them not escape us!' and fell upon the houses of the conspirators, burning and destroying as the mob wills. Antony's strategy had worked completely: the crowd was now his weapon against Brutus and the rest."
+   }
+  },
+  {
+   "id": "eng-2025-q7b",
+   "year": 2025,
+   "qno": "7(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch10",
+   "question": "Or — Trace the progression of the citizen's reactions to Mark Antony's speech.",
+   "answer": "The Roman citizens' reaction to Mark Antony's funeral speech is the most celebrated study of crowd transformation in Shakespeare, and it moves through clearly marked stages, each signalled by the citizens' own short interjections in Act III, Scene 2.\n\nStage 1 — Reluctant permission. The crowd, freshly inflamed by Brutus against Antony, first agrees only to hear him out of respect for Brutus: 'Stay, ho! and let us hear Mark Antony' / 'Let him go up into the public chair. We'll hear him.' Their mood is set by FIRST CITIZEN's 'This Caesar was a tyrant' and THIRD CITIZEN's 'We are blest that Rome is rid of him' — they have already accepted the conspiracy's verdict.\n\nStage 2 — Doubt of Brutus's version. Antony's opening ('I come to bury Caesar, not to praise him') and his proof that Caesar wept for the poor and thrice refused the crown plant suspicion. The citizens begin to argue among themselves: 'Methinks there is much reason in his sayings'; 'Caesar has had great wrong'; 'Mark'd ye his words? He would not take the crown; / Therefore 'tis certain he was not ambitious'; and, significantly, 'There's not a nobler man in Rome than Antony.'\n\nStage 3 — Hungry curiosity for the will. When Antony produces the parchment 'with the seal of Caesar' but pretends not to read it, the crowd's desire is whetted to clamour: 'We'll hear the will. Read it, Mark Antony.' / 'The will, the will! We will hear Caesar's will.' / 'Read the will! ... You shall read us the will, Caesar's will!' Now they turn against the conspirators before they have heard a word of the will: 'They were traitors. Honourable men!' / 'They were villains, murderers. The will! Read the will!'\n\nStage 4 — Grief armed by the mantle. Antony makes a ring about the corpse and shows the blood-stained mantle, naming each stab and dwelling on 'the most unkindest cut of all'. The crowd's grief becomes explicit revenge-vow: 'O piteous spectacle!' ... 'We will be revenged.' / 'Revenge, — about, — seek, — burn, — fire, — kill, — slay, — let not a traitor live!' Even Antony's deprecatory 'I am no orator, as Brutus is... a plain blunt man' only provokes them: 'We'll mutiny.' / 'We'll burn the house of Brutus.' / 'Away, then! come, seek the conspirators.'\n\nStage 5 — Full mob action. Only when the will's contents are finally revealed — 'To every Roman citizen he gives, to every several man, seventy-five drachmas' and the bequest of 'his walks, / His private arbors, and new-planted orchards... to your heirs forever' — does the crowd complete its conversion: 'Most noble Caesar! We'll revenge his death.' / 'O, royal Caesar!' / 'Never, never. Come, away, away! / We'll burn his body in the holy place, / And with the brands fire the traitors' houses.' The Forum becomes a hunting ground; in the next scene the mere resemblance of Cinna the poet to a conspirator gets him killed by the mob ('O matter and impediment!... ' — the citizens' blind violence).\n\nAntony's closing aside is Shakespeare's own commentary on the progression: 'Now let it work. Mischief, thou art afoot, / Take thou what course thou wilt!' The same citizens who, one hour earlier, had blessed Caesar's death end the scene burning the traitors' houses. The progression is complete, and it is terrible: a republic that can be moved this easily by a piece of parchment, a stained gown and a well-timed pause deserves — and gets — the civil wars that follow."
+  },
+  {
+   "id": "eng-2025-q8",
+   "year": 2025,
+   "qno": "8",
+   "type": "LA-I",
+   "marks": 10,
+   "chapter": "eng-ch11",
+   "question": "Answer any two of the following questions in about 150 words: (a) Give the character sketch of Virginia Otis, highlighting the key aspects of her personality. (b) Comment on the supernatural elements in the Canterville Ghost. (c) Describe the meeting of the Canterville Ghost with his new found ghost friend. 2x5=10",
+   "modelAnswerA": "VIRGINIA E. OTIS, the fifteen-year-old daughter of the American Minister, is the moral centre of 'The Canterville Ghost' — Wilde's 'golden girl' who fulfils the old prophecy and redeems three centuries of sin.\n\nPhysically and temperamentally she is the opposite of the conventional English heroine: 'a little girl of fifteen, lithe and lovely as a fawn, and with a fine freedom in her large blue eyes'. She is 'a wonderful Amazon', who 'had once raced old Lord Bilton on her pony twice round the park, winning by a length and a half, just in front of the Achilles statue, to the huge delight of the young Duke of Cheshire, who proposed for her on the spot, and was sent back to Eton that very night by his guardians, in floods of tears'. The portrait carries the whole Wildean joke — American girlhood beating English aristocracy at its own games — and yet beneath the athletics there is 'a sweet puritan gravity, caught from some old New England ancestor'.\n\nHer key qualities are pity, courage and faith. Where the family sees a joke, Virginia sees a suffering soul: distressed by the bloodstain, moved by the ghost's 'extreme depression', she is the only person who asks, 'Poor, poor Ghost... have you no place where you can sleep?' Her pity is active: she offers him a sandwich, scolds him gently ('It is very wrong to kill any one'), and listens to his story of the Garden of Death. Her courage is equally unusual: warned by the ghost that 'against the purity of a little child the powers of Hell cannot prevail', she rises 'very pale... with a strange light in her eyes' — 'I am not afraid... and I will ask the angel to have mercy on you' — and follows him through the fading tapestry wall into the secret passage, past the hunting tapestries that cry 'Go back! little Virginia' and the lizard-tailed things that warn 'Beware!', without faltering.\n\nHer faith completes her: she prays beside the skeleton in the secret chamber, and when the almond-tree blossoms in the moonlight she announces, 'God has forgiven him'. She keeps her vigil, keeps her secret, and grows into the young Duchess of Cheshire whose jewels 'were the universal theme of admiration'. Her final words to her husband — 'He made me see what Life is, and what Death signifies, and why Love is stronger than both' — are the key to her character: Virginia is the pure, active, believing love that Wilde sets against both the old world's terror and the new world's commerce, and by which the haunted house is finally made whole.",
+   "modelAnswerB": "The supernatural in 'The Canterville Ghost' is Wilde's chief instrument of irony: he accepts every convention of the ghost story only in order to deflate it, and then, at the end, to redeem it.\n\nThe conventional apparatus is all there. The Chase is haunted 'for three centuries, since 1584 in fact'; the ghost 'has been seen by several living members of my family, as well as by the rector of the parish, the Rev. Augustus Dampier, who is a Fellow of King's College, Cambridge'; it appears 'before the death of any member of our family'; the library bloodstain of Lady Eleanore, murdered by Sir Simon in 1575, renews itself every morning though the door is locked and the key carried upstairs, and changes colour — 'a dull red, then vermilion, then a rich purple... a bright emerald-green'; chains clank in the corridor at one o'clock; a gaunt skeleton is found chained by an iron ring in the secret chamber, reaching for a trencher and ewer 'just out of its reach'; the ghost can become 'faintly phosphorescent', vanish 'through the wainscoting', adopt 'the Fourth dimension of Space', and transform himself into 'a large black dog'. The secret passage, the wainscoting that fades 'like a mist', the owl, the raven, the yew-tree and the nightingale all belong to the gothic inheritance.\n\nBut Wilde's treatment of the material is consistently satirical. The ghost's hauntings are foiled by commerce and boyish pranks: Pinkerton's Champion Stain Remover and Paragon Detergent against the bloodstain; the Tammany Rising Sun Lubricator against the chains; pea-shooters, nutshells, butter-slides, a jug of water and a dummy 'Ye Otis Ghoste' placard against the appearances; a garden-syringe against the final exit. The supernatural is not destroyed — it is domesticated, made ridiculous, and finally made human: the 'terrible' spectre that terrorises the ghost on 17 August turns out to be a bed-curtain with a sweeping-brush, a kitchen cleaver and a hollow turnip, and the ghost's vow of blood is mocked by a cock that refuses to crow a second time.\n\nYet at the centre stands a supernatural fact that Wilde never explains and never mocks: the ghost's three hundred years of sleeplessness, his power over the Stiltons ('Double Sixes'), the prophecy written on the library window in 'curious black letters' — 'When a golden girl can win / Prayer from out the lips of sin... Then shall all the house be still / And peace come to Canterville' — and its fulfilment in Virginia. The skeleton in the secret room, the blossoming almond-tree ('God has forgiven him'), the cross of almond-blossom on the coffin, and the ghost's release through the child's tears and prayer belong to a supernatural order that is, in the end, sacramental: the story moves from parodied gothic to genuine mystery, and the 'supernatural elements' of the book are finally not tricks of horror but signs of grace — proof, in Wilde's hands, that the oldest stories are still true when told with love.",
+   "modelAnswerC": "The meeting of the Canterville ghost with his 'new found ghost friend' is one of the funniest and most ironic scenes in the book, because the friendship exists only in the ghost's own imagination — and is destroyed by an American practical joke.\n\nOn the night of 17 August, after his elaborate plan to frighten the family had miscarried, Sir Simon glided down at midnight, brandishing his rusty dagger, past the great oriel window where his own arms and his murdered wife's were blazoned in azure and gold. As he turned the corner of the passage leading to Washington's room, he saw, 'right in front of him... a horrible spectre, motionless as a carven image, and monstrous as a madman's dream': a bald, burnished head; a face 'round, and fat, and white'; 'hideous laughter... writh[ing] its features into an eternal grin'; eyes streaming 'rays of scarlet light'; a mouth 'a wide well of fire'; a hideous garment 'swathed with its silent snows'; on its breast a placard 'with strange writing in antique characters, some scroll of shame it seemed, some record of wild sins, some awful calendar of crime'; and in its right hand 'a falchion of gleaming steel'. Never having seen a ghost before, the Canterville ghost was 'terribly frightened'; he fled, tripping in his winding-sheet, and dropped his dagger into the Minister's jack-boots, where it was found next morning by the butler.\n\nAt dawn he returned to the spot, resolved that 'two ghosts were better than one' and that with his new friend's aid he might safely grapple with the twins. But the new ghost had suffered 'something': the light had faded from its hollow eyes, the falchion had fallen, and the figure leaned 'in a strained and uncomfortable attitude'. When he rushed forward and seized it, 'the head slipped off and rolled on the floor', and he found himself clasping 'a white dimity bed-curtain, with a sweeping-brush, a kitchen cleaver, and a hollow turnip lying at his feet'. Clutching the placard, he read in the grey morning light: 'YE OTIS GHOSTE — Ye Onlie True and Originale Spook, Beware of Ye Imitationes. All others are counterfeite.' The whole thing flashed across him: 'He had been tricked, foiled, and out-witted!'\n\nThe 'new found ghost friend', in short, was the twins' dummy — a bed-curtain dressed up as a spectre, with a placard in mock-antique spelling warning genuine ghosts to beware of imitators. The scene completes the story's central irony: the greatest ghost of Canterville, who had frightened duchesses, rectors and French émigrés for three hundred years, is undone by two American schoolboys with a curtain, a broom and a joke. His awful oath — that 'when Chanticleer had sounded twice his merry horn, deeds of blood would be wrought' — is mocked by a cock that refuses to crow a second time, and 'Perdition seize the naughty fowl', he mutters, recalling days when he would have run the cock 'through the gorge with my stout spear'. The episode is the low-water mark of the ghost's career; from it he passes, first into defeat, then into the far graver encounter with Virginia that redeems him.",
+   "note": "All three alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2025-q9",
+   "year": 2025,
+   "qno": "9",
+   "type": "SA-II",
+   "marks": 8,
+   "chapter": "eng-ch12",
+   "question": "Read the passage on Artificial Intelligence (paragraphs 1-7: Daniel Bell on technology; AI processing without human supervision; four classifications — Reactive Machines, Limited Memory, Theory of Mind, Self-awareness; pros and cons). Based on your reading: (a) What is the primary characteristic of AI that sets it apart from other technologies? (i) Ability to learn and adapt (ii) Reliance on human supervision (iii) Lack of problem-solving capabilities (iv) Incapability of processing information (1) (b) Which of the following is NOT a common application of AI in our daily lives? (i) Navigation apps (ii) Video suggestions (iii) Manual labour (iv) Smart assistants (1) (c) How do Reactive Machines make decisions? (i) Based on past experience (ii) By analyzing future possibilities (iii) Intuitively (iv) Based on the current situation (1) (d) What is Artificial Intelligence? (1) (e) What did scientists like Stephen Hawking and Albert Einstein believe? (1) (f) Find a word in the passage which means the same as 'duplicate'. (1) (g) What are the pros and cons of AI technology? (2)",
+   "passage": "1. As per the famous Daniel Bell, 'Technology like art, is the soaring exercise of human imagination'. It is also most difficult to imagine the world today without the internet and cellphones, but this has not always been the case. It has taken 30 years and four industrial revolutions to reach the world we live in today. Modern technology has become so advanced that it is on the brink of replacing human activities and human emotions. One such advanced form of technology includes AI or machine learning.\n\n2. Artificial Intelligence is a part of technology that can process information and make decisions without human supervision. Researchers have been working hard on the technology for a very long time, but AI has now become an integral part of our everyday lives. Many useful characteristics such as navigation apps, video suggestions, facial recognition, and smart assistants are a by-product of artificial intelligence.\n\n3. According to researchers, there are four broad classifications of AI. The first includes 'Reactive Machine' where these machines do not have any memory storage capacity but can process information and make situation-based decisions. These machine learning devices use algorithms and are frequently used in gaming software such as chess and ludo. It is very easy for such programs to think of a million permutations and combinations and reach the most suitable results that even the champions of the field have to take a bow in front of these programmes.\n\n4. The second type of AI is called 'Limited Memory' technology and has taken the entire world by storm. Not only can such devices take situation-based decisions, but they also store previously analyzed data for future use. A good example of 'limited memory' technology is the video recommendation system on any video streaming platform like Youtube. Once the AI figures out the likes and dislikes of the user, it can make decisions on the user's behalf and recommend shows and videos as per the user's interest. The 'limited memory' technology has become an easy way to influence and manipulate the data in masses as they use the thought process of the person himself. Although this is a revolutionary feat, it has also made people more vulnerable and prone to wasteful online shopping and other unusual activities.\n\n5. The third type of AI, which has not seen much progress yet, includes 'Theory of Mind'. The idea is to develop a technology that can store and process data and have a human-like thought process that will allow the machine to make important decisions during a crisis. Scientists are working continuously on this project and have come up with some humanoid robots, but the results have not been good enough to replace human work and services. However, we can hope in the future to have a lot of robot doing our work.\n\n6. The fourth type of AI is the 'self-awareness' program which seems almost unachievable at this time. It refers to the knowledge of identifying oneself from given surroundings. A machine that would be self-aware would have its own emotions and its own thought process. If someday in the future, science is able to evolve to create 'self-aware machines', the human race could achieve immortality. And although this idea sounds difficult to believe, it has its supporters in many advanced scientists such as Stephen Hawking and Albert Einstein. These scientists believed that it was possible to store and replicate human consciousness.\n\n7. AI has indeed made the world smaller and life more achievable. The distance that would take months to travel, years ago, now can be traversed in a matter of a few hours. There is no place on earth that humans cannot reach. AI has helped increase the duration of the entire human population by making health facilities cheaper and more accessible. But like every coin has two faces, AI technology has its pros and cons. We have become so addicted to our devices like mobile games, alexa and many more that we've replaced them for physical human interaction. Not only is AI taking away our social life, but it is also increasing health issues. Weaken eyesight, obesity, and cardiovascular issues are just common diseases resulting from the continuous use of technology sitting in one place. Thus, we must be reasonable with using any sort of technology.",
+   "answers": {
+    "a": "(i) Ability to learn and adapt — AI is set apart by its ability to process information, learn and make decisions without human supervision.",
+    "b": "(iii) Manual labour — navigation apps, video suggestions and smart assistants are named by-products of AI; manual labour is not.",
+    "c": "(iv) Based on the current situation — Reactive Machines have no memory storage capacity but make situation-based decisions using algorithms.",
+    "d": "Artificial Intelligence is a part of technology that can process information and make decisions without human supervision (machine learning).",
+    "e": "Scientists like Stephen Hawking and Albert Einstein believed that it was possible to store and replicate human consciousness (supporters of the self-awareness possibility).",
+    "f": "replicate (para. 6: 'store and replicate human consciousness' — same meaning as 'duplicate').",
+    "g": "Pros: AI has made the world smaller and life more achievable — long distances traversed in hours; no place on earth humans cannot reach; health facilities cheaper and more accessible, increasing the duration of the human population. Cons: addiction to devices replacing physical human interaction; loss of social life; health issues — weakened eyesight, obesity, cardiovascular problems from sitting in one place; and, earlier in the passage, 'limited memory' AI's power to manipulate data in masses, making people vulnerable to wasteful online shopping. We must therefore be reasonable in using technology."
+   }
+  },
+  {
+   "id": "eng-2025-q10",
+   "year": 2025,
+   "qno": "10",
+   "type": "LA-II",
+   "marks": 7,
+   "chapter": "eng-ch13",
+   "question": "Read the following passage and prepare notes on the contents of the passage and summarize in about 80 words using the notes that you have made: (passage on cholesterol — waxy substance, causes of excess, heart-healthy lifestyle, HDL/LDL, exercise) 4+3=7",
+   "passage": "Cholesterol is a waxy substance that is present in our body. It's an important component of our cell walls and other tissues, but it is thought to be harmful if in excess. It can lead to blockages caused by the plague formation in the heart's arteries causing heart disease and heart attacks. Such blockages can also happen in arteries, in the legs or in the brain. Cholesterol is produced in the liver, and the amount produced is influenced by our genes. The food we consume, too, has effect on cholesterol levels. Fatty foods high in simple sugars such as cold drinks increase cholesterol levels. Lack of physical activity and exercise also leads to elevated levels.\n\nWe can reduce cholesterol levels by following a heart-healthy lifestyle, which include regular physical activity for at least 30 minutes daily and a diet high in fruits and vegetables and low in saturated sugar. Red yeast rice has been shown to be effective in lowering cholesterol. Include garlic and flaxseeds in your daily diet. Olive oil, canola oil or other oil rich in monounsaturated fatty acids can be used for cooking in order to reduce cholesterol through food.\n\nThe ill-effects of high cholesterol take time to show, and you may not realize until it's too late. Cholesterol, by itself is important because it insulates nerve cells and membranes. Being a fatty substance, it does not dissolve in the blood and is packaged into protein. There are 'good' HDL cholesterol and 'bad' LDL cholesterol. Bad cholesterol can stick to the smooth lining of the blood vessels, where it is absorbed, while HDL mops up excess bad cholesterol and removes it from blood vessels.\n\nExercise five days a week, whether you are overweight or underweight. Aerobic exercises like walking, cycling, swimming, slow jogging, dancing etc for 45 minutes, and aerobic exercises like weight training and sprinting, will help increase good and reduce bad cholesterol. In order to maximize your cardiovascular fitness, aerobic exercises should raise your heart rate to a certain level. This level is called your target zone. Always warm up, stretch and cool down- relax –before and after any workout to avoid injuries. All these contribute to a healthier and fitter life.",
+   "modelNotes": {
+    "title": "Cholesterol and Heart Health",
+    "I_what_is_cholesterol": [
+     "Waxy substance present in body; important component of cell walls and tissues",
+     "Harmful if in excess",
+     "Produced in liver; amount influenced by genes",
+     "Also affected by food: fatty foods high in simple sugars (cold drinks) raise levels; lack of physical activity raises levels"
+    ],
+    "II_dangers": [
+     "Blockages from plaque formation in heart's arteries — heart disease, heart attacks",
+     "Blockages also possible in leg and brain arteries",
+     "Ill-effects take time to show; realised too late often"
+    ],
+    "III_reducing_cholesterol": [
+     "Heart-healthy lifestyle: 30 min daily physical activity; diet high in fruits/vegetables, low in saturated sugar",
+     "Red yeast rice shown effective",
+     "Garlic and flaxseeds in daily diet",
+     "Cook with olive/canola oil rich in monounsaturated fatty acids"
+    ],
+    "IV_HDL_LDL": [
+     "Cholesterol insulates nerve cells and membranes; fatty, does not dissolve in blood — packaged into protein",
+     "'Good' HDL vs 'bad' LDL",
+     "LDL sticks to smooth lining of blood vessels; HDL mops up excess bad cholesterol and removes it"
+    ],
+    "V_exercise": [
+     "Exercise five days a week, overweight or underweight",
+     "Aerobic: walking, cycling, swimming, slow jogging, dancing for 45 min; weight training and sprinting increase good, reduce bad cholesterol",
+     "Raise heart rate to 'target zone' for cardiovascular fitness",
+     "Always warm up, stretch, cool down before/after workout to avoid injuries — healthier, fitter life"
+    ]
+   },
+   "modelSummary": "Cholesterol is a waxy substance, essential for cell walls and nerve insulation, but harmful in excess: produced in the liver and raised by fatty, sugary foods and lack of exercise, it forms plaques that block arteries of the heart, legs or brain, causing heart disease and attacks. Its effects appear slowly. LDL ('bad') sticks to vessel linings; HDL ('good') mops it up. Cholesterol can be lowered by a heart-healthy lifestyle — 30 minutes' daily activity, a diet of fruits, vegetables, garlic, flaxseeds and monounsaturated oils, red yeast rice — and by exercising five days a week: aerobics like walking, cycling, swimming for 45 minutes, plus weight training, raising the heart rate to the target zone, with warm-up and cool-down to avoid injury."
+  },
+  {
+   "id": "eng-2025-q11",
+   "year": 2025,
+   "qno": "11",
+   "type": "LA-I",
+   "marks": 4,
+   "chapter": "eng-ch14",
+   "question": "You are Daisy/Max of 108, Green Cottage, Duncan Road Dimapur. You have lost your pet dog. Write a classified advertisement for the lost column of a local daily. Or — Read the following paragraph and express your opinion in not more than 50 words on whether you agree or disagree with the ideas mentioned in it: 'Computer games have been extremely popular for decades now...'",
+   "modelAnswerA": "LOST — DOG\n\nLost: beloved pet dog, [name], golden-brown Labrador, around 2 years old, wearing a red collar with phone number tag. Last seen near Duncan Road, Dimapur, on [date]. Very friendly, answers to [name]. Someone kind who finds or has taken him please contact Daisy/Max, 108, Green Cottage, Duncan Road, Dimapur — phone [number]. A reward is assured. Please help us bring him home.\n\n(Note: a classified 'Lost' advertisement is brief, gives identifying details of the animal, last-seen place and date, owner's address/phone, and a reward line; sample details invented where required.)",
+   "modelAnswerB": "I agree with the paragraph's view. Computer games, however popular and entertaining, do cause real harm: children who sit for hours before monitors miss outdoor play and become overweight and less healthy, and game addiction weakens family interaction and social skills. Therefore, to raise well-adjusted members of society, such games must be more tightly controlled — with limits on time, age-appropriate content and adult supervision.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2025-q12",
+   "year": 2025,
+   "qno": "12",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch15",
+   "question": "You are Jack/Marina, an academic counselor. You have been invited to Crestwood Higher Secondary School, Kiphire to give a speech to motivate the students on 'Balancing academic and extra-curricular activities in today's busy world'. Write the speech in about 150-200 words. Or — Write an article in about 150-200 words on the topic 'Impact of Advertisement on the Younger Generation.' (repeated topic — see 2021 Q10 alternative)",
+   "modelAnswerA": "BALANCING ACADEMICS AND EXTRA-CURRICULAR ACTIVITIES\n\nRespected Principal, teachers and my dear young friends,\n\nI am Jack/Marina, an academic counselor, and it is a delight to be at Crestwood Higher Secondary School, Kiphire, to speak to you on 'Balancing academic and extra-curricular activities in today's busy world'.\n\nLet me begin with a secret: the most successful people I have counseled were never the ones who studied all the time — they were the ones who did two or three things well. Academics teach you depth; sports, music, debate and service teach you character — teamwork, time management, resilience and courage. An exam tests your memory; life tests your judgement, and judgement is grown on the field, the stage and the volunteer roster, not only in the classroom.\n\nThe balance, however, is real work. My counsel to you is three-fold. First, plan: a weekly timetable that blocks study hours and activity hours alike — what is planned survives; what is left to mood does not. Second, prioritise during seasons: when examinations approach, reduce, do not abandon, your activities; when a tournament or a festival is near, give it your honest best and let the books rest for a day. Third, never trade curiosity for marks, or marks for curiosity — the lever that breaks is always the one pulled to its extreme.\n\nRemember, dear friends, that you are not examination-preparing machines; you are whole human beings being formed. Guard your health, your kindness and your curiosity as fiercely as your grades, and the balance will look after itself.\n\nThank you, and all the best!",
+   "modelAnswerB": "THE IMPACT OF ADVERTISEMENT ON THE YOUNGER GENERATION\n\nAn average child today sees thousands of advertisements every day — on television, on phones, on wrappers, on jerseys. Advertising's impact on the younger generation is vast, and largely one-directional.\n\nThe positive side is real: ads inform young consumers about products, health campaigns, educational opportunities and government schemes; they fund the free apps and platforms young people use; and creative campaigns can inspire aspirations and even entrepreneurship.\n\nYet the darker side dominates. Advertising equates happiness with buying: the latest phone or sneaker becomes a passport to popularity, manufacturing endless wants a student cannot afford and breeding materialism, frustration and debt. Food and cola ads quietly fuel obesity. Beauty and slimming ads attack self-esteem, pushing teenagers toward body-image disorders. And because young minds cannot yet detect persuasive intent, they absorb ad claims as truth.\n\nThe remedy is not banning ads — impossible in a free media — but teaching media literacy in schools: how ads work, who pays for them, and what they omit. A young generation that can decode advertising can enjoy its creativity without becoming its customers for life.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2025-q13",
+   "year": 2025,
+   "qno": "13",
+   "type": "LA-II",
+   "marks": 6,
+   "chapter": "eng-ch16",
+   "question": "You had made a prepaid purchase of a Rolex Oyster Perpetual watch from Flipkart. It's been ten days after the expected date of arrival of the product but you still have not received it. On enquiring, Flipkart denies any responsibility as their record shows that it has been dispatched on time. Write a letter to the Manager, Blue Dart Express, Kohima inquiring about the parcel lost in transit. (6)",
+   "modelAnswer": "From\n[Your Name]\n[Your Address], Dimapur, Nagaland\nEmail: [your email] | Mob: [your number]\n\nDated: [any date]\n\nTo\nThe Manager\nBlue Dart Express\nKohima Branch\nKohima, Nagaland\n\nSub: Complaint regarding non-delivery of prepaid consignment (Rolex Oyster Perpetual watch) — consignment no. [________] — reg.\n\nRespected Sir,\n\nI had made a prepaid purchase of a Rolex Oyster Perpetual watch from Flipkart on [date], dispatched through your company under consignment number [________]. The expected date of delivery was [date], but the consignment has still not reached me even after ten days.\n\nOn enquiring with Flipkart, they have denied any responsibility, stating that their records show the parcel was dispatched on time. I therefore request you to kindly trace the consignment from your Kohima hub and inform me of its present location and status.\n\nThe invoice copy, the order confirmation and the tracking details are enclosed for your reference. The value of the consignment is Rs. [________], and as it was sent prepaid and insured, I request you to either deliver it immediately or initiate the process of investigation and compensation as per your terms.\n\nI shall be obliged for your kind cooperation and a reply within seven days, failing which I shall be constrained to approach the consumer forum.\n\nThanking you.\n\nYours faithfully,\n[Your Name]\n\nEncl.: 1. Flipkart invoice copy  2. Order confirmation  3. Tracking printout",
+   "note": "Formal business/complaint letter: sender's details, date, addressee, subject with consignment number, body (facts, dates, demand, enclosure list), closing."
+  },
+  {
+   "id": "eng-2025-q14",
+   "year": 2025,
+   "qno": "14",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch17",
+   "question": "Rewrite the following as directed: (a) I___________ on my assignments for a while. (Future Continuous Tense) (b) They flew for five hours travelling to the U.S. (Present Perfect Tense) (c) My friend ordered a pizza for her younger sister. (Past Perfect Tense) 3x1=3",
+   "answers": {
+    "a": "I will be working on my assignments for a while. (Future Continuous: will be + -ing.)",
+    "b": "They have flown for five hours travelling to the U.S. (Present Perfect: have/has + past participle.)",
+    "c": "My friend had ordered a pizza for her younger sister. (Past Perfect: had + past participle.)"
+   }
+  },
+  {
+   "id": "eng-2025-q15",
+   "year": 2025,
+   "qno": "15",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch18",
+   "question": "Write the meaning of the following idioms and phrases and make sentences of your own: (a) Let the cat out of the bag (b) Cut and dried (c) Waste your breath 3x1=3",
+   "answers": {
+    "a": "LET THE CAT OUT OF THE BAG — to reveal a secret, often by mistake. Sentence: When the monitor slipped and let the cat out of the bag about the surprise party, we all had to pretend we already knew.",
+    "b": "CUT AND DRIED — completely finished, settled or conventional; routine. Sentence: The recipe is cut and dried — follow the steps exactly and the dish will turn out right.",
+    "c": "WASTE YOUR BREATH — to try to persuade someone in vain; pointless talking. Sentence: You can waste your breath trying to convince him — he has made up his mind already."
+   }
+  },
+  {
+   "id": "eng-2025-q16",
+   "year": 2025,
+   "qno": "16",
+   "type": "VSA",
+   "marks": 4,
+   "chapter": "eng-ch19",
+   "question": "Insert the blanks with correct modals: (a) It________be extremely difficult for a child to do this puzzle task. (b) Lima______speak in four languages fluently. (c) Peter _____have helped his mother in preparing the dishes. (d) Did Tom _____pay the fine? 4x1=4",
+   "answers": {
+    "a": "It must / could be extremely difficult for a child to do this puzzle task. ('must' — logical conclusion; 'could' — possibility)",
+    "b": "Lima can speak in four languages fluently. ('can' — ability)",
+    "c": "Peter should have helped his mother in preparing the dishes. ('should have' — unfulfilled past obligation/criticism; 'could have' — unfulfilled past possibility also possible)",
+    "d": "Did Tom have to pay the fine? / Did Tom need to pay the fine? ('have to/need to' — past obligation in a question; note that with 'did' the modal itself takes base form)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+  "year": 2024,
+  "paper": "NB/XII/ACC/1 — Accountancy, Full marks 70, Time 3 hours, 25 questions — NEW PATTERN: Q1–10 MCQ(1), Q11–17 SA(2), Q18 SA(2+2=4), Q19–20 SA(4), Q21–23 LA-I(6, internal choice), Q24–25 LA-II(8, internal choice)",
+  "source": {
+    "origin": "nbsenl.edu.in HSSLC 2024 compilation (ACC section, pages NB/XII/ACC/1)",
+    "file": "research/extracted/pyq-2024-hsslc-compiled.txt",
+    "pdf": "research/sources/pyq-2024-hsslc-compiled.pdf"
+  },
+  "questions": [
+    {
+      "id": "acc-2024-q1",
+      "number": 1,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch1",
+      "question": "Partnership Deed is also called___________________. (a) Prospectus (b) Articles of Association (c) Principles of Partnership (d) Articles of Partnership.",
+      "options": [
+        "Prospectus",
+        "Articles of Association",
+        "Principles of Partnership",
+        "Articles of Partnership"
+      ],
+      "answer": 3,
+      "answer_text": "(d) Articles of Partnership.",
+      "explanation": "The partnership deed is also known as the 'Articles of Partnership' — the document containing the terms of the partnership agreed upon by the partners. (Articles of Association is the document of a company; a prospectus is an invitation to the public to subscribe to a company's shares.)"
+    },
+    {
+      "id": "acc-2024-q2",
+      "number": 2,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch1",
+      "question": "In the absence of Partnership Deed, the interest is allowed on partner's capital @ ___________________. (a) 10% per annum (b) 12% per annum (c) 6% per annum (d) No interest.",
+      "options": [
+        "10% per annum",
+        "12% per annum",
+        "6% per annum",
+        "No interest"
+      ],
+      "answer": 3,
+      "answer_text": "(d) No interest.",
+      "explanation": "Under the Indian Partnership Act, 1932, in the absence of a partnership deed (or where the deed is silent), NO interest on capital is allowed to partners. (The 6% p.a. rule applies only when the deed is SILENT about interest — even then it is a default provision; with no deed at all, no interest is allowed. Note: interest on drawings @ 6% is also not allowed without a deed.)"
+    },
+    {
+      "id": "acc-2024-q3",
+      "number": 3,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch1",
+      "question": "A and B were partners in the firm sharing profits or losses equally. With effect from 1st April 2019, they agreed to share profits in the ratio of 4:3. Due to change in profit sharing ratio, B's gain or sacrifice will be____________. (a) Gain 1/14 (b) Sacrifice 1/14 (c) Gain 4/7 (d) Sacrifice 3/7.",
+      "options": [
+        "Gain 1/14",
+        "Sacrifice 1/14",
+        "Gain 4/7",
+        "Sacrifice 3/7"
+      ],
+      "answer": 1,
+      "answer_text": "(b) Sacrifice 1/14.",
+      "explanation": "Old ratio = 1/2 : 1/2 (each 7/14); new ratio 4:3 (A = 4/7 = 8/14, B = 3/7 = 6/14). B's change = new share - old share = 6/14 - 7/14 = -1/14, i.e., B SACRIFICES 1/14 (A gains 1/14). Hence option (b)."
+    },
+    {
+      "id": "acc-2024-q4",
+      "number": 4,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch1",
+      "question": "On firm's dissolution, which one of the following account should be prepared last? (a) Realisation A/C (b) Partner's Capital A/C (c) Cash A/C (d) Partner's Loan A/C.",
+      "options": [
+        "Realisation A/C",
+        "Partner's Capital A/C",
+        "Cash A/C",
+        "Partner's Loan A/C"
+      ],
+      "answer": 1,
+      "answer_text": "(b) Partner's Capital A/C.",
+      "explanation": "On dissolution the sequence is: Realisation Account → Bank/Cash Account → Partners' Capital Accounts (and Loan Accounts). The Partners' Capital Accounts are prepared last because they receive the final balances (share of profit/loss on realisation, reserves, assets taken, amounts due) and determine the final amount paid to each partner through the Bank account."
+    },
+    {
+      "id": "acc-2024-q5",
+      "number": 5,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch2",
+      "question": "Authorised capital of a company is mentioned in _______________. (a) Memorandum of Association (b) Articles of Association (c) Prospectus (d) Statement in lieu of Prospectus.",
+      "options": [
+        "Memorandum of Association",
+        "Articles of Association",
+        "Prospectus",
+        "Statement in lieu of Prospectus"
+      ],
+      "answer": 0,
+      "answer_text": "(a) Memorandum of Association.",
+      "explanation": "The Authorised (Registered) Capital is the maximum capital a company is authorised to raise as defined in its Capital Clause of the Memorandum of Association. A company cannot issue capital beyond this amount without altering the clause."
+    },
+    {
+      "id": "acc-2024-q6",
+      "number": 6,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch2",
+      "question": "A company issued 50,000 shares of 20 each at 5% premium. 10 were payable on application and balance on allotment. What will be the allotment amount? (a) 5,00,000 (b) 4,75,000 (c) 5,50,000 (d) 5,25,000.",
+      "options": [
+        "₹5,00,000",
+        "₹4,75,000",
+        "₹5,50,000",
+        "₹5,25,000"
+      ],
+      "answer": 2,
+      "answer_text": "(c) ₹5,50,000.",
+      "explanation": "Issue price = 20 + 5% of 20 = ₹21 per share. Application = ₹10; allotment = 21 − 10 = ₹11 per share. Allotment amount = 50,000 × 11 = ₹5,50,000."
+    },
+    {
+      "id": "acc-2024-q7",
+      "number": 7,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch2",
+      "question": "Debenture issued as collaterial security will be debited to____________. (a) Bank A/C (b) Debenture Suspense A/C (c) Debenture A/C (d) Bank Loan A/C.",
+      "options": [
+        "Bank A/C",
+        "Debenture Suspense A/C",
+        "Debenture A/C",
+        "Bank Loan A/C"
+      ],
+      "answer": 1,
+      "answer_text": "(b) Debenture Suspense A/C.",
+      "explanation": "When debentures are issued as collateral security for a loan, they are not sold; the Debenture Suspense Account is debited (and the Loan/Suspense side credited) to record the contingent liability. On transfer of debentures to the lender, the Suspense Account is reversed. No entry is made in the Debentures (liability) Account itself."
+    },
+    {
+      "id": "acc-2024-q8",
+      "number": 8,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch2",
+      "question": "Where is 'Debenture Redemption Reserve' transferred after redemption of all debentures? (a) Capital Reserve A/C (b) General Reserve A/C (c) Statement of Profit & Loss (d) Sinking Fund A/C.",
+      "options": [
+        "Capital Reserve A/C",
+        "General Reserve A/C",
+        "Statement of Profit & Loss",
+        "Sinking Fund A/C"
+      ],
+      "answer": 1,
+      "answer_text": "(b) General Reserve A/C.",
+      "explanation": "DRR is created out of profits (revenue reserves) to ensure that distributable profits are not impaired while debentures are outstanding. Once all debentures are redeemed, the purpose of the DRR is fulfilled and its balance is transferred to the General Reserve Account, becoming a free reserve."
+    },
+    {
+      "id": "acc-2024-q9",
+      "number": 9,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch2",
+      "question": "'Loose tools' appear in the Company's Balance Sheet under the head/ sub head______________. (a) Inventory (b) Non-Current Assets (c) Other Current Assets (d) Stores and spare parts.",
+      "options": [
+        "Inventory",
+        "Non-Current Assets",
+        "Other Current Assets",
+        "Stores and spare parts"
+      ],
+      "answer": 3,
+      "answer_text": "(d) Stores and spare parts.",
+      "explanation": "As per Schedule III to the Companies Act, 2013, loose tools (tools of small value used repeatedly but not capitalised) are shown under 'Stores and spare parts' — a sub-head of Current Assets. (Loose tools of a durable nature may alternatively be capitalised and shown under fixed assets, but the standard treatment for ordinary loose tools is Stores & Spare Parts.)"
+    },
+    {
+      "id": "acc-2024-q10",
+      "number": 10,
+      "type": "MCQ",
+      "marks": 1,
+      "chapter": "acc-ch3",
+      "question": "Standard current ratio is _____. (a) 2:1 (b) 3:1 (c) 1:2 (d) 1:1.",
+      "options": [
+        "2:1",
+        "3:1",
+        "1:2",
+        "1:1"
+      ],
+      "answer": 0,
+      "answer_text": "(a) 2:1.",
+      "explanation": "The ideal/standard current ratio accepted in accounting is 2:1 — current assets should be twice the current liabilities, indicating adequate short-term solvency. (The ideal quick ratio is 1:1.)"
+    },
+    {
+      "id": "acc-2024-q11",
+      "number": 11,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch1",
+      "question": "State two classification of goodwill.",
+      "answer": "Classifications of goodwill (any two): (1) Based on origin: (a) Purchased (acquired) Goodwill — goodwill bought by a newly formed/acquiring company along with assets, shown in the books (appears in the balance sheet); (b) Self-generated (natural/inherent) Goodwill — built up by the firm's own earned super-profits, reputation and connections; not recorded in the books unless purchased. (2) Based on nature: Favourable Goodwill (expected future super-profits/competitive advantage) and Unfavourable Goodwill (expected future sub-normal profits — a negative goodwill, e.g., when purchase consideration is less than net assets)."
+    },
+    {
+      "id": "acc-2024-q12",
+      "number": 12,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch1",
+      "question": "Give the journal entry to distribute 'Workmen Compensation Reserve' of 70,000 at the time of retirement of B when there is a claim of 25,000 against it. The firm has three partners A, B and C.",
+      "answer": "Workmen's Compensation Reserve A/c ... Dr. 70,000\n    To Provision for Workmen's Compensation Claim ... 25,000\n    To A's Capital A/c ... (45,000 in old ratio)\n    To B's Capital A/c ... (45,000 in old ratio)\n    To C's Capital A/c ... (45,000 in old ratio)\n(Being the Workmen's Compensation Reserve distributed: the outstanding claim of 25,000 is retained as a provision/liability, and the excess of 45,000 is transferred to the old partners' capital accounts in their OLD profit-sharing ratio.)\nNote: The old profit-sharing ratio of A, B and C is not given in the question; if the partners share equally, each receives 15,000. (If the entire claim were settled/paid in cash instead of being provided for, the whole 70,000 would go to the old partners in the old ratio.)"
+    },
+    {
+      "id": "acc-2024-q13",
+      "number": 13,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch2",
+      "question": "Satyam Limited invited applications for issuing 10,000 equity shares of 100 each at a premium of 20 per share. The whole amount was payable on application. The issue was fully subscribed. Pass the necessary journal entries.",
+      "answer": "Issue price = 100 + 20 = ₹120 per share; whole amount payable on application; fully subscribed (10,000 shares).\nJournal Entries:\n(1) Bank A/c ... Dr. 12,00,000\n    To Equity Share Application A/c ... 12,00,000\n    (Application money received: 10,000 × 120)\n(2) Equity Share Application A/c ... Dr. 12,00,000\n    To Equity Share Capital A/c ... 10,00,000\n    To Securities Premium A/c ... 2,00,000\n    (Application money transferred: face value to Share Capital, premium of 20/share to Securities Premium)\n(Check: Share Capital 10,000 × 100 = 10,00,000; Securities Premium 10,000 × 20 = 2,00,000; total 12,00,000.)"
+    },
+    {
+      "id": "acc-2024-q14",
+      "number": 14,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch2",
+      "question": "Write in brief any two methods of redumption of debentures.",
+      "answer": "Methods of redemption of debentures (any two, explained): (1) Redemption by installment/surplus profits: the company Redeems debentures in installments (by balloting lots) out of its surplus profits year after year, paying each lot at face value (or at the agreed premium); this spreads the cash outflow over several years. (2) Conversion into share capital or loans: convertible debentures are converted into equity/preference shares of the company (or into its secured/unsecured loans) as per the terms of issue, thereby extinguishing the debt. (Other acceptable methods: redemption out of a new issue of debentures/shares; purchase of debentures in the open market at a discount and cancelling them; redemption at par/premium/discount as per terms with the help of a Sinking Fund or DRR.)"
+    },
+    {
+      "id": "acc-2024-q15",
+      "number": 15,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch3",
+      "question": "State any two uses of financial analysis.",
+      "answer": "Uses of financial analysis (any two): (1) To judge profitability and operating efficiency — ratios like gross profit ratio, net profit ratio and turnover ratios show how efficiently sales are converted into profits and how assets are utilised; (2) To assess financial position and solvency/liquidity — current ratio, quick ratio, debt-equity and proprietary ratio reveal the firm's ability to meet short-term and long-term obligations. (Other uses: helps management in planning and decision-making; helps investors/lenders in comparing alternatives; facilitates forecasting of future performance; identifies weak spots for corrective action.)"
+    },
+    {
+      "id": "acc-2024-q16",
+      "number": 16,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch3",
+      "question": "Compute total assets to debt ratio from the following information: Fixed Assets 16,00,000; Non-Current Investment 2,00,000; Current Assets 7,60,000; Long Term Debt 16,00,000.",
+      "answer": "Total Assets = Fixed Assets + Non-Current Investments + Current Assets = 16,00,000 + 2,00,000 + 7,60,000 = 25,60,000.\nDebt (Long-term debt) = 16,00,000.\nTotal Assets to Debt Ratio = Total Assets / Long-term Debt = 25,60,000 / 16,00,000 = 1.6 : 1.\nInterpretation: the assets are 1.6 times the long-term debts; a higher ratio indicates greater ability to service debt (solvency)."
+    },
+    {
+      "id": "acc-2024-q17",
+      "number": 17,
+      "type": "SA-I",
+      "marks": 2,
+      "chapter": "acc-ch4",
+      "question": "State which of the following would result inflow, outflow or no flow of cash: i) Purchase of inventory for cash. ii) Sale of goods costing 10,000 for 12,000 for cash. iii) Shares issued for cash. iv) Cash deposited into bank.",
+      "answer": "i) Purchase of inventory for cash — CASH OUTFLOW (operating activity).\nii) Sale of goods costing 10,000 for 12,000 for cash — CASH INFLOW of 12,000 (operating activity).\niii) Shares issued for cash — CASH INFLOW (financing activity).\niv) Cash deposited into bank — NO FLOW of cash (both cash and bank balance are part of 'cash and cash equivalents'; it is a mere transfer within cash items — no change in total cash)."
+    },
+    {
+      "id": "acc-2024-q18",
+      "number": 18,
+      "type": "SA-I",
+      "marks": 4,
+      "chapter": "acc-ch1",
+      "question": "Calculate the interest on drawings of Mr.Aditya @8% per annum for the year ended 31st March 2021, in each of the following alternative cases: 2+2=4 i) If he withdrew 5,000 in the beginning of each quarter. ii) If he withdrew 6,000 at the end of each quarter.",
+      "answer": "Interest on drawings = Total drawings × Rate × Average period / 12.\n(i) 5,000 withdrawn at the BEGINNING of each quarter (1.4, 1.7, 1.10, 1.1): months remaining = 12, 9, 6, 3 → Average period = (12+9+6+3)/4 = 7.5 months.\nTotal drawings = 4 × 5,000 = 20,000.\nInterest = 20,000 × 8% × 7.5/12 = ₹1,000.\n(ii) 6,000 withdrawn at the END of each quarter (30.6, 30.9, 31.12, 31.3): months remaining = 9, 6, 3, 0 → Average period = (9+6+3+0)/4 = 4.5 months.\nTotal drawings = 4 × 6,000 = 24,000.\nInterest = 24,000 × 8% × 4.5/12 = ₹720."
+    },
+    {
+      "id": "acc-2024-q19",
+      "number": 19,
+      "type": "SA-II",
+      "marks": 4,
+      "chapter": "acc-ch1",
+      "question": "Write any four points of difference between firm's debts and private debts.",
+      "answer": "Firm's Debts vs Private Debts (any four):\n1. Liability: Firm's debts are the debts incurred by the firm for the purpose of the business, for which all partners are MUTUALLY AND SEVERALLY liable; private debts are the personal debts of an individual partner, for which only that partner (not the firm or other partners) is liable.\n2. Purpose: Firm's debts are incurred for carrying on the business of the firm; private debts are incurred for personal purposes unrelated to the business.\n3. Payment: Firm's debts are first discharged out of the FIRM'S PROPERTY; only if insufficient, from the partners' private assets. Private debts are paid exclusively from the defaulting partner's private assets.\n4. On death/retirement of a partner: Firm's debts continue to bind the firm and all partners (including the estate of a deceased partner, liable only to the extent of his estate); a partner's private debts do not affect the firm.\n5. Adjustment on reconstitution: A partner's private creditor cannot attach firm assets; but a FIRM's creditor can proceed against a partner's private assets (after firm assets are exhausted), and vice-versa a private creditor of a partner can reach that partner's share in the firm only after his private debts are paid (the order of priority: private assets → private debts first, then firm assets for firm debts — 'rule of priority')."
+    },
+    {
+      "id": "acc-2024-q20",
+      "number": 20,
+      "type": "SA-II",
+      "marks": 4,
+      "chapter": "acc-ch2",
+      "question": "Explain any four features of company.",
+      "answer": "Features of a company (any four, explained):\n1. Artificial/juridic person: A company is a legal person created by law — separate from its members; it can own property, enter contracts, borrow and sue or be sued in its own name.\n2. Limited liability: The liability of members/shareholders is limited to the amount unpaid on their shares (for companies limited by shares) or by guarantee; their private assets are safe.\n3. Separate legal existence / perpetual succession: The company's existence is not affected by the death, insolvency or lunacy of its members; it continues until legally wound up ('perpetual succession').\n4. Common seal: A company authenticates its documents by affixing its common seal (an official symbol of the company).\n5. Capacity to transfer shares (public company): Shares of a public limited company are freely transferable; private companies restrict transfer.\n6. Separate finance: The company's funds are separate from those of its members; members are not liable for the company's debts beyond their share involvement.\n7. Compliance with legal formalities: A company must be registered under the Companies Act, file returns, maintain books, and is subject to greater statutory control and public disclosure (especially public companies)."
+    },
+    {
+      "id": "acc-2024-q21a",
+      "number": "21(a)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch2",
+      "choice": "internal choice with 21b",
+      "question": "A Limited Company offered for subscription 10,000 equity shares of 10 each at a premium of 2 per share and 5,000, 10% Preference shares of 10 each at par. The amount on equity shares was payable as follows: On Application 3 per share; On Allotment 5 per share (including premium); On 1st call 4 per share. The amount of preference shares was payable as follows: On Application 3 per share; On Allotment 4 per share; On 1st call 3 per share. All the shares were fully subscribed, called up and paid. Record these transactions in the journal and cash book of the company.",
+      "answer": "Equity: price = 10 + 2 = 12; calls 3 + 5 + 4 = 12 ✓ (allotment 5 = capital 3 + premium 2; capital: 3+3+4 = 10 ✓). Preference: price = 10 (at par); calls 3 + 4 + 3 = 10 ✓.\nJOURNAL ENTRIES:\nEquity shares (10,000 shares):\n(1) Equity Share Application A/c ... Dr. 30,000\n    To Equity Share Capital A/c ... 30,000\n    (Application money due: 10,000 × 3)\n(2) Bank A/c ... Dr. 30,000\n    To Equity Share Application A/c ... 30,000\n    (Application money received)\n(3) Equity Share Allotment A/c ... Dr. 50,000\n    To Equity Share Capital A/c ... 30,000\n    To Securities Premium A/c ... 20,000\n    (Allotment due: 10,000 × 5; capital 3, premium 2)\n(4) Bank A/c ... Dr. 50,000\n    To Equity Share Allotment A/c ... 50,000\n(5) Equity Share First Call A/c ... Dr. 40,000\n    To Equity Share Capital A/c ... 40,000\n    (First call due: 10,000 × 4)\n(6) Bank A/c ... Dr. 40,000\n    To Equity Share First Call A/c ... 40,000\nPreference shares (5,000 shares):\n(7) Preference Share Application A/c ... Dr. 15,000\n    To Preference Share Capital A/c ... 15,000\n(8) Bank A/c ... Dr. 15,000\n    To Preference Share Application A/c ... 15,000\n(9) Preference Share Allotment A/c ... Dr. 20,000\n    To Preference Share Capital A/c ... 20,000\n(10) Bank A/c ... Dr. 20,000\n    To Preference Share Allotment A/c ... 20,000\n(11) Preference Share First Call A/c ... Dr. 15,000\n    To Preference Share Capital A/c ... 15,000\n(12) Bank A/c ... Dr. 15,000\n    To Preference Share First Call A/c ... 15,000\nCASH BOOK (receipts side summary):\nBy Equity Share Application 30,000; By Equity Share Allotment 50,000; By Equity Share First Call 40,000; By Preference Share Application 15,000; By Preference Share Allotment 20,000; By Preference Share First Call 15,000. Total cash received = ₹1,70,000.\n(Check: Equity capital 1,00,000 + premium 20,000 + Preference capital 50,000 = 1,70,000 ✓)"
+    },
+    {
+      "id": "acc-2024-q21b",
+      "number": "21(b)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch2",
+      "choice": "internal choice with 21a",
+      "question": "Alpha Limited issued 5,000 shares of 100 each at par. The amount payable was as under: 25 on Application; 25 on Allotment; 20 on 1st call and 30 on final call. The company did not make final call. X, a holder of 100 shares failed to pay allotment and 1st call money. Directors forfeited his shares. Pass journal entries in the books of the company.",
+      "answer": "Journal Entries:\n(1) Bank A/c ... Dr. 1,25,000\n    To Share Application A/c ... 1,25,000\n    (Application money received: 5,000 × 25)\n(2) Share Application A/c ... Dr. 1,25,000\n    To Share Capital A/c ... 1,25,000\n    (Application money transferred to Share Capital)\n(3) Share Allotment A/c ... Dr. 1,25,000\n    To Share Capital A/c ... 1,25,000\n    (Allotment money due: 5,000 × 25)\n(4) Bank A/c ... Dr. 1,22,500\n    Share Calls-in-Arrears A/c ... Dr. 2,500\n    To Share Allotment A/c ... 1,25,000\n    (Allotment received except X's 100 × 25 = 2,500)\n(5) Share First Call A/c ... Dr. 1,00,000\n    To Share Capital A/c ... 1,00,000\n    (First call due: 5,000 × 20)\n(6) Bank A/c ... Dr. 98,000\n    Share Calls-in-Arrears A/c ... Dr. 2,000\n    To Share First Call A/c ... 1,00,000\n    (First call received except X's 100 × 20 = 2,000)\n(7) Share Capital A/c ... Dr. 2,500\n    To Share Forfeiture A/c ... 2,500\n    (X's 100 shares forfeited for non-payment of allotment and first call; the amount already paid by X — application 100 × 25 = 2,500 — is transferred to Share Forfeiture A/c; unpaid calls lapse)\nNote: The final call of 30 per share was NOT made by the company, so no entry arises for it. X's paid-up before forfeiture = 2,500 (application only). Since no reissue is mentioned, the Share Forfeiture balance of 2,500 stays (later transferred to Capital Reserve on reissue/cancellation)."
+    },
+    {
+      "id": "acc-2024-q22a",
+      "number": "22(a)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch2",
+      "choice": "internal choice with 22b",
+      "question": "Write any six points of difference between a share and a debenture.",
+      "answer": "Share vs Debenture (any six):\n1. Ownership vs Debt: A share represents part OWNERSHIP in a company; a debenture is a DEBT (loan) owed by the company to the holder.\n2. Return: Shares earn DIVIDEND — variable, depends on profits, not a guaranteed cost; debentures pay INTEREST at a FIXED rate — a charge against profit whether or not there are profits.\n3. Risk: Shareholders bear the maximum business risk (residual claimants); debenture-holders run little risk — principal and interest are a legal obligation.\n4. Repayment: Share capital is not repaid during the life of the company (returned only on winding up, after all liabilities); debentures are repaid on a FIXED maturity date.\n5. Voting rights: Equity shareholders have voting rights and participate in management; debenture-holders have NO voting rights (they are creditors; they may appoint a trustee in case of default).\n6. Security: Shares are always unsecured; debentures may be SECURED (charge on assets) or unsecured.\n7. Priority in winding up: Debenture-holders are paid BEFORE shareholders; shareholders rank last.\n8. Cost: Share capital is costlier (dividend is not deductible from profit); debentures are cheaper (interest is deductible — tax shield).\n9. Return ceiling: Dividend can be very high in good years; debenture-holder's return is capped at the fixed rate regardless of profits."
+    },
+    {
+      "id": "acc-2024-q22b",
+      "number": "22(b)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch2",
+      "choice": "internal choice with 22a",
+      "question": "A company purchased assets of the book value of 9,90,000 from another company. It was agreed that the purchase consideration be paid by issuing 11% debentures of 100 each. Assume that the debentures have been issued (i) at par (ii) at a premium of 10% and (iii) at a discount of 10%. Write necessary journal entries in the books of purchasing company.",
+      "answer": "Purchase consideration = ₹9,90,000 (assets purchased). 11% Debentures of 100 each.\n(i) DEBENTURES AT PAR (issue price 100): Number of debentures = 9,90,000/100 = 9,900.\n(1) Business Purchase A/c ... Dr. 9,90,000\n    To Vendor (Vendor A/c) ... 9,90,000\n    (Purchase consideration due to vendor)\n(2) Vendor A/c ... Dr. 9,90,000\n    To 11% Debentures A/c ... 9,90,000\n    (Consideration discharged by issuing 9,900 debentures of 100 each at par)\n(Assets entry, if required: Sundry Assets Dr. 9,90,000 To Business Purchase 9,90,000.)\n(ii) DEBENTURES AT 10% PREMIUM (issue price 110): Number of debentures = 9,90,000/110 = 9,000.\n(1) Business Purchase A/c ... Dr. 9,90,000 To Vendor 9,90,000\n(2) Vendor A/c ... Dr. 9,90,000\n    To 11% Debentures A/c ... 9,00,000\n    To Securities Premium A/c ... 90,000\n    (9,000 debentures of 100 each at 10% premium: face 9,00,000 + premium 90,000 = 9,90,000)\n(iii) DEBENTURES AT 10% DISCOUNT (issue price 90): Number of debentures = 9,90,000/90 = 11,000.\n(1) Business Purchase A/c ... Dr. 9,90,000 To Vendor 9,90,000\n(2) Vendor A/c ... Dr. 9,90,000\n    Discount on Issue of Debentures A/c ... Dr. 1,10,000\n    To 11% Debentures A/c ... 11,00,000\n    (11,000 debentures of 100 each issued at 10% discount: face value 11,00,000; proceeds/purchase consideration 9,90,000; discount 1,10,000 — to be written off against Securities Premium/Capital Reserve or transferred to the Statement of P&L)"
+    },
+    {
+      "id": "acc-2024-q23a",
+      "number": "23(a)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch3",
+      "choice": "internal choice with 23b",
+      "question": "Prepare Common size Balance Sheet of Vishal Paper Limited from the following information: Particulars / 31.3.2022 (₹) / 31.3.2021 (₹) — Share Capital 21,00,000 / 21,00,000; Reserves and Surplus 9,10,000 / 6,00,000; Non-Current Liabilities 24,45,000 / 20,40,000; Current Liabilities 15,45,000 / 12,60,000; Non-Current Assets 43,40,000 / 36,00,000; Current Assets 26,60,000 / 24,00,000.",
+      "answer": "Common Size Balance Sheet of Vishal Paper Limited (base: Balance Sheet Total = 100%)\nBalance Sheet Total: 2022 = 21,00,000 + 9,10,000 + 24,45,000 + 15,45,000 = 70,00,000 (= assets 43,40,000 + 26,60,000 ✓). 2021 = 21,00,000 + 6,00,000 + 20,40,000 + 12,60,000 = 60,00,000 (= 36,00,000 + 24,00,000 ✓).\nParticulars | 2022 ₹ | 2022 % | 2021 ₹ | 2021 %\nEQUITY & LIABILITIES:\nShare Capital | 21,00,000 | 30.00 | 21,00,000 | 35.00\nReserves and Surplus | 9,10,000 | 13.00 | 6,00,000 | 10.00\nNon-Current Liabilities | 24,45,000 | 34.93 | 20,40,000 | 34.00\nCurrent Liabilities | 15,45,000 | 22.07 | 12,60,000 | 21.00\nTotal | 70,00,000 | 100.00 | 60,00,000 | 100.00\nASSETS:\nNon-Current Assets | 43,40,000 | 62.00 | 36,00,000 | 60.00\nCurrent Assets | 26,60,000 | 38.00 | 24,00,000 | 40.00\nTotal | 70,00,000 | 100.00 | 60,00,000 | 100.00\nWorkings: % = item ÷ BS total × 100. E.g., 2022 Non-current liabilities = 24,45,000/70,00,000 = 34.93%; Current liabilities = 15,45,000/70,00,000 = 22.07%. 2021: 20,40,000/60,00,000 = 34%; 12,60,000/60,00,000 = 21%.\nInterpretation: Share capital's share of total funds fell from 35% to 30% while Reserves & Surplus rose from 10% to 13% (retained earnings); the asset mix shifted slightly towards non-current assets (60% → 62%)."
+    },
+    {
+      "id": "acc-2024-q23b",
+      "number": "23(b)",
+      "type": "LA-I",
+      "marks": 6,
+      "chapter": "acc-ch3",
+      "choice": "internal choice with 23a",
+      "question": "From the following information obtained from the books of Raja Limited, calculate: i) Trade Receivables Turnover Ratio, and ii) Trade Payable Turnover Ratio. Information: Revenue from operations 15,00,000; Creditors 2,00,000; Bills Receivable 79,000; Bills Payable 87,000; Debtors 2,21,000; Purchases 11,48,000.",
+      "answer": "Note: Opening balances are not given, so the closing balances are used in place of averages (standard treatment when only one year's data is available). Also, credit figures are not given separately, so revenue from operations and purchases are assumed to be entirely on credit.\ni) Trade Receivables Turnover Ratio = Credit Revenue from Operations / Average Trade Receivables.\nTrade Receivables = Debtors + Bills Receivable = 2,21,000 + 79,000 = 3,00,000.\nRatio = 15,00,000 / 3,00,000 = 5 TIMES.\nii) Trade Payables Turnover Ratio = Credit Purchases / Average Trade Payables.\nTrade Payables = Creditors + Bills Payable = 2,00,000 + 87,000 = 2,87,000.\nRatio = 11,48,000 / 2,87,000 = 4 TIMES.\nInterpretation: the firm collects its receivables about 5 times a year (≈ 73 days) and pays its payables about 4 times a year (≈ 91 days) — the longer credit from suppliers partly finances the receivables."
+    },
+    {
+      "id": "acc-2024-q24a",
+      "number": "24(a)",
+      "type": "LA-II",
+      "marks": 8,
+      "chapter": "acc-ch1",
+      "choice": "internal choice with 24b",
+      "question": "A and B shares the profits of a business in the ratio of 5:3. They admit C into the firm for 1/4th share in the profits to be contributed equally by A and B. On the date of admission of C, the Balance Sheet of the firm was as follows: Liabilities — A's Capital 3,00,000; B's Capital 2,00,000; Workmen's Compensation Reserve 40,000; Bank Loan 1,20,000; Creditors 20,000 (Total 6,80,000). Assets — Machinery 2,60,000; Furniture 1,60,000; Stock 1,20,000; Debtors 80,000; Bank 60,000 (Total 6,80,000). Terms of C's admission were as follows: i) C will bring 3,30,000 for his share of capital and goodwill. ii) Goodwill of the firm has been valued at 4 years purchase of the average super profits of last three years. Average profits of the last three years are 2,20,000 while the normal profits that can be earned with the capital employed are 1,40,000. iii) Furniture is to be appreciated by 60,000 and the value of stock is to be reduced by 20,000. Prepare Revaluation Account, Partner's Capital Account and the New Balance Sheet of A, B and C.",
+      "answer": "C's share = 1/4, contributed equally by A and B → sacrificing ratio A:B = 1:1. New ratio: A = 5/8 − 1/8 = 4/8; B = 3/8 − 1/8 = 2/8; C = 1/4 = 2/8 → 4:2:2 = 2:1:1.\nGoodwill: Super profit = Average profit − Normal profit = 2,20,000 − 1,40,000 = 80,000. Goodwill = 4 × 80,000 = 3,20,000. C's share = 1/4 × 3,20,000 = 80,000 (brought in cash as goodwill premium). C's capital = 3,30,000 − 80,000 = 2,50,000. Goodwill premium distributed to sacrificing partners in sacrificing ratio 1:1 → A 40,000; B 40,000.\nRevaluation Account\nDr.: To Stock (reduction) 20,000.\nCr.: By Furniture (appreciation) 60,000.\nProfit on revaluation = 40,000 → old partners in old ratio 5:3 → A 25,000; B 15,000.\nWorkmen's Compensation Reserve 40,000 (no claim mentioned) → distributed to old partners in old ratio: A 25,000; B 15,000.\nPartner's Capital Accounts\nA: Cr. 3,00,000 + 25,000 (revaluation) + 25,000 (WCR) + 40,000 (goodwill) = 3,90,000.\nB: Cr. 2,00,000 + 15,000 + 15,000 + 40,000 = 2,70,000.\nC: Cr. 2,50,000 (3,30,000 brought in − 80,000 goodwill premium adjusted to A and B).\nBalance Sheet of the New Firm\nLiabilities: A's Capital 3,90,000; B's Capital 2,70,000; C's Capital 2,50,000; Bank Loan 1,20,000; Creditors 20,000. Total = 10,50,000.\nAssets: Bank 3,90,000 (60,000 + 3,30,000 brought by C); Machinery 2,60,000; Furniture 2,20,000 (1,60,000 + 60,000); Stock 1,00,000 (1,20,000 − 20,000); Debtors 80,000. Total = 10,50,000. ✓ Tallies."
+    },
+    {
+      "id": "acc-2024-q24b",
+      "number": "24(b)",
+      "type": "LA-II",
+      "marks": 8,
+      "chapter": "acc-ch1",
+      "choice": "internal choice with 24a",
+      "question": "A, B and C were partners in a firm sharing profits in the ratio of 5:3:2. Their Balance Sheet as at 31st March, 2020 was as follows: Liabilities — Creditors 70,000; A's Capital 90,000; B's Capital 56,000; C's Capital 60,000 (Total 2,76,000). Assets — Bank 44,000; Debtors 24,000; Stock 60,000; Building 1,40,000; Profit & Loss Account 8,000 (Total 2,76,000). On 1st April 2020, B retired on the following terms: i) Building was to be depreciated by 10,000. ii) A provision of 5% was to be made on debtors for doubtful debts. iii) Salary outstanding was 4,800. iv) Goodwill of the firm was valued at 1,40,000. v) B was to be paid 20,800 through cheque and the balance was to be paid in two equal quaterly instalments (starting from 30th June 2020) along with interest @ 10% per annum. Prepare Revaluation Account, B's Capital Account and B's Loan Account till finally paid.",
+      "answer": "Old ratio 5:3:2. B retires → gaining partners A and C in continuing ratio: A gains 5/7 × 3/10 = 3/14; C gains 2/7 × 3/10 = 3/35 → gaining ratio A:C = 5:2. New ratio A:C = 5:2.\nRevaluation Account\nDr.: To Building (depreciation) 10,000; To Provision for Doubtful Debts (5% of 24,000) 1,200; To Outstanding Salary 4,800.\nTotal Dr. = 16,000 → LOSS on revaluation 16,000 → old partners in old ratio 5:3:2 → A 8,000; B 4,800; C 6,400.\nGoodwill: B's share = 3/10 × 1,40,000 = 42,000 borne by gaining partners A and C in gaining ratio 5:2 → A 30,000; C 12,000.\nEntries: A's Capital Dr. 30,000; C's Capital Dr. 12,000 To B's Capital 42,000.\nAlso, P&L Dr. balance 8,000 written off in old ratio: A 4,000; B 2,400; C 3,200.\nB's Capital Account\nCr. side: Balance b/d 56,000; Goodwill share 42,000. Total = 98,000.\nDr. side: Revaluation loss 4,800; P&L write-off 2,400; Bank (paid by cheque) 20,800; B's Loan A/c (balance transferred) 70,000. Total = 98,000. ✓\nB's Loan Account (10% p.a. interest on outstanding balance)\nCr. side: By B's Capital A/c 70,000.\nDr. side: By Bank A/c — 1st instalment + interest 30.6.2020: instalment 35,000 + interest on 70,000 for 3 months (10% × 70,000 × 3/12 = 1,750) = 36,750; By Bank A/c — 2nd instalment + interest 30.9.2020: instalment 35,000 + interest on 35,000 for 3 months (875) = 35,875.\nInterest total = 1,750 + 875 = 2,625 (transferred to Statement of P&L).\nLoan account closes: total paid 72,625 against principal 70,000 + interest 2,625 ✓. (Instalments: two equal quarterly instalments of 35,000 each starting 30.6.2020, i.e., 30.6.2020 and 30.9.2020, each with interest at 10% p.a. on the outstanding balance.)"
+    },
+    {
+      "id": "acc-2024-q25a",
+      "number": "25(a)",
+      "type": "LA-II",
+      "marks": 8,
+      "chapter": "acc-ch4",
+      "choice": "internal choice with 25b",
+      "question": "Prepare a Cash Flow Statement on the basis of the information given in the Balance Sheets of ABC Limited as at 31st March 2022 and 2021. Balance Sheets of ABC Limited as at 31.03.2022 & 2021 — I. Equity & Liabilities: Share Capital 70,000 / 60,000; Reserves & Surplus 44,000 / 8,000; Long-term borrowing (debentures) 50,000 / 50,000; Trade payables 25,000 / 9,000; Total 1,89,000 / 1,27,000. II. Assets: Tangible Fixed Assets 98,000 / 84,000; Non-Current Investments 16,000 / 6,000; Current Investments 18,000 / 20,000; Inventories 49,000 / 12,000; Cash & Bank balances 8,000 / 5,000; Total 1,89,000 / 1,27,000. Additional information: i) Depreciation provided on tangible assets (Machinery) during the year 8,000. ii) Interest paid on debenture 5,000.",
+      "answer": "Cash Flow Statement of ABC Limited for the year ended 31st March, 2022 (Indirect Method)\nA. Operating Activities:\nNet profit = Increase in Reserves & Surplus = 44,000 − 8,000 = 36,000 (no dividend; interest on debentures 5,000 is already deducted in arriving at this profit — it is an operating item under AS-3 here, so no separate adjustment is needed).\nAdd: Depreciation on machinery 8,000.\nLess: Increase in Inventories (49,000 − 12,000) 37,000; Add: Increase in Trade Payables (25,000 − 9,000) 16,000.\nNet cash from Operating Activities = 36,000 + 8,000 − 37,000 + 16,000 = 23,000.\nB. Investing Activities:\nPurchase of Tangible Fixed Assets: Opening 84,000 + Purchases − Depreciation 8,000 = Closing 98,000 → Purchases = 22,000 (outflow).\nPurchase of Non-Current Investments (16,000 − 6,000) = 10,000 (outflow).\nSale of Current Investments (20,000 − 18,000) = 2,000 (inflow).\nNet cash used in Investing Activities = (30,000).\nC. Financing Activities:\nProceeds from Share Capital (70,000 − 60,000) = 10,000 (inflow). Debentures unchanged.\nNet cash from Financing Activities = 10,000.\nNet increase in cash = 23,000 − 30,000 + 10,000 = 3,000.\nCash & bank balances: opening 5,000 → closing 8,000 ✓ (increase of 3,000 reconciles exactly)."
+    },
+    {
+      "id": "acc-2024-q25b",
+      "number": "25(b)",
+      "type": "LA-II",
+      "marks": 8,
+      "chapter": "acc-ch4",
+      "choice": "internal choice with 25a",
+      "question": "Following are the Balance Sheets of Krishtec Limited as at 31st March, 2022 and 31st March, 2021: I. Equity & Liabilities — Share Capital 12,00,000 / 8,00,000; Reserves & Surplus (Profit & Loss Balance) 3,50,000 / 4,00,000; Long-term borrowings 4,40,000 / 3,50,000; Trade payables 60,000 / 50,000; Total 20,50,000 / 16,00,000. II. Assets — Tangible Fixed Assets 12,00,000 / 9,00,000; Inventories 2,00,000 / 1,00,000; Trade Receivables 3,10,000 / 2,30,000; Cash & cash equivalents 3,40,000 / 3,70,000; Total 20,50,000 / 16,00,000. Prepare a Cash Flow Statement after taking into account the following adjustments: i) The company paid interest 36,000 on its long term borrowings. ii) Depreciation charged on tangible fixed assets was 1,20,000.",
+      "answer": "Cash Flow Statement of Krishtec Limited for the year ended 31st March, 2022 (Indirect Method)\nA. Operating Activities:\nNet profit/(loss) = Decrease in Reserves & Surplus = 3,50,000 − 4,00,000 = (50,000) — a LOSS of 50,000 (interest paid 36,000 is already deducted in this figure; no dividend).\nAdd: Depreciation on tangible fixed assets 1,20,000.\nOperating loss before working capital changes = (50,000) + 1,20,000 = 70,000.\nLess: Increase in Inventories (2,00,000 − 1,00,000) 1,00,000; Less: Increase in Trade Receivables (3,10,000 − 2,30,000) 80,000; Add: Increase in Trade Payables (60,000 − 50,000) 10,000.\nNet cash used in Operating Activities = 70,000 − 1,00,000 − 80,000 + 10,000 = (1,00,000).\nB. Investing Activities:\nPurchase of Tangible Fixed Assets: Opening 9,00,000 + Purchases − Depreciation 1,20,000 = Closing 12,00,000 → Purchases = 4,20,000 (outflow).\nNet cash used in Investing Activities = (4,20,000).\nC. Financing Activities:\nProceeds from Share Capital (12,00,000 − 8,00,000) = 4,00,000 (inflow);\nProceeds from Long-term Borrowings (4,40,000 − 3,50,000) = 90,000 (inflow).\nNet cash from Financing Activities = 4,90,000.\nNet decrease in cash = (1,00,000) + (4,20,000) + 4,90,000 = (30,000).\nCash & cash equivalents: opening 3,70,000 → closing 3,40,000 ✓ (decrease of 30,000 reconciles exactly)."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "acc-ch3",
+  "name": "Analysis of Financial Statement",
+  "blueprintUnit": "III",
+  "weightage": 12,
+  "syllabusTopics": [
+    "Meaning, objectives and needs of financial analysis; interested users; limitations",
+    "Comparative financial statements (comparative Balance Sheet and Comparative Statement of Profit & Loss — absolute and percentage changes)",
+    "Common Size statements (common size Balance Sheet and common size Statement of Profit & Loss — each item as % of total)",
+    "Ratio analysis — Liquidity ratios: current ratio, quick (liquid / acid-test) ratio; standard (2:1) and ideal (1:1) ratios",
+    "Profitability ratios: gross profit ratio, operating ratio, operating profit ratio, net profit ratio, expense ratios",
+    "Turnover/Activity ratios: inventory turnover, trade receivables turnover, trade payables turnover, working capital turnover, total assets turnover",
+    "Solvency/Leverage ratios: debt-equity, proprietary ratio, debt to total assets, total assets to debt ratio, interest coverage (as per syllabus)",
+    "Relationship between ratio components; interpretation and caveats"
+  ],
+  "notes": [
+    {
+      "section": "1. Financial Analysis — Basics",
+      "points": [
+        "Financial Statement Analysis: the technique of evaluating the profitability, solvency, liquidity and efficiency of a concern by studying the relationships between its financial statement items over time and across firms.",
+        "Objectives: (i) to assess profitability; (ii) to assess solvency/financial strength; (iii) to assess liquidity; (iv) to compare performance over years and with industry standards; (v) to help planning, decision-making and control; (vi) to evaluate the firm for investors/lenders/government.",
+        "Interested users: owners/shareholders, management, long-term lenders, short-term creditors, government, employees, investors, customers — each reads different ratios (NBSE 2021 'any six users').",
+        "Limitations: historical data; window dressing; different accounting policies; price-level (inflation) changes ignored; only quantitative; no universal standards; single-year ratios can mislead; cost and time. (NBSE 2023 'any six limitations'.)"
+      ],
+      "formulas": [],
+      "examples": []
+    },
+    {
+      "section": "2. Comparative and Common Size Statements",
+      "points": [
+        "Comparative statements: two (or more) years' figures side by side with 'Change' (absolute) and 'Change %' columns. Change % = (Current year − Base year) ÷ Base year × 100. The earlier year is the base.",
+        "Common Size Balance Sheet: every item expressed as a percentage of the Balance Sheet TOTAL (total assets = total liabilities). Useful for comparing firms of different sizes and for spotting structural shifts.",
+        "Common Size Statement of Profit & Loss: every item as a percentage of TOTAL INCOME (revenue from operations + other income).",
+        "Interpretation: a rising shareholders'-funds % with falling borrowed-funds % indicates improving financial strength; a rising expenses % erodes profitability."
+      ],
+      "formulas": [
+        "Change % = Change ÷ Base-year amount × 100",
+        "Common size % = Item ÷ Total (Balance Sheet total or Total Income) × 100"
+      ],
+      "examples": [
+        {
+          "title": "Common size P&L (NBSE 2021 pattern)",
+          "problem": "Revenue 20,00,000/30,00,000; other income 4,00,000/3,60,000; expenses 12,00,000/21,00,000; tax 50%.",
+          "solution": "Total income: 24,00,000 / 33,60,000. Common size 2019: revenue 83.33%, other income 16.67%, expenses 50%, PBT 50%, tax 25%, NP 25%. 2020: revenue 89.29%, other 10.71%, expenses 62.5%, PBT 37.5%, tax 18.75%, NP 18.75%. (See acc-2021-q14c.)"
+        },
+        {
+          "title": "Comparative Balance Sheet (NBSE 2022 pattern)",
+          "problem": "Shareholders' funds 7,20,000→13,32,000; NCL 3,60,000→3,60,000; CL 1,20,000→1,08,000; NCA 8,40,000→15,12,000; CA 3,60,000→2,88,000.",
+          "solution": "Totals 12,00,000→18,00,000. Changes: SF +6,12,000 (+85%); NCL 0 (0%); CL −12,000 (−10%); NCA +6,72,000 (+80%); CA −72,000 (−20%); total +6,00,000 (+50%). (See acc-2022-q17.)"
+        }
+      ]
+    },
+    {
+      "section": "3. Liquidity Ratios",
+      "points": [
+        "Current Ratio (working capital ratio) = Current Assets ÷ Current Liabilities. Standard/ideal = 2:1. Measures short-term solvency.",
+        "Quick (Liquid/Test/Acid-test) Ratio = Quick Assets ÷ Current Liabilities. Quick Assets = Current Assets − Inventories − Prepaid expenses (i.e., cash + marketable securities + debtors... only near-cash items). Ideal = 1:1.",
+        "Both measure the same thing at different strictness; inventories are the least liquid current asset, hence excluded from quick assets.",
+        "Typical NBSE problem: given CR, QR and inventories, find CA, CL and quick assets (2023 Q18)."
+      ],
+      "formulas": [
+        "Current Ratio = CA ÷ CL (standard 2:1)",
+        "Quick Ratio = (CA − Inventories − Prepaid expenses) ÷ CL (ideal 1:1)",
+        "Working Capital = CA − CL"
+      ],
+      "examples": [
+        {
+          "title": "Reconstructing from ratios (NBSE 2023 pattern)",
+          "problem": "CR = 4.5:1, QR = 3:1, inventories = ₹36,000. Find CA, CL, quick assets.",
+          "solution": "CA = 4.5 CL; (4.5 CL − 36,000)/CL = 3 → 1.5 CL = 36,000 → CL = 24,000; CA = 1,08,000; Quick assets = 72,000. Check 72,000/24,000 = 3 ✓. (See acc-2023-q18.)"
+        }
+      ]
+    },
+    {
+      "section": "4. Profitability Ratios",
+      "points": [
+        "Gross Profit Ratio = Gross Profit ÷ Revenue from operations × 100. GP = Revenue − Cost of revenue from operations (COGS).",
+        "Operating Ratio = (Cost of revenue from operations + Operating expenses) ÷ Revenue from operations × 100. Operating Profit Ratio = 100% − Operating Ratio = Operating Profit ÷ Revenue × 100, where Operating Profit = GP − Operating expenses.",
+        "Net Profit Ratio = Net Profit (after tax) ÷ Revenue × 100.",
+        "COGS for manufacturing/trading = Opening stock + Purchases + Direct expenses − Closing stock.",
+        "Revenue from operations: sale of products + sale of services; commission received etc. is OTHER income; excise duty already included in sale value (NBSE 2022 Q12).",
+        "Interpretation: lower operating ratio = better cost control; GP ratio shows pricing/manufacturing efficiency; NP ratio shows overall profitability."
+      ],
+      "formulas": [
+        "Gross Profit = Revenue from operations − Cost of revenue from operations",
+        "COGS = Opening inventory + Purchases + Direct expenses − Closing inventory",
+        "Operating expenses (when given as % of sales) = % × Revenue",
+        "GP Ratio = GP/Revenue × 100; Operating Ratio = (COGS + OpEx)/Revenue × 100; Operating Profit Ratio = (GP − OpEx)/Revenue × 100; NP Ratio = NP/Revenue × 100"
+      ],
+      "examples": [
+        {
+          "title": "Full ratio set (NBSE 2025 pattern)",
+          "problem": "Purchases 18,30,000; direct expenses 4,10,000; opening inventory 3,60,000; closing 4,40,000; operating expenses 5% of sales; revenue 30,00,000.",
+          "solution": "COGS = 3,60,000+18,30,000+4,10,000−4,40,000 = 21,60,000. GP = 8,40,000 → GP ratio 28%. OpEx = 1,50,000. Operating ratio = 23,10,000/30,00,000 = 77%; operating profit ratio = 6,90,000/30,00,000 = 23% (= 100−77 ✓). Inventory turnover = 21,60,000/4,00,000 (average) = 5.4 times. (See acc-2025-q23b.)"
+        },
+        {
+          "title": "Cash + credit sales (NBSE 2022 pattern)",
+          "problem": "Credit revenue 3,00,000; cash revenue 75% of credit; cost of revenue 3,80,000. Find GP ratio.",
+          "solution": "Cash sales = 2,25,000; total revenue = 5,25,000. GP = 1,45,000 → GP ratio = 27.62%. (See acc-2022-q18.)"
+        }
+      ]
+    },
+    {
+      "section": "5. Turnover (Activity) Ratios",
+      "points": [
+        "Inventory Turnover Ratio = Cost of revenue from operations (COGS) ÷ Average Inventory. Average inventory = (Opening + Closing)/2. Higher = faster stock movement.",
+        "Trade Receivables (Debtors) Turnover = Credit revenue from operations ÷ Average Trade Receivables (Debtors + Bills Receivable).",
+        "Trade Payables (Creditors) Turnover = Credit purchases ÷ Average Trade Payables (Creditors + Bills Payable).",
+        "Working Capital Turnover Ratio = Revenue from operations (or Cost of revenue) ÷ Working Capital (CA − CL). NBSE 2022 used revenue ÷ WC = 2.5 times.",
+        "Total Assets Turnover = Revenue ÷ Total assets (efficiency of asset use).",
+        "When opening balances are not given, use closing balances and state the assumption (NBSE 2024 Q23b)."
+      ],
+      "formulas": [
+        "Inventory Turnover = COGS ÷ Average Inventory",
+        "Trade Receivables Turnover = Credit Revenue ÷ (Debtors + Bills Receivable)",
+        "Trade Payables Turnover = Credit Purchases ÷ (Creditors + Bills Payable)",
+        "Working Capital Turnover = Revenue from operations ÷ (CA − CL)"
+      ],
+      "examples": [
+        {
+          "title": "Receivables & payables turnover (NBSE 2024 pattern)",
+          "problem": "Revenue 15,00,000; purchases 11,48,000; debtors 2,21,000; bills receivable 79,000; creditors 2,00,000; bills payable 87,000.",
+          "solution": "TR turnover = 15,00,000/(2,21,000+79,000) = 5 times. TP turnover = 11,48,000/(2,00,000+87,000) = 4 times. (All sales/purchases assumed credit — flagged in the answer.) (See acc-2024-q23b.)"
+        }
+      ]
+    },
+    {
+      "section": "6. Solvency (Leverage) Ratios",
+      "points": [
+        "Debt-Equity Ratio = Long-term debts (borrowings) ÷ Shareholders' equity. (Not directly asked in 2021-25 but a syllabus staple; 9% debentures in 2022 Q18 fed the proprietary ratio.)",
+        "Proprietary Ratio = Shareholders' funds (owners' funds) ÷ Total assets (or tangible assets). Shows the proportion of assets financed by owners. NBSE 2022: 8,00,000/14,30,000 = 55.94%.",
+        "Debt to Total Assets (Total outside liabilities to total assets) = Total outside liabilities ÷ Total assets.",
+        "Total Assets to Debt Ratio = Total assets ÷ Long-term debts. NBSE 2024: 25,60,000/16,00,000 = 1.6:1. Lower ratio = safer for long-term lenders.",
+        "Interest Coverage Ratio = Profit before interest and tax (EBIT... NBSE: net profit before interest and tax) ÷ Interest on debentures/loans — measures the ability to service interest."
+      ],
+      "formulas": [
+        "Proprietary Ratio = Shareholders' Funds ÷ Total Assets (×100 for %)",
+        "Total Assets to Debt Ratio = Total Assets ÷ Long-term Debt",
+        "Debt to Total Assets = Total Outside Liabilities ÷ Total Assets",
+        "Interest Coverage = EBIT ÷ Interest on long-term borrowings"
+      ],
+      "examples": [
+        {
+          "title": "Total assets to debt (NBSE 2024 pattern)",
+          "problem": "Fixed assets 16,00,000; non-current investments 2,00,000; current assets 7,60,000; long-term debt 16,00,000.",
+          "solution": "Total assets = 25,60,000. Ratio = 25,60,000/16,00,000 = 1.6:1. (See acc-2024-q16.)"
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {"q": "The standard current ratio is:", "options": ["2:1", "3:1", "1:2", "1:1"], "answer": 0, "explanation": "Standard (acceptable) current ratio is 2:1 (NBSE 2024 MCQ)."},
+    {"q": "The ideal quick ratio is:", "options": ["1:1", "1:2", "1:3", "2:1"], "answer": 0, "explanation": "Ideal quick (liquid) ratio is 1:1 (NBSE 2025 MCQ)."},
+    {"q": "Which ratio helps to assess the short-term solvency of a business?", "options": ["Turnover ratio", "Solvency ratio", "Liquidity ratio", "Profitability ratio"], "answer": 2, "explanation": "Liquidity ratios (current, quick) assess short-term solvency; solvency ratios assess long-term stability (NBSE 2025 MCQ)."},
+    {"q": "Quick assets are calculated as:", "options": ["Current assets − inventory", "Current assets − inventory − prepaid expenses", "Current assets − current liabilities", "Current assets + inventory"], "answer": 1, "explanation": "Quick/liquid assets exclude both inventories and prepaid expenses (the least liquid current assets)."},
+    {"q": "Operating ratio + Operating profit ratio equals:", "options": ["100%", "50%", "Gross profit ratio", "Net profit ratio"], "answer": 0, "explanation": "Operating ratio = (COGS + operating expenses)/revenue; operating profit ratio = (revenue − COGS − opex)/revenue; they sum to 100%."},
+    {"q": "Inventory turnover ratio is computed using:", "options": ["Sales ÷ inventory", "Cost of revenue from operations ÷ average inventory", "Purchases ÷ closing inventory", "GP ÷ average inventory"], "answer": 1, "explanation": "COGS ÷ average inventory measures how many times stock is sold/replaced during the year."},
+    {"q": "Proprietary ratio is:", "options": ["Shareholders' funds to total assets", "Total assets to shareholders' funds", "Debt to equity", "Current assets to current liabilities"], "answer": 0, "explanation": "Proprietary ratio = owners' funds ÷ total assets — the proportion of assets financed by owners."},
+    {"q": "In a common size Balance Sheet, each item is expressed as a percentage of:", "options": ["Total liabilities", "Total assets or total of Balance Sheet", "Share capital", "Current assets"], "answer": 1, "explanation": "Both sides total the same; each item is shown as % of the Balance Sheet total (NBSE 2024 Q23a pattern)."},
+    {"q": "Trade commission received is shown as:", "options": ["Revenue from operations", "Other income", "Sales", "Gross profit"], "answer": 1, "explanation": "Commission received is not from the main business — it is Other Income (NBSE 2022 Q12)."},
+    {"q": "A higher current ratio than the standard 2:1 generally indicates:", "options": ["Poor liquidity", "Idling current assets / inefficiency", "Higher risk", "Lower profitability always"], "answer": 1, "explanation": "A very high current ratio means resources are blocked in current assets — comfortable liquidity but possibly inefficient asset use."},
+    {"q": "Working Capital Turnover Ratio is computed on:", "options": ["Gross profit and working capital", "Revenue from operations and working capital", "Net profit and current assets", "Sales and current liabilities"], "answer": 1, "explanation": "WCT = Revenue from operations ÷ Working Capital (NBSE 2022: 5,25,000/2,10,000 = 2.5 times)."},
+    {"q": "Which of the following is a limitation of financial analysis?", "options": ["It uses only future data", "Impact of window dressing on final accounts", "It considers qualitative factors only", "It requires no comparison"], "answer": 1, "explanation": "Window dressing can distort ratios; other limitations: historical bias, differing policies, inflation ignored, quantitative-only (NBSE 2023 Q16)."}
+  ],
+  "repeated": [
+    {"question": "Ratio computation question (liquidity/profitability/turnover/solvency)", "years": [2021, 2022, 2023, 2024, 2025], "pattern": "Asked EVERY year: 2021 (CR/QR reconstruction, 6 marks); 2022 (GP/WCT/proprietary, 6 marks); 2023 (CR/QR, 6 marks); 2024 (total assets to debt 2 marks; TR/TP turnover 6 marks); 2025 (GP/operating/inventory turnover 6 marks)", "answer": "Master list of formulas above; NBSE rotates across the four ratio families. See acc-2021-q14b, acc-2022-q18, acc-2023-q18, acc-2024-q16/q23b, acc-2025-q23b."},
+    {"question": "Comparative / Common Size statement preparation", "years": [2021, 2022, 2023, 2024, 2025], "pattern": "Every year: 2021 common size P&L; 2022 comparative BS; 2023 comparative P&L; 2024 common size BS; 2025 comparative P&L", "answer": "Comparative: change and change-% columns. Common size: % of total (BS) or total income (P&L). See acc-2021-q14c, acc-2022-q17, acc-2023-q17, acc-2024-q23a, acc-2025-q23a."},
+    {"question": "Objectives/users/limitations of financial analysis (theory)", "years": [2021, 2022, 2023, 2024, 2025], "pattern": "2021 users (6 marks); 2022 objectives (3 marks); 2023 limitations (6 marks); 2024 uses (2 marks); 2025 objectives of financial statements (2 marks)", "answer": "Users/objectives/limitations lists rotate — prepare all three. See acc-2021-q14a, acc-2022-q11, acc-2023-q16, acc-2024-q15, acc-2025-q17."},
+    {"question": "Revenue from operations computation (what is included/excluded)", "years": [2022], "pattern": "3 marks (2022 Q12)", "answer": "Revenue = sale of products + sale of services; commission = other income; excise duty included in sale price. See acc-2022-q12."},
+    {"question": "MCQs on standard/ideal ratios and ratio classification", "years": [2024, 2025], "pattern": "2024: standard current ratio; 2025: ideal quick ratio, liquidity vs solvency", "answer": "Memorise: standard CR 2:1, ideal QR 1:1; liquidity → short-term solvency; solvency → long-term; turnover → efficiency; profitability → earnings."}
+  ],
+  "expected": [
+    {"question": "Calculate ratios from given data (one family: liquidity OR profitability OR turnover OR solvency) — 2 marks (SA-I) and/or 6 marks (LA-I with internal choice).", "answer": "Unit III's question pattern in every PYQ: a ratio computation. 2027 blueprint: 3 SA-I(2) + 1 LA-I(6*). Prepare all four families; NBSE rotates (liquidity 2021/2023, profitability+turnover 2022/2025, solvency+turnover 2024).", "rationale": "Asked 5/5 years; blueprint weightage 12 marks with a 6-mark LA-I slot.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Prepare a Comparative Statement of Profit & Loss / Comparative Balance Sheet (with change and % change columns).", "answer": "Asked in 2022, 2023, 2025 (comparative P&L) and 2022 (comparative BS). A 2027 version may use index/percentage-of-base data as 2023 did (garbled % table) — practise reconstructing figures from percentages.", "rationale": "Recurrence 4/5 years; fits SA-I/LA-I slots.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Prepare a Common Size Balance Sheet / Common Size Statement of Profit & Loss.", "answer": "Asked 2021 (P&L) and 2024 (BS). Alternates with comparative statements; a 2027 common-size question is plausible given 2025 was comparative.", "rationale": "Alternation pattern with comparative statements; 12-mark unit.", "confidence": "medium", "source": "composed-blueprint-based"},
+    {"question": "Theory: objectives/users/limitations of financial analysis; meaning of financial analysis; standard vs ideal ratios.", "answer": "Theory rotates every year in a 2-6 mark slot. 2025 asked objectives (2 marks); 2024 asked uses (2 marks). Expect a 2-mark SA-I theory item in 2027.", "rationale": "5/5 years of theory rotation in the unit.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "MCQs (2 × 1 mark): classification of ratios; standard/ideal values; item classification (other income vs revenue; inventories incl. loose tools).", "answer": "Blueprint 2027 gives Unit IV 2 MCQs and Unit III none directly — but Unit III MCQs appeared in 2024/2025 papers (standard CR; ideal QR; liquidity ratio). In 2027 the 10 MCQs are drawn across units; expect 1-2 from Unit III basics.", "rationale": "MCQ pool rotation; recent papers show Unit III MCQs despite blueprint distribution.", "confidence": "medium", "source": "composed-blueprint-based"}
+  ],
+  "coverage": {"topicsInSyllabus": 8, "topicsWithQuestions": 7, "note": "All clusters covered except debt-equity/interest coverage (not directly asked 2021-25; proprietary and total-assets-to-debt asked instead)."}
+}

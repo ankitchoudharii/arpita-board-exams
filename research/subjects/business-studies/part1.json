@@ -1,0 +1,364 @@
+{
+  "subject": "business-studies",
+  "displayName": "Business Studies",
+  "medium": "English",
+  "examPattern": {
+    "theoryMarks": 80,
+    "duration": "3 hours",
+    "structure": "Blueprint 2027: 28 questions — 10 MCQ(1) + 8 SA(2) + 5 SA(4) + 3 LA(6)* + 2 LA(8)*. Word limits: 2 marks ≤ 50 words, 4 marks ≤ 100 words, 6 marks ≤ 200 words, 8 marks ≤ 300 words.",
+    "note": "2021 paper was 90 marks (old 'New Course' pattern, 26 questions); from 2022 the paper settled at 80 marks."
+  },
+  "sources": [
+    {"year": 2021, "type": "official PYQ", "origin": "nbsenl.edu.in doc 140", "file": "pyq-2021-business-studies.txt", "marks": 90, "questions": 26},
+    {"year": 2022, "type": "official PYQ", "origin": "nbsenl.edu.in doc 292", "file": "pyq-2022-business-studies.txt", "marks": 80, "questions": 35},
+    {"year": 2023, "type": "official PYQ", "origin": "nbsenl.edu.in doc 308 (compiled)", "file": "pyq-2023-hsslc-compiled.txt", "marks": 80, "questions": 35},
+    {"year": 2024, "type": "official PYQ", "origin": "nbsenl.edu.in doc 315 (compiled)", "file": "pyq-2024-hsslc-compiled.txt", "marks": 80, "questions": 28},
+    {"year": 2025, "type": "official PYQ", "origin": "nbsenl.edu.in doc 320 (compiled)", "file": "pyq-2025-hsslc-compiled.txt", "marks": 80, "questions": 28}
+  ],
+  "syllabusEvolution": "The 2021 paper (90 marks) still included Financial Markets content (money/capital market, SEBI, stock exchange) inside Business Studies. The 2022-2025 papers follow the 80-mark pattern; Financial Markets Management is now a separate elective. From 2024 NBSE shifted to case-study/competency-based questions — expect more of these in 2027.",
+  "blueprint": {
+    "2027": {
+      "units": [
+        {"no": "I", "name": "Nature and Significance of Management", "marks": 8, "pattern": "2 MCQ(1) + 1 SA(2) + 1 LA(4)"},
+        {"no": "II", "name": "Principles of Management", "marks": 8, "pattern": "2 MCQ(1) + 1 SA(2) + 1 LA(4)"},
+        {"no": "III", "name": "Business Environment", "marks": 5, "pattern": "1 MCQ(1) + 1 LA(4)"},
+        {"no": "IV", "name": "Planning", "marks": 8, "pattern": "2 MCQ(1) + 1 SA(2) + 1 LA(4)"},
+        {"no": "V", "name": "Organising", "marks": 8, "pattern": "1 LA(8)*"},
+        {"no": "VI", "name": "Staffing", "marks": 8, "pattern": "1 SA(2) + 1 LA(6)*"},
+        {"no": "VII", "name": "Directing", "marks": 8, "pattern": "1 LA(8)*"},
+        {"no": "VIII", "name": "Controlling", "marks": 5, "pattern": "1 MCQ(1) + 2 SA(2)"},
+        {"no": "IX", "name": "Financial Management", "marks": 8, "pattern": "1 SA(2) + 1 LA(6)*"},
+        {"no": "X", "name": "Marketing Management", "marks": 8, "pattern": "1 SA(2) + 1 LA(6)*"},
+        {"no": "XI", "name": "Consumer Protection", "marks": 6, "pattern": "2 MCQ(1) + 1 LA(4)"}
+      ],
+      "total": {"mcq": "10(1)", "sa1": "8(2)", "sa2": "5(4)", "la1": "3*(6)", "la2": "2*(8)", "questions": 28, "marks": 80}
+    },
+    "2026": {"note": "Same 11 units, 80 marks; slight question-pattern variation (e.g. Unit I: 2 SA(2) + 1 LA(4))."}
+  },
+  "chapters": [
+    {
+      "id": "bs-u1",
+      "name": "Nature and Significance of Management",
+      "blueprintUnit": "I",
+      "weightage": 8,
+      "syllabusTopics": [
+        "Concept and definition of management",
+        "Nature/characteristics of management (art, science, profession, multidisciplinary, dynamic, etc.)",
+        "Management as a profession vs art vs science",
+        "Levels of management (top, middle, lower/operational) and their functions",
+        "Objectives of management (personal, organisational, social)",
+        "Importance/significance of management",
+        "Coordination: concept and characteristics",
+        "Esprit de corps",
+        "Management as an intangible force / group activity"
+      ],
+      "notes": [
+        {
+          "section": "Concept of Management",
+          "points": [
+            "Management = the process of getting things done through and with people in formally organised groups, to achieve specified goals effectively and efficiently.",
+            "Effectiveness = 'doing the right things' — completing activities to achieve organisational goals.",
+            "Efficiency = 'doing things right' — optimum use of minimal resources (least cost, minimum waste).",
+            "Three essential elements: (i) organisation with people, (ii) common goals, (iii) coordination as the essence of management.",
+            "Esprit de corps: the spirit of teamwork, unity and morale — 'the team is greater than the sum of its parts'; Henri Fayol listed it among the 14 principles."
+          ]
+        },
+        {
+          "section": "Nature / Characteristics of Management",
+          "points": [
+            "An art — it uses personal application of knowledge, creativity and practical skills to achieve desired results (answers MCQ 'personal application of knowledge and creativity' = Art).",
+            "A science — it has a body of organised knowledge and systematic theories, but only an exact/prospective science (probabilities, not exact constants).",
+            "A profession — gaining recognition: formal qualification, specialised knowledge, code of ethics, service motive (e.g. management by professionals like doctors/lawyers vs managers).",
+            "Multidisciplinary — draws from psychology, sociology, economics, etc.",
+            "Dynamic — adapts to changing time, place and environment.",
+            "An intangible force — cannot be touched or seen, but its effects are visible (happy employees, no chaos, goal achievement).",
+            "A group activity — coordination among group members is required.",
+            "Ends in organisation — management exists for and in the group.",
+            "Continuous process, pervasive (all levels/all functions), and works at both team and individual levels."
+          ]
+        },
+        {
+          "section": "Levels of Management",
+          "points": [
+            "Top level (owners, board of directors, CEO): formulates overall organisational goals, strategies and policies; thinks strategically.",
+            "Middle level (departmental/head managers): interprets and converts plans into departmental objectives; coordinates top and lower levels; selects and trains operational managers.",
+            "Lower/operational level (supervisors, foremen, section officers): direct and supervise actual workforce; focus on day-to-day work, methods, tools and worker relations; the link between man and management."
+          ]
+        },
+        {
+          "section": "Objectives of Management",
+          "points": [
+            "Organisational objectives: (i) gain survival, (ii) make it grow, (iii) earn profits, (iv) meet customer expectations.",
+            "Personal objectives of employees: (i) financial needs (salary, perks), (ii) social needs (recognition), (iii) higher-order needs (self growth and development). NOTE: 'providing quality goods at reasonable prices' is an ORGANISATIONAL/social objective, NOT a personal one (repeated MCQ trap, 2024).",
+            "Social objectives: (i) produce goods and services at reasonable prices, (ii) earn foreign exchange, (iii) support weaker sections, (iv) upgrade community welfare, (v) ecological balance, (vi) ethical practices, (vii) quality products."
+          ]
+        },
+        {
+          "section": "Importance of Management",
+          "points": [
+            "(1) Helps in achieving organisational goals — directs all employees towards common goals.",
+            "(2) Increases efficiency — optimum utilisation of resources, better output.",
+            "(3) Helps in dynamic environment — maintains a balance between organisational and environmental requirements.",
+            "(4) Dealing with people — maintains order, teamwork, esprit de corps, and personal growth.",
+            "(5) Enhances personal growth of employees — better abilities, creativity, decision-making.",
+            "(6) Creates a well-defined structure of relationships — clear division of work, authority-responsibility relationships.",
+            "(7) Society's service — quality goods, employment, ecological balance, national prosperity."
+          ]
+        },
+        {
+          "section": "Coordination",
+          "points": [
+            "Coordination = integrating the efforts of various people in a group directed towards defined objectives; the 'essence of management'.",
+            "Characteristics: (i) it is not an independent function but the essence of all management functions; (ii) it requires teamwork; (iii) it is pervasive — applies to all members and all functions; (iv) it is continuous — needed from inception to completion; (v) it targets both common and individual objectives; (vi) it ensures unity of action.",
+            "Coordination requires: common understanding, clear objectives, timely information, and a sense of hierarchy."
+          ]
+        }
+      ],
+      "pyqs": [
+        {"id": "bs-2021-q1", "year": 2021, "type": "VSA", "marks": 1, "question": "What is espirit de corps?", "answer": "Esprit de corps means 'spirit of teamwork'. It is the morale, unity and shared devotion among employees that makes the team greater than the sum of its individuals. Henri Fayol included it as one of his 14 principles of management.", "source": "official"},
+        {"id": "bs-2021-q22a", "year": 2021, "type": "LA-II", "marks": 8, "question": "a. Write the concept of management. Explain any six features of management.", "answer": "Concept: Management is the process of getting things done through and with people in an organised group to achieve common goals effectively (doing right things) and efficiently (doing things right).\nFeatures (any six):\n1. Art — uses personal application of knowledge, creativity and practical skills.\n2. Science — has a systematic body of knowledge, though it is an exact social science (probabilities).\n3. Profession — increasingly recognised with formal education, ethics and specialised knowledge.\n4. Multidisciplinary — draws knowledge from psychology, sociology, economics, etc.\n5. Dynamic — behaviour changes with time, place and environment.\n6. Group activity — requires people working together; coordination is its essence.\n7. Intangible force — felt through its outcomes (order, goal achievement, satisfied employees).\n8. Pervasive — required at all levels and all functions of an organisation.", "source": "official"},
+        {"id": "bs-2022-q14", "year": 2022, "type": "SA-II", "marks": 4, "question": "Explain any four importance of management.", "answer": "1. Achieving organisational goals — aligns individual efforts with common objectives.\n2. Increased efficiency — optimum use of resources; less waste, more output.\n3. Dynamic environment — helps the organisation balance its needs with changing external conditions.\n4. Personal growth of employees — develops abilities, confidence and decision-making.\n(Also acceptable: dealing with people; well-defined relationships; service to society.)", "source": "official"},
+        {"id": "bs-2022-q24", "year": 2022, "type": "SA-II", "marks": 4, "question": "Mention any four social objectives of management.", "answer": "1. Produce goods and services at reasonable prices for consumers.\n2. Support the growth of weaker sections of society.\n3. Maintain ecological balance / environmental protection.\n4. Create employment opportunities and upgrade community welfare.\n(Also: earn foreign exchange; follow ethical practices; provide quality products.)", "source": "official"},
+        {"id": "bs-2022-q25", "year": 2022, "type": "SA-II", "marks": 4, "question": "Discuss any four functions of middle level management.", "answer": "1. Interpreting and converting top-level plans, policies and strategies into departmental objectives and plans.\n2. Selecting, training, placing and developing operational/lower-level managers.\n3. Coordinating the work of different departments and bridging the gap between top and lower levels.\n4. Providing feedback and information to the top level about actual performance.\n(Also: maintaining the system of communication and motivation at the operational level.)", "source": "official"},
+        {"id": "bs-2023-q14", "year": 2023, "type": "SA-II", "marks": 4, "question": "Explain any four features of management.", "answer": "1. Management is an art — it demands personal application of knowledge, creativity and practical skills.\n2. Management is a profession — it has a growing body of specialised knowledge, formal education and ethical codes.\n3. Management is multidisciplinary — it draws principles from social sciences like psychology and sociology.\n4. Management is dynamic — its approaches change with time and environment.\n(Also: intangible force; group activity; pervasive across levels and functions; continuous process.)", "source": "official"},
+        {"id": "bs-2023-q15", "year": 2023, "type": "SA-II", "marks": 4, "question": "Explain any four characteristics of co-ordination.", "answer": "1. Coordination is not an independent function — it is the essence of management, permeating all functions.\n2. It requires teamwork — harmonising people's efforts towards common goals.\n3. It is pervasive — applies to all organisational members, all levels and all departments.\n4. It is continuous — needed from the inception to the completion of an activity.\n(Also: it aims at both common and individual objectives; it ensures unity of action.)", "source": "official"},
+        {"id": "bs-2023-q16", "year": 2023, "type": "SA-II", "marks": 4, "question": "Explain any four characteristics of management as a profession.", "answer": "1. Specialised knowledge — managers possess a systematic body of management knowledge gained through education and training.\n2. Professional qualification — entry increasingly requires formal degrees/diplomas in management.\n3. Code of conduct/ethics — professional bodies prescribe ethical standards for members.\n4. Service motive — the profession is meant to serve society, not just earn a living.\n(Also: organised body/charters; autonomy in application of knowledge.)", "source": "official"},
+        {"id": "bs-2024-q1", "year": 2024, "type": "MCQ", "marks": 1, "question": "Which of the following is not the personal objective of management?", "options": ["Financial needs like salaries, perks and other monetary benefits", "Social needs like recognition in the organization", "Providing quality goods and services at reasonable prices", "Higher level needs which include personal growth and development"], "answer": 2, "explanation": "Providing quality goods and services at reasonable prices is an organisational/social objective. Personal objectives relate to the employee's own financial, social and growth needs.", "source": "official"},
+        {"id": "bs-2024-q2", "year": 2024, "type": "MCQ", "marks": 1, "question": "In an organization, employees are happy and satisfied, there is no chaos and the effect of management is noticeable. This statement indicates that management is _________.", "options": ["An intangible force", "A multi-dimensional activity", "A group activity", "A dynamic function"], "answer": 0, "explanation": "Management is an intangible force — it cannot be seen or touched, but its presence is felt through order, satisfaction and goal achievement.", "source": "official"},
+        {"id": "bs-2024-q11", "year": 2024, "type": "SA-I", "marks": 2, "question": "What is meant by 'Effectiveness' and 'Efficiency'?", "answer": "Effectiveness means 'doing the right things' — the degree to which organisational goals are actually achieved.\nEfficiency means 'doing things right' — the optimum use of the minimum amount of resources (with least waste) in the organisation's activities.", "source": "official"},
+        {"id": "bs-2024-q19", "year": 2024, "type": "CASE", "marks": 4, "question": "Monika, Rashmi and Garima are childhood friends. After completing their education, Monika joined a school as a teacher. Rashmi joined a firm as a Chartered Accountant and Garima as a General Manager in a Multi National Company. After a long time in a re-union function of the school, they met each other. Rashmi said that they were all professionals now. Garima told Rashmi that she can say this about Monika and Rashmi but not about her.\ni) Why did Garima say that she was not a professional? (1)\nii) State any three points in support to your answer. (3)", "answer": "i) Garima is not a professional because management is still becoming a profession — it has not yet fully acquired the status of an established profession (unlike teaching/CA which are established professions).\nii) Supporting points (any three):\n1. Management lacks a universally mandatory formal educational qualification for entry.\n2. There is no fully developed, enforced code of conduct for all managers.\n3. Professional bodies of management are not as strictly regulated/recognised as those of medicine or law.\n4. Many managers enter the field without specialised management training.\n(However, management is gradually becoming a profession: specialised knowledge, B-school education and ethical codes are emerging.)", "source": "official"},
+        {"id": "bs-2024-q20", "year": 2024, "type": "SA-II", "marks": 4, "question": "Explain any four importance of management.", "answer": "1. Facilitates achievement of group/organisational goals by directing individual efforts.\n2. Increases efficiency — optimum utilisation of human, material and financial resources.\n3. Helps in achieving organisational objectives in a dynamic environment by maintaining the desired fit between the organisation and its environment.\n4. Helps in personal growth of employees — developing their abilities, potential and decision-making skills.\n(Also: dealing with people; creates a well-defined structure of relationships; serves society.)", "source": "official"},
+        {"id": "bs-2025-q1", "year": 2025, "type": "MCQ", "marks": 1, "question": "Who formulates overall organizational goals and strategies for their achievements?", "options": ["Top Level Management", "Middle Level Management", "Bottom Level Management", "All of the above"], "answer": 0, "explanation": "Top-level management (owners, board, CEO) formulates overall organisational goals, policies and strategies.", "source": "official"},
+        {"id": "bs-2025-q2", "year": 2025, "type": "MCQ", "marks": 1, "question": "Management is an/a _____________ concerned with personal application of knowledge and creativity to achieve the desired results.", "options": ["Art", "Science", "Profession", "All of the above"], "answer": 0, "explanation": "An art is defined as the personal application of knowledge and creativity to achieve desired results — management qualifies as an art on this ground.", "source": "official"},
+        {"id": "bs-2025-q11", "year": 2025, "type": "SA-I", "marks": 2, "question": "Write two social objectives of business.", "answer": "1. Supply of quality goods and services to consumers at reasonable prices.\n2. Support to the growth of weaker sections / employment generation / protection of environment.\n(Any two of the standard social objectives.)", "source": "official"},
+        {"id": "bs-2025-q20", "year": 2025, "type": "SA-II", "marks": 4, "question": "Explain any four importance of management.", "answer": "1. Ensures achievement of organisational goals by harmonising individual efforts.\n2. Increases efficiency — minimum resources, maximum productive output.\n3. Helps deal with a dynamic and competitive environment — constant review and adaptation.\n4. Promotes personal and professional growth of employees.\n(Also: creates a defined structure of relationships; builds teams and esprit de corps; benefits society.)", "source": "official"}
+      ],
+      "repeated": [
+        {"question": "Explain any four importance of management.", "years": [2022, 2024, 2025], "pattern": "Asked in three of the last five papers — the single most repeated question of Unit I. Learn the seven points; any four fetch full marks.", "answer": "Goal achievement; efficiency; dynamic environment; personal growth; dealing with people; defined relationships; service to society."},
+        {"question": "Features/characteristics of management (art, science, profession, dynamic, intangible force...)", "years": [2021, 2023, 2024, 2025], "pattern": "Appears every year in some form — as 6-feature 8-mark answer (2021), 4-feature SA (2023), MCQs on 'personal application of knowledge' (2025) and 'intangible force' (2024).", "answer": "Art + Science + Profession + Multidisciplinary + Dynamic + Group activity + Intangible force + Pervasive + Continuous."},
+        {"question": "Social objectives of business/management", "years": [2022, 2025], "pattern": "Asked twice; cheap 2-4 marks. Memorise the list.", "answer": "Quality goods at reasonable prices; employment generation; support to weaker sections; ecological balance; ethical practices; foreign exchange."}
+      ],
+      "expected": [
+        {"question": "Explain any four importance of management.", "answer": "See repeated answer above — goal achievement, efficiency, dynamic environment, personal growth (any four, one line each + brief elaboration).", "rationale": "Asked in 2022, 2024 AND 2025 — NBSE's most repeated BS question; blueprint allots Unit I 8 marks (2 MCQ + 1 SA(2) + 1 LA(4)).", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "What is coordination? Explain its characteristics.", "answer": "Coordination = weaving together all efforts of people in a group towards defined objectives; the essence of management. Characteristics: not an independent function; pervasive; continuous; requires teamwork; aims at common + individual objectives; ensures unity of action.", "rationale": "Asked in 2021 (as part of 8-mark Q22) and 2023; a classic 4-mark staple not repeated recently — high probability for 2027.", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "Is management a profession? Give reasons in support of your answer.", "answer": "Management is 'becoming' a profession: it has specialised knowledge, B-school education and ethical codes (supports), but lacks a mandatory qualification, a fully enforced code of conduct and uniform regulation (opposes). Conclusion: a profession in the making.", "rationale": "Case-study version asked in 2024 (Garima/Monika/Rashmi); NBSE's competency-based shift since 2024 favours such reasoned questions.", "confidence": "medium", "source": "composed-blueprint-based"}
+      ],
+      "mcqs": [
+        {"q": "Esprit de corps is one of the principles of management given by —", "options": ["F.W. Taylor", "Henri Fayol", "Max Weber", "Elton Mayo"], "answer": 1, "explanation": "Henri Fayol listed esprit de corps (team spirit) among his 14 principles."},
+        {"q": "'Doing the right things' refers to —", "options": ["Efficiency", "Effectiveness", "Coordination", "Delegation"], "answer": 1, "explanation": "Effectiveness = completing activities to achieve goals (doing right things); efficiency = doing things right, with minimum resources."},
+        {"q": "Which level of management formulates overall organisational goals and strategies?", "options": ["Top level", "Middle level", "Lower level", "All levels equally"], "answer": 0, "explanation": "Top-level management sets overall goals, policies and strategies."},
+        {"q": "Management is considered an art because it —", "options": ["Has a body of theories", "Uses personal application of knowledge and creativity", "Is based on exact laws", "Is universal"], "answer": 1, "explanation": "The hallmark of an art is the personal application of knowledge, creativity and practical skill."},
+        {"q": "The essence of management is —", "options": ["Planning", "Coordination", "Controlling", "Staffing"], "answer": 1, "explanation": "Coordination integrates all efforts and functions — it is called the essence of management."},
+        {"q": "Which of these is NOT a social objective of management?", "options": ["Providing quality goods at reasonable prices", "Earning profits for owners", "Supporting weaker sections", "Protecting the environment"], "answer": 1, "explanation": "Earning profits is an organisational objective, not a social one."},
+        {"q": "Supervisors and foremen belong to which level of management?", "options": ["Top level", "Middle level", "Operational/lower level", "Board level"], "answer": 2, "explanation": "Operational-level managers supervise the actual workforce and day-to-day activities."},
+        {"q": "The visible results of management — order, satisfaction, goal achievement — show that management is —", "options": ["A group activity", "An intangible force", "A continuous process", "An art"], "answer": 1, "explanation": "Management itself cannot be seen, but its effects are — hence an intangible force."},
+        {"q": "Middle-level managers primarily —", "options": ["Set overall organisational goals", "Convert plans into departmental objectives", "Supervise the workforce directly", "Audit the company"], "answer": 1, "explanation": "Middle managers interpret top plans into operational/departmental terms and manage lower-level managers."},
+        {"q": "Which characteristic means management is needed at all levels and in all departments?", "options": ["Pervasiveness", "Dynamism", "Intangibility", "Multidisciplinarity"], "answer": 0, "explanation": "Management is pervasive — required equally at all levels and functions of an organisation."}
+      ],
+      "coverage": {"topicsInSyllabus": 9, "topicsWithQuestions": 9}
+    },
+    {
+      "id": "bs-u2",
+      "name": "Principles of Management",
+      "blueprintUnit": "II",
+      "weightage": 8,
+      "syllabusTopics": [
+        "Meaning, nature and significance of principles of management",
+        "Fayol's 14 principles (any selection) and their application",
+        "Taylor's scientific management — four principles + techniques (time study, motion study, differential piece-rate, functional foremanship: speed boss, gang boss, etc.)",
+        "Nature of principles of management (flexible, not exact science, etc.)",
+        "Comparison: Fayol vs Taylor contributions; principles of management vs principles of science",
+        "Case-study application of principles (division of work, unity of command, fair remuneration, unity of action, etc.)"
+      ],
+      "notes": [
+        {
+          "section": "Meaning and Nature",
+          "points": [
+            "Principles of management are broad guidelines/general principles for making decisions and performing managerial functions — they are practical guidelines, not rigid rules.",
+            "Nature: (i) flexible — adapt to the situation; (ii) derived from practice and experimentation; (iii) conditional — not exact laws like physics; their application depends on the given situation.",
+            "Significance: (i) help in achieving organisational goals; (ii) increase efficiency; (iii) facilitate decision-making; (iv) provide a framework for training and development; (v) help deal with dynamic environment; (vi) enhance personal growth of employees; (vii) gain social recognition."
+          ]
+        },
+        {
+          "section": "Fayol's 14 Principles (learn all — case questions pick any)",
+          "points": [
+            "1. Division of work — specialisation increases output and skill (Pizza Hut case, 2025).",
+            "2. Authority and responsibility — authority to give orders must be balanced with responsibility.",
+            "3. Discipline — obedience and respect for rules.",
+            "4. Unity of command — one employee should receive orders from ONE superior (2025 case: workers refusing Ramu's share violated unity of action... note: 2025 Q12 violation = unity of action; 2024 Q12 unpaid overtime violated fair remuneration).",
+            "5. Unity of direction — one head and one plan for a group of activities having the same objective.",
+            "6. Subordination of individual interest to general interest.",
+            "7. Remuneration — fair pay for both employees and employer (2024 case: inadequate overtime pay).",
+            "8. Centralisation — balance between concentration and dispersion of authority.",
+            "9. Scalar chain — line of authority from top to bottom; 'gang plank' = the direct, flexible communication route bypassing the formal chain (2022 MCQ).",
+            "10. Order — material and social order (a place for everything and everything in its place).",
+            "11. Equity — kind and fair treatment to all.",
+            "12. Stability of tenure of personnel — low employee turnover.",
+            "13. Initiative — thinking and executing ideas.",
+            "14. Esprit de corps — union, team spirit."
+          ]
+        },
+        {
+          "section": "Taylor's Scientific Management",
+          "points": [
+            "F.W. Taylor = 'Father of Scientific Management' (repeated MCQ 2022).",
+            "Four principles: (1) Development of a true science — replace rule-of-thumb with scientific study of every element of work; (2) Harmony/mental revolution — mutual cooperation instead of conflict, master-card attitude; (3) Co-operation — equal co-operation between management and workers; (4) Maximum output/development — greatest good of employees and employer.",
+            "Techniques: scientific study of work — (i) Time study (determine the standard time for a job), (ii) Motion study (eliminate wasteful motions), (iii) Scientific selection and development of workers, (iv) Differential piece-rate system (high rate for standard/output reached, low rate otherwise), (v) Exception principle (management deals only with exceptions), (vi) Mental revolution.",
+            "Functional foremanship — Taylor split supervision into 8 specialised bosses: 4 in the production department (order-cost clerk, instruction card clerk, time-and-cost clerk, speed boss) and 4 in the fitting/shop department (gang boss, repair boss, inspector, tester). Speed boss: instructs and guides workers on how to do the work fastest (method side); Gang boss: sets workers at their benches, ensures materials/tools are ready and workers are present (placement side). (Asked 2021.)"
+          ]
+        },
+        {
+          "section": "Fayol vs Taylor (comparison staple)",
+          "points": [
+            "Fayol: concerned with the total management process/administration; wrote 'General and Industrial Management' (1916); top-level perspective; 14 principles + 6 functions (POCCC).",
+            "Taylor: concerned with the shop floor/workers' jobs; wrote 'Principles of Scientific Management' (1911); lower-level perspective; scientific management principles + techniques.",
+            "Both: aimed at efficiency and industrial progress; Fayol called Taylor 'the father of scientific management' and acknowledged his contribution."
+          ]
+        }
+      ],
+      "pyqs": [
+        {"id": "bs-2021-q9", "year": 2021, "type": "SA-I", "marks": 2, "question": "Compare the functions of speed boss and gang boss.", "answer": "Speed boss (production department): guides and instructs workers in the method/process of work — tells HOW the work should be done, fastest method, and sets pace.\nGang boss (fitting/shop department): places workers at their benches, ensures that materials, tools and machines are ready and workers are present — takes care of WORK PLACEMENT and preparation.\nIn short: speed boss = method guidance; gang boss = placement and preparation.", "source": "official"},
+        {"id": "bs-2021-q14", "year": 2021, "type": "SA-II", "marks": 4, "question": "a. Explain any four significance of principles of management. Or b. Explain any four Fayol's principles of management.", "answer": "a. Significance (any four):\n1. Help achieve organisational goals by providing guidelines for decisions.\n2. Increase efficiency — systematic application improves output.\n3. Provide a flexible framework for training and development of managers.\n4. Help in dealing with a dynamic environment.\n(Also: facilitate decision-making; enhance personal growth; social recognition.)\nb. Fayol's principles (any four):\n1. Division of work — specialisation increases output and precision.\n2. Unity of command — one employee, one boss.\n3. Scalar chain — clear unbroken line of authority from top to bottom.\n4. Esprit de corps — promote team spirit and unity.\n(Any four of the 14, stated + one-line explanation.)", "source": "official"},
+        {"id": "bs-2022-q1", "year": 2022, "type": "VSA", "marks": 1, "question": "What is meant by gang plank?", "answer": "Gang plank is the direct communication route between two different levels of an organisation, bypassing the formal scalar chain of authority. It is an approved exception to the scalar chain principle (Fayol) — used for quick action when two employees at different levels need to communicate immediately, provided both follow the chain and the superior agrees.", "source": "official"},
+        {"id": "bs-2022-q2", "year": 2022, "type": "VSA", "marks": 1, "question": "Who is known as the father of scientific management?", "answer": "F.W. Taylor (Frederick Winslow Taylor) is known as the father of scientific management.", "source": "official"},
+        {"id": "bs-2022-q15", "year": 2022, "type": "SA-II", "marks": 4, "question": "Explain any four nature of principles of management.", "answer": "1. Flexible — they are not rigid; their application depends on the situation (nature of business, size, environment).\n2. Produced by practice and experimentation — derived from observation and experience over time.\n3. Not exact scientific laws — they are probable behaviour/guidelines, like social sciences (principles of management vs principles of science: the latter are exact, invariant, proven; management principles are flexible, behaviour-based).\n4. Conditional — useful only in the given conditions; no principle works in all situations.\n(Also: primarily descriptive — describe practices, prescribe guidelines; contribute to efficient operations.)", "source": "official"},
+        {"id": "bs-2022-q16", "year": 2022, "type": "SA-II", "marks": 4, "question": "Explain the four principles of scientific management given by Taylor.", "answer": "1. Development of a true science — for every element of work, scientifically analyse, study and measure the best method instead of old-fashioned rule-of-thumb judgement.\n2. Harmony and mental revolution — complete mental change in management and workers; focus on mutual prosperity, not profits vs wages conflict; 'master-card' attitude.\n3. Co-operation — harmonic and intimate co-operation between management and workers in all matters, replacing individual efforts.\n4. Maximum output / development of every person — highest possible output with the least effort; develop workers to their greatest efficiency; greatest good of the people.", "source": "official"},
+        {"id": "bs-2023-q17", "year": 2023, "type": "SA-II", "marks": 4, "question": "Distinguish between Principles of Management and Principles of Science.", "answer": "1. Principles of management are flexible and can be modified with situation; principles of science are exact and universal/invariant.\n2. Management principles are derived from practice and experimentation in human behaviour; scientific principles are derived from controlled laboratory experiments.\n3. Management principles deal with human behaviour and are probabilistic (may not hold in every case); scientific principles give cause-and-effect that is proven repeatedly.\n4. Management principles are prescriptive guidelines for decision-making; scientific principles are descriptive laws of nature.\n5. Example: 'Unity of command improves discipline' is a guideline (can be overridden); 'gravity accelerates bodies at 9.8 m/s²' is an exact law.", "source": "official"},
+        {"id": "bs-2023-q18", "year": 2023, "type": "SA-II", "marks": 4, "question": "Distinguish between Fayol's and Taylor's contributions to the principles of management on any four basis.", "answer": "1. Approach: Fayol = administrative/total management process (top-level perspective); Taylor = shop-floor/work-level efficiency (bottom-level perspective).\n2. Focus: Fayol gave 14 general principles applicable to the whole organisation; Taylor gave scientific management principles + techniques for workers' jobs.\n3. Books: Fayol — 'General and Industrial Management' (1916); Taylor — 'The Principles of Scientific Management' (1911).\n4. Emphasis: Fayol emphasised structure, functions (planning…controlling) and principles like scalar chain, equity, initiative; Taylor emphasised time study, motion study, scientific selection, differential piece-rate and mental revolution.\n5. Contribution: Fayol is called the father of process/latest approach to management; Taylor is the father of scientific management — both aimed at efficiency.", "source": "official"},
+        {"id": "bs-2023-q19", "year": 2023, "type": "SA-II", "marks": 4, "question": "Discuss any four significance or need of principles of management.", "answer": "1. Help in achieving organisational goals — provide guidelines for managerial decisions.\n2. Increase efficiency of employees and the organisation.\n3. Provide a foundation for training and development of managers.\n4. Help managers deal with a dynamic and complex environment.\n(Also: facilitate decision-making; provide a common body of knowledge; enhance personal growth; gain social recognition.)", "source": "official"},
+        {"id": "bs-2024-q12", "year": 2024, "type": "CASE", "marks": 2, "question": "Pradeep is working in a sugar factory (Sweet India Limited). The management asked him to work overtime so as to produce more in order to meet increasing demand in the market. But he was not paid adequate wages for extra time worked. He felt dissatisfied all the time and never contributed to his maximum.\ni) Which principle of Fayol is violated in the above case? (1)\nii) State the principle. (1)", "answer": "i) The principle of Fair Remuneration is violated.\nii) The principle states that there must be a fair rate of remuneration for employees and the employer — fair pay, including for overtime — so that both parties benefit and employees stay motivated.", "source": "official"},
+        {"id": "bs-2024-q13", "year": 2024, "type": "SA-I", "marks": 2, "question": "Distinguish between unity of command and unity of direction.", "answer": "Unity of command: EACH EMPLOYEE should receive orders from, and be accountable to, ONE superior only — focuses on the individual employee.\nUnity of direction: a group of activities having the SAME OBJECTIVE should be directed by ONE manager and ONE plan — focuses on the group/activities.\nIn short: unity of command = one boss per person; unity of direction = one plan/head per objective.", "source": "official"},
+        {"id": "bs-2025-q12", "year": 2025, "type": "CASE", "marks": 2, "question": "A work is assigned to a group of 10 workers by the production manager. They were to produce 100 units each. Among them Ramu fell sick. The other workers refused to divide his work among themselves and concentrate only on the production of their own individual target of production.\ni) Which principle of Fayol is violated? (1)\nii) What does it state? (1)", "answer": "i) The principle of Unity of Action is violated.\nii) Unity of action states that all members of the organisation, with common understanding and shared effort, should work towards the same objectives — 'one for all and all for one'; the group's common goal (total production) must prevail over narrow individual targets.", "source": "official"},
+        {"id": "bs-2025-q13", "year": 2025, "type": "SA-I", "marks": 2, "question": "Distinguish between time study and motion study.", "answer": "Time study: determines the STANDARD TIME required for a worker to complete a specific job — used for fixing output standards, staffing and costing.\nMotion study: analyses the METHODS/movements involved in a job to eliminate wasteful or unnecessary motions and find the one best way of doing the work.\nIn short: time study = how long a job takes; motion study = how the job is done (method improvement). Both are Taylor's techniques of scientific management.", "source": "official"},
+        {"id": "bs-2025-q19", "year": 2025, "type": "CASE", "marks": 4, "question": "Pizza Hut is a chain store making pizzas located at different states. The store has divided the whole process of making pizzas into small tasks or units. Instead of assigning the whole job of making pizza to one employee, different employees are given the task of making pizza bases, preparing toppings, baking of pizza, packaging etc. As a result, each employee has gained perfection and specialization in his job and improved his efficiency and effectiveness.\ni) Which Principle of Fayol is followed by Pizza Hut? (1)\nii) State the principle. (1)\niii) Write any two positive effects of the principle identified above. (2)", "answer": "i) The principle of Division of Work (specialisation) is followed.\nii) Division of work states that instead of assigning the whole job to one person, work should be broken into small tasks and assigned according to aptitude — specialisation increases output, precision and speed.\niii) Positive effects (any two):\n1. Increased efficiency and productivity — workers gain perfection through repetition.\n2. Saves time and training cost; easier to replace and train workers.\n3. Improved quality of output and innovation within each specialised task.\n4. Worker satisfaction through mastery and specialisation.", "source": "official"}
+      ],
+      "repeated": [
+        {"question": "Nature/significance of principles of management", "years": [2021, 2022, 2023, 2024], "pattern": "Asked every single year 2021-2024 (significance 2021/2023, nature 2022/2024). Guaranteed 4-mark presence.", "answer": "Nature: flexible, from practice, not exact science, conditional. Significance: goals, efficiency, decision-making, training, dynamic environment, personal growth, social recognition."},
+        {"question": "Case-study on a violated/followed Fayol principle", "years": [2024, 2025], "pattern": "NEW TREND: 2024 = fair remuneration violated (unpaid overtime); 2025 = unity of action violated + division of work followed (Pizza Hut). Expect one in 2027 — learn all 14 principles with a one-line example each.", "answer": "Identify the principle → state it → apply to the case facts. Common ones: division of work, unity of command, unity of action, fair remuneration, unity of direction, scalar chain/gang plank."},
+        {"question": "Fayol vs Taylor / comparison questions", "years": [2023], "pattern": "Comparison asked in 2023; time study vs motion study (Taylor techniques) asked 2025.", "answer": "Fayol = whole organisation/top level/14 principles/General & Industrial Management; Taylor = shop floor/efficiency/techniques/Principles of Scientific Management."}
+      ],
+      "expected": [
+        {"question": "Case-study: identify which Fayol principle is violated or followed (e.g. a manager giving orders to two different bosses, or workers specialising in small tasks).", "answer": "Name the principle (e.g. Unity of Command), state it in one line (each employee answers to one superior only), then connect to the case facts and give the consequence/benefit.", "rationale": "Asked in both 2024 and 2025 — NBSE's competency-based direction makes this near-certain for 2027. Blueprint allots Unit II 8 marks.", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "Explain any four nature (or significance) of principles of management.", "answer": "Nature: flexible; derived from practice/experimentation; not exact science (probabilistic); conditional on situation. Significance: goal achievement; efficiency; decision-making; training; dynamic environment; personal growth; social recognition — any four with a line each.", "rationale": "Appeared in 4 of 5 papers (2021-2024); the standard 4-mark question of this unit.", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "Explain Taylor's techniques of scientific management (time study, motion study, differential piece-rate, functional foremanship).", "answer": "Time study = standard time for a job; motion study = eliminate wasteful movements; scientific selection & development of workers; differential piece-rate = higher rate for standard output, lower otherwise; functional foremanship = 8 specialist bosses (speed boss & gang boss in production/fitting depts); exception principle.", "rationale": "Speed-boss vs gang-boss asked 2021; time vs motion study 2025 — Taylor's techniques rotate around every few years and the unit carries 8 marks.", "confidence": "medium", "source": "composed-blueprint-based"}
+      ],
+      "mcqs": [
+        {"q": "The father of Scientific Management is —", "options": ["Henri Fayol", "F.W. Taylor", "Max Weber", "L.P. Alford"], "answer": 1, "explanation": "F.W. Taylor wrote 'The Principles of Scientific Management' (1911) and is called the father of scientific management."},
+        {"q": "'Gang plank' is associated with which principle of Fayol?", "options": ["Scalar chain", "Unity of command", "Esprit de corps", "Order"], "answer": 0, "explanation": "The gang plank is the direct communication route between two levels bypassing the formal scalar chain, allowing quick action — an exception to the scalar chain principle."},
+        {"q": "Time study is a technique used to —", "options": ["Eliminate wasteful motions", "Determine the standard time for a job", "Fix wages of managers", "Study the market"], "answer": 1, "explanation": "Time study establishes how long a trained worker should take to complete a job — the basis for output standards."},
+        {"q": "Which pair of bosses belonged to the FITTING/SHOP department under Taylor's functional foremanship?", "options": ["Speed boss and gang boss", "Gang boss and repair boss", "Speed boss and inspector", "Instruction card clerk and time clerk"], "answer": 1, "explanation": "Fitting department: gang boss, repair boss, inspector, tester. (Speed boss is in the production/planning department.)"},
+        {"q": "One employee should receive orders from one superior only. This is —", "options": ["Unity of direction", "Unity of command", "Unity of action", "Scalar chain"], "answer": 1, "explanation": "Unity of command focuses on the individual employee having a single boss; unity of direction focuses on one plan/head for a group of activities."},
+        {"q": "Principles of management are described as —", "options": ["Exact laws like physics", "Flexible guidelines", "Legal statutes", "Mathematical formulas"], "answer": 1, "explanation": "Management principles are flexible, conditional guidelines — not exact, invariant scientific laws."},
+        {"q": "Differential piece-rate system was given by —", "options": ["Fayol", "Taylor", "Weber", "Follett"], "answer": 1, "explanation": "Taylor's differential piece-rate: workers getting standard output are paid a higher rate; others a lower rate — linking pay to scientific output standards."},
+        {"q": "Fair remuneration principle demands —", "options": ["Minimum wages only", "Fair pay for employees and employer, including overtime", "Profit sharing only", "No pay differentiation"], "answer": 1, "explanation": "Remuneration should be fair to both parties — the 2024 sugar-factory case violated this by unpaid overtime."},
+        {"q": "Division of work leads to all of the following EXCEPT —", "options": ["Increased output", "Specialisation/skill", "Monotony if overdone", "Guaranteed automatic profit"], "answer": 3, "explanation": "Division of work boosts efficiency and skill but does not automatically guarantee profit; over-specialisation can even cause monotony."},
+        {"q": "Which principle states 'one head and one plan for a group of activities with the same objective'?", "options": ["Unity of command", "Unity of direction", "Unity of action", "Centralisation"], "answer": 1, "explanation": "Unity of direction = group-level focus (one plan, one head); unity of command = individual-level focus (one boss)."}
+      ],
+      "coverage": {"topicsInSyllabus": 6, "topicsWithQuestions": 6}
+    },
+    {
+      "id": "bs-u3",
+      "name": "Business Environment",
+      "blueprintUnit": "III",
+      "weightage": 5,
+      "syllabusTopics": [
+        "Meaning and definition of business environment",
+        "Dimensions: economic, social, technological, political, legal, demographic, global",
+        "Characteristics of business environment",
+        "Legal environment and elements (contracts, consumer protection, etc.)",
+        "Importance of understanding the business environment",
+        "Case examples: demonetisation 2016 (features/advantages/impact), economic environment and stock markets"
+      ],
+      "notes": [
+        {
+          "section": "Meaning",
+          "points": [
+            "Business environment = the sum of all individuals, institutions and other forces that are external to the business enterprise and that affect its performance.",
+            "It includes everything surrounding the business that influences its policies and decisions — it is beyond the control of a single business but must be understood and responded to."
+          ]
+        },
+        {
+          "section": "Dimensions of Business Environment",
+          "points": [
+            "1. Economic environment — economic policies, interest rates, inflation, income, stock markets (e.g. Sensex rising after election results = political event affecting ECONOMIC environment — 2025 MCQ trap: the FACTOR is political but the question asks which environment the index move reflects; NBSE's accepted answer: Economic environment... note carefully: 2025 Q3 answer key = political environment? The question: 'Just after the declaration of Lok Sabha Election 2009 results, the BSE sensex rose by 2100 points. Identify the environment factor which led to this rise.' — ELECTION RESULTS = POLITICAL EVENT → answer: Political environment. Learn this exact MCQ.)",
+            "2. Social environment — customs, culture, traditions, values, literacy, demographics of society.",
+            "3. Technological environment — scientific/technological developments and changes in technology new to production (e.g. new machinery, IT, e-commerce).",
+            "4. Political environment — stability of government, political policies, election results, party ideologies.",
+            "5. Legal environment — laws passed by government: Companies Act, Consumer Protection Act, contract law, labour laws.",
+            "6. Demographic environment — age, size, density, migration, occupation of population.",
+            "7. Global environment — globalisation, WTO rules, international competition, MNCs."
+          ]
+        },
+        {
+          "section": "Characteristics",
+          "points": [
+            "(i) Totality of external forces — everything outside the business that can affect performance.",
+            "(ii) Specific and general forces — general forces affect all businesses; specific forces affect a particular business.",
+            "(iii) Inter-related — changes in one dimension (e.g. technology) ripple into others.",
+            "(iv) Dynamic — constantly changing with time.",
+            "(v) Complexity — vast and varied; hard to predict.",
+            "(vi) Relativity — the same environment means different things to different businesses."
+          ]
+        },
+        {
+          "section": "Legal Environment — key elements",
+          "points": [
+            "All laws and rules framed by the government within which business must operate:",
+            "1. Law relating to business establishments — incorporation, registration.",
+            "2. Law relating to business operations — contracts, negotiable instruments, sales of goods.",
+            "3. Labour legislations — industrial disputes, minimum wages, factories act.",
+            "4. Taxation laws — income tax, GST.",
+            "5. Consumer protection laws — Consumer Protection Act 2019 (earlier 1986).",
+            "6. Prevention of undesirable practices — MP Act (MMP Act 1969 for unfair trade practices), restrictive trade practices.",
+            "Elements asked in 2021 Q15 (4 marks): e.g. (i) laws for business establishment/incorporation; (ii) laws governing contracts and trade; (iii) labour and industrial laws; (iv) taxation laws; (v) consumer protection laws; (vi) prevention of unethical/unfair practices."
+          ]
+        },
+        {
+          "section": "Demonetisation (case favourite — asked 2022 & 2024)",
+          "points": [
+            "On 8 November 2016, GoI announced demonetisation of ₹500 and ₹1,000 notes (2024 MCQ — note options had a typo repeating 2018; correct answer 8 November 2016).",
+            "Features: withdrawal of ₹500/₹1000 legal tender status; new notes introduced; limits on deposit/exchange; aimed at curbing black money, counterfeit currency.",
+            "Advantages (any four): (i) check on black money/benami wealth; (ii) reduction in counterfeit currency; (iii) promotion of digital payments & banking habits; (iv) curbing terror funding; (v) increased tax net; (vi) transparency in economy.",
+            "Business impact: short-term disruption (cash crunch, sales dip) but long-term push towards digital economy."
+          ]
+        }
+      ],
+      "pyqs": [
+        {"id": "bs-2021-q2", "year": 2021, "type": "VSA", "marks": 1, "question": "Define business environment.", "answer": "Business environment refers to the sum total of all individuals, institutions and other forces that are external to the business enterprise and are responsible for affecting its performance.", "source": "official"},
+        {"id": "bs-2021-q10", "year": 2021, "type": "SA-I", "marks": 2, "question": "Mention any four dimensions of business environment.", "answer": "1. Economic environment\n2. Social environment\n3. Technological environment\n4. Political environment\n(Also acceptable: Legal, Demographic, Global.)", "source": "official"},
+        {"id": "bs-2021-q15", "year": 2021, "type": "SA-II", "marks": 4, "question": "State any four elements of legal environment.", "answer": "1. Laws relating to business establishments — rules for incorporation and registration of companies/firms.\n2. Laws relating to business operations — contract law, sale of goods, negotiable instruments.\n3. Labour laws/legislation — industrial disputes act, minimum wage provisions, factories act.\n4. Taxation laws — income tax, GST and other levy laws.\n(Also: consumer protection laws; laws for prevention of undesirable/unfair trade practices.)", "source": "official"},
+        {"id": "bs-2022-q3", "year": 2022, "type": "VSA", "marks": 1, "question": "What is meant by technological environment?", "answer": "Technological environment consists of the scientific and technological developments and applications as they affect or may affect the industry or the business — e.g. new machinery, automation, IT and e-commerce changes the way business is done.", "source": "official"},
+        {"id": "bs-2022-q17", "year": 2022, "type": "SA-II", "marks": 4, "question": "Explain the features of demonetization.", "answer": "1. On 8 November 2016, ₹500 and ₹1,000 notes ceased to be legal tender — old notes had to be exchanged/deposited.\n2. New series of ₹500 and ₹2,000 notes were introduced.\n3. Restrictions were put on withdrawals and cash transactions to check hoarding of substituted notes.\n4. Aimed at checking black money, counterfeit currency and benami wealth; promoted digitisation.\n5. It was an abrupt, large-scale monetary reform announced without prior transition planning — a sudden change in the economic/legal environment.", "source": "official"},
+        {"id": "bs-2023-q1", "year": 2023, "type": "VSA", "marks": 1, "question": "Write the meaning of legal environment.", "answer": "Legal environment refers to the laws and statutory provisions framed by the government (Central and State) within which business units have to operate — e.g. Companies Act, Consumer Protection Act, contract and labour laws.", "source": "official"},
+        {"id": "bs-2023-q20", "year": 2023, "type": "SA-II", "marks": 4, "question": "Explain any four characteristics of business environment.", "answer": "1. Totality of external forces — it comprises all external forces/institutions that can affect business performance.\n2. Specific and general forces — some forces affect all businesses (general), others a particular business (specific).\n3. Inter-related — a change in one dimension (e.g. technology) creates changes in others.\n4. Dynamic — it is continuously changing with time.\n(Also: complexity; relativity — same environment affects different businesses differently.)", "source": "official"},
+        {"id": "bs-2024-q4", "year": 2024, "type": "MCQ", "marks": 1, "question": "When did the Government of India announce the demonetisation of all ₹500 and ₹1,000 bank notes?", "options": ["8 November 2015", "8 November 2016", "8 November 2018", "8 November 2018"], "answer": 1, "explanation": "Demonetisation was announced on 8 November 2016 (options c and d were identical/typo'd in the official paper — the intended correct option is 8 November 2016).", "source": "official"},
+        {"id": "bs-2024-q21", "year": 2024, "type": "SA-II", "marks": 4, "question": "Explain any four advantages of demonetization.", "answer": "1. Check on black money and benami/undisclosed wealth — substituted notes lost legality, forcing hoarded cash into the banking system.\n2. Reduction in counterfeit currency circulation.\n3. Promotion of digital payments, banking habits and a transparent economy.\n4. Curbing terror financing and narco-funding that relied on untracked cash.\n(Also: widening the tax base; curbing corrupt practices.)", "source": "official"},
+        {"id": "bs-2025-q3", "year": 2025, "type": "MCQ", "marks": 1, "question": "Just after the declaration of Lok Sabha Election 2009 results, the Bombay Stock Exchange price index (sensex) rose by 2100 points in a day. Identify the environment factor which led to this rise.", "options": ["Economic environment", "Social environment", "Political environment", "Legal environment"], "answer": 2, "explanation": "Election results are a political event — the POLITICAL environment factor (stability/support of government) triggered the market movement. NBSE's paper treats election outcomes under the political environment.", "source": "official"},
+        {"id": "bs-2025-q21", "year": 2025, "type": "SA-II", "marks": 4, "question": "Explain any four characteristics of business environment.", "answer": "1. Totality of external forces — all external forces and institutions affecting business performance together form the environment.\n2. Inter-related — the various dimensions (economic, social, technological…) influence each other.\n3. Dynamic — continuous change; businesses must constantly adapt.\n4. Complexity — vast and varied in scope, making it difficult to analyse and predict.\n(Also: specific vs general forces; relativity.)", "source": "official"}
+      ],
+      "repeated": [
+        {"question": "Characteristics of business environment", "years": [2023, 2025], "pattern": "The standard 4-mark question of this unit — asked in 2023 and again in 2025. Near-certain for 2027.", "answer": "Totality of external forces; specific & general forces; inter-related; dynamic; complexity; relativity — any four."},
+        {"question": "Demonetisation — features/advantages", "years": [2022, 2024], "pattern": "Asked twice (features 2022, advantages 2024) plus an MCQ on the date (2024). NBSE loves current-event cases from the environment unit.", "answer": "Date: 8 Nov 2016. Features: ₹500/₹1000 ceased legal tender; new ₹500/₹2000 introduced; cash restrictions; anti-black-money aim. Advantages: check black money; curtail counterfeit; digital push; curb terror funding; wider tax net."},
+        {"question": "Legal environment — meaning & elements", "years": [2021, 2023], "pattern": "Meaning asked as 1-mark (2023), elements as 4-mark (2021).", "answer": "Laws within which business operates: establishment laws, contract/operations laws, labour laws, taxation laws, consumer protection, prevention of unfair practices."}
+      ],
+      "expected": [
+        {"question": "Explain any four characteristics of business environment.", "answer": "Totality of external forces; inter-related; dynamic; complexity (+ specific/general forces, relativity).", "rationale": "Asked in 2023 and 2025 — alternates years; 2027 is due. Unit carries 5 marks (1 MCQ + 1 LA(4)).", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "MCQ: identify the dimension of environment from a scenario (election results, new technology, law amendment, social customs).", "options_hint": "Scenario-based MCQs appeared in 2024 & 2025 (demonetisation date; sensex-election case).", "answer": "Match the trigger: government/policy/election = Political; market/income/inflation = Economic; law/court = Legal; customs/literacy = Social; machines/IT = Technological.", "rationale": "Blueprint 2027 allots exactly 1 MCQ(1) to this unit; NBSE's 2024-25 papers used scenario MCQs.", "confidence": "high", "source": "composed-blueprint-based"},
+        {"question": "State any four elements/importance of the legal environment (or: why is the legal environment important for business?).", "answer": "Elements: establishment/incorporation laws; contract & trade laws; labour laws; taxation laws; consumer protection; prevention of unfair practices. Importance: defines the operable space; protects business & consumers; ensures fair play; guides decision-making.", "rationale": "4-mark version asked 2021 — due again; pairs with the unit's single LA(4) slot.", "confidence": "medium", "source": "composed-blueprint-based"}
+      ],
+      "mcqs": [
+        {"q": "The sum total of all individuals, institutions and other forces external to the business that affect its performance is called —", "options": ["Business ethics", "Business environment", "Corporate policy", "Market structure"], "answer": 1, "explanation": "This is the standard definition of business environment."},
+        {"q": "A rise in sensex immediately after election results reflects which environment factor?", "options": ["Economic", "Political", "Legal", "Technological"], "answer": 1, "explanation": "Election results are political events; NBSE's 2025 paper accepts Political environment as the triggering factor (2025 Q3)."},
+        {"q": "Demonetisation of ₹500 and ₹1,000 notes was announced on —", "options": ["8 November 2015", "8 November 2016", "8 November 2017", "26 January 2016"], "answer": 1, "explanation": "Announced by the Government of India on 8 November 2016."},
+        {"q": "New scientific machinery adopted by a firm comes under —", "options": ["Social environment", "Technological environment", "Legal environment", "Political environment"], "answer": 1, "explanation": "Technological environment covers scientific developments and new technology affecting the business."},
+        {"q": "Which characteristic of business environment means 'the same environment affects different businesses differently'?", "options": ["Complexity", "Relativity", "Dynamism", "Totality"], "answer": 1, "explanation": "Relativity — the environment's impact varies with the nature, size and location of the business."},
+        {"q": "The Consumer Protection Act is part of which dimension of business environment?", "options": ["Legal", "Economic", "Social", "Global"], "answer": 0, "explanation": "Laws passed by government form the legal environment."},
+        {"q": "Changes in one dimension of environment causing changes in others shows that environment is —", "options": ["Dynamic", "Inter-related", "Complex", "Specific"], "answer": 1, "explanation": "Inter-relatedness: dimensions are connected — e.g. technology changes alter social and economic conditions."},
+        {"q": "Customs, traditions and values of society form the —", "options": ["Social environment", "Demographic environment", "Legal environment", "Political environment"], "answer": 0, "explanation": "Social environment covers society's culture, customs, values and traditions."},
+        {"q": "Which is NOT a characteristic of business environment?", "options": ["Static", "Dynamic", "Complex", "Inter-related"], "answer": 0, "explanation": "Business environment is dynamic, never static — it continuously changes."},
+        {"q": "Laws related to industrial disputes and minimum wages belong to —", "options": ["Taxation laws", "Labour legislation", "Contract law", "Company law"], "answer": 1, "explanation": "Labour legislations govern employer-employee relations — an element of legal environment."}
+      ],
+      "coverage": {"topicsInSyllabus": 6, "topicsWithQuestions": 6}
+    }
+  ]
+}

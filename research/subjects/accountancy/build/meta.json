@@ -1,0 +1,56 @@
+{
+  "subject": "accountancy",
+  "displayName": "Accountancy",
+  "medium": "English",
+  "examPattern": {
+    "theoryMarks": 70,
+    "internalMarks": 30,
+    "duration": "3 hours",
+    "structure": "25 questions: 10 MCQ(1) + 7 SA-I(2) + 3 SA-II(4) + 3 LA-I(6) + 2 LA-II(8 with internal choice) per Blueprint 2027",
+    "unitWisePattern2027": {
+      "I Accounting for Partnership Firm": "4 MCQ(1) + 2 SA-I(2) + 2 SA-II(4) + 1 LA-II(8)* = 9 questions, 24 marks",
+      "II Accounting for Companies": "4 MCQ(1) + 2 SA-I(2) + 1 SA-II(4) + 2 LA-I(6)* = 9 questions, 24 marks",
+      "III Analysis of Financial Statement": "3 SA-I(2) + 1 LA-I(6)* = 4 questions, 12 marks",
+      "IV Cash Flow Statement": "2 MCQ(1) + 1 LA-II(8)* = 3 questions, 10 marks"
+    },
+    "note": "* = internal choice. The 2021 paper used an older pattern (17 questions; 1/3/6/10 marks), 2022-2023 used 24 questions (1/3/6/10 marks), and 2024-2025 use the current 25-question blueprint pattern."
+  },
+  "sources": [
+    {"year": 2021, "type": "official PYQ", "origin": "nbsenl.edu.in doc 124 (NB/XII/ACC (NC)/1)", "file": "research/extracted/pyq-2021-accountancy.txt", "pdf": "research/sources/pyq-2021-accountancy.pdf"},
+    {"year": 2022, "type": "official PYQ", "origin": "nbsenl.edu.in doc 279 (NB/XII/ACC/1)", "file": "research/extracted/pyq-2022-accountancy.txt", "pdf": "research/sources/pyq-2022-accountancy.pdf"},
+    {"year": 2023, "type": "official PYQ", "origin": "nbsenl.edu.in HSSLC compilation (NB/XII/ACC/1)", "file": "research/extracted/pyq-2023-hsslc-compiled.txt (lines 791-1002)", "pdf": "research/sources/pyq-2023-hsslc-compiled.pdf (pages 23-27)"},
+    {"year": 2024, "type": "official PYQ", "origin": "nbsenl.edu.in HSSLC compilation (NB/XII/ACC/1)", "file": "research/extracted/pyq-2024-hsslc-compiled.txt (lines 2831-3099)", "pdf": "research/sources/pyq-2024-hsslc-compiled.pdf"},
+    {"year": 2025, "type": "official PYQ", "origin": "nbsenl.edu.in HSSLC compilation (NB/XII/ACC/1)", "file": "research/extracted/pyq-2025-hsslc-compiled.txt (lines 2519-2823)", "pdf": "research/sources/pyq-2025-hsslc-compiled.pdf (pages 65-71)"},
+    {"year": null, "type": "official blueprint", "origin": "nbsenl.edu.in Blueprint HSSLC 2027 (Accountancy table + Annexure-I)", "file": "research/bp/bp-2027-accountancy.txt"},
+    {"year": null, "type": "official blueprint", "origin": "nbsenl.edu.in Blueprint HSSLC 2026 (Accountancy table)", "file": "research/bp/bp-2026-accountancy.txt"},
+    {"year": null, "type": "official question bank (context)", "origin": "nbsenl.edu.in doc 308 — NBSE question-bank/paper compilation containing the 2023 Accountancy paper incl. Q14 forfeiture problem", "file": "research/subjects/accountancy/ (verified via curl of nbsenl.edu.in/cms/document/308/qn_banks)"}
+  ],
+  "syllabusEvolution": "The Accountancy syllabus content is STABLE across the 2026 and 2027 blueprints: four units — I Accounting for Partnership Firm (24 marks), II Accounting for Companies (24), III Analysis of Financial Statement (12), IV Cash Flow Statement (10) — total 70 theory + 30 internal. Differences between 2026 and 2027 are only in the question-type distribution: in 2026 Unit III carried 2 MCQ(1) + 2 SA-I(2) + 1 LA-I(6) (5 questions) and Unit IV carried 1 SA-II(2) + 1 LA-II(8) (2 questions); in 2027 Unit III carries 3 SA-I(2) + 1 LA-I(6) (4 questions, no MCQ) and Unit IV carries 2 MCQ(1) + 1 LA-II(8) (3 questions). (The printed 2026 total row '7(2)/3(4)' does not quite reconcile with its own unit rows — 6 SA-I and 4 SA-II — an apparent typo in the official document; the unit rows and 70-mark total are used.) NOTE on older syllabus: the 2021 paper (labelled 'NEW COURSE', NB/XII/ACC (NC)/1) and the 2022 paper still contained ACCOUNTING FOR NON-PROFIT ORGANISATIONS questions (legacy, entrance fee, subscription adjustments, Receipts & Payments, Income & Expenditure, P&L Adjustment Account). NPO accounts were dropped from the Class 12 syllabus afterwards — they appear in NEITHER the 2026 nor the 2027 blueprint and were not asked in 2023-2025. Those questions are preserved in the 'legacySyllabus' array, clearly flagged, with full answers, for practice/older-textbook reference. Partnership fundamentals (partnership deed, provisions absent a deed, mutual agency, liability) remain part of Unit I in the current syllabus (confirmed by 2024/2025 MCQs on the deed).",
+  "blueprint": {
+    "2027": {
+      "units": [
+        {"unit": "I", "name": "Accounting for Partnership Firm", "questions": {"MCQ": "4 x 1", "SA-I": "2 x 2", "SA-II": "2 x 4", "LA-II": "1 x 8 (internal choice)"}, "totalQuestions": 9, "totalMarks": 24},
+        {"unit": "II", "name": "Accounting for Companies", "questions": {"MCQ": "4 x 1", "SA-I": "2 x 2", "SA-II": "1 x 4", "LA-I": "2 x 6 (internal choice)"}, "totalQuestions": 9, "totalMarks": 24},
+        {"unit": "III", "name": "Analysis of Financial Statement", "questions": {"SA-I": "3 x 2", "LA-I": "1 x 6 (internal choice)"}, "totalQuestions": 4, "totalMarks": 12},
+        {"unit": "IV", "name": "Cash Flow Statement", "questions": {"MCQ": "2 x 1", "LA-II": "1 x 8 (internal choice)"}, "totalQuestions": 3, "totalMarks": 10}
+      ],
+      "totals": {"MCQ": "10 x 1", "SA-I": "7 x 2", "SA-II": "3 x 4", "LA-I": "3 x 6", "LA-II": "2 x 8", "questions": 25, "marks": 70},
+      "source": "research/bp/bp-2027-accountancy.txt"
+    },
+    "2026": {
+      "units": [
+        {"unit": "I", "name": "Accounting for Partnership Firm", "questions": {"MCQ": "4 x 1", "SA-I": "2 x 2", "SA-II": "2 x 4", "LA-II": "1 x 8 (internal choice)"}, "totalQuestions": 9, "totalMarks": 24},
+        {"unit": "II", "name": "Accounting for Companies", "questions": {"MCQ": "4 x 1", "SA-I": "2 x 2", "SA-II": "1 x 4", "LA-I": "2 x 6 (internal choice)"}, "totalQuestions": 9, "totalMarks": 24},
+        {"unit": "III", "name": "Analysis of Financial Statement", "questions": {"MCQ": "2 x 1", "SA-I": "2 x 2", "LA-I": "1 x 6 (internal choice)"}, "totalQuestions": 5, "totalMarks": 12},
+        {"unit": "IV", "name": "Cash Flow Statement", "questions": {"SA-II": "1 x 2", "LA-II": "1 x 8 (internal choice)"}, "totalQuestions": 2, "totalMarks": 10}
+      ],
+      "totals": {"MCQ": "10 x 1", "SA-I": "6 x 2 (printed total row says 7 — apparent typo in official document)", "SA-II": "4 x 4 (printed total row says 3)", "LA-I": "3 x 6", "LA-II": "2 x 8", "questions": 25, "marks": 70},
+      "source": "research/bp/bp-2026-accountancy.txt"
+    }
+  },
+  "transcriptionNotes": {
+    "verbatimPolicy": "All questions transcribed VERBATIM from the official papers (typos in the originals preserved and marked with [sic]-style bracketed corrections only where needed for clarity: e.g., 'redumption [redemption]', 'cosideration [consideration]', 'preceeding [preceding]', 'alloted [allotted]', 'betweeen [between]'). Original OCR-level artifacts (superscript date markers rendered as standalone 'st', the rupee symbol rendered as backtick) normalised to plain text/₹.",
+    "choiceQuestions": "Papers with 'answer any' instructions (2021 Q14 'any two'; 2022/2023 'answer any three' for 6- and 10-mark sections) have ALL sub-parts transcribed so students can practise every variant; the instruction is noted in the question text or year notes.",
+    "garbledItems": "2023 Q17 table is garbled in the official paper itself (verified against the PDF by word-coordinate extraction) — solved under the only feasible interpretation and flagged. 2025 Q25(a) balance sheet is misaligned in the official PDF — reconstructed from numerical consistency (both year totals tie exactly); flagged. See REPORT.md."
+  }
+}

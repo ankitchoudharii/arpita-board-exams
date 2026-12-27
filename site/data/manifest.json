@@ -1,0 +1,30 @@
+[
+ {
+  "id": "accountancy",
+  "name": "Accountancy",
+  "icon": "📒",
+  "marks": "70 + 30 internal",
+  "file": "accountancy.json"
+ },
+ {
+  "id": "business-studies",
+  "name": "Business Studies",
+  "icon": "👔",
+  "marks": "80 marks",
+  "file": "business-studies.json"
+ },
+ {
+  "id": "economics",
+  "name": "Economics",
+  "icon": "📈",
+  "marks": "80 marks",
+  "file": "economics.json"
+ },
+ {
+  "id": "english",
+  "name": "English Core",
+  "icon": "📚",
+  "marks": "80 + 20 internal",
+  "file": "english.json"
+ }
+]

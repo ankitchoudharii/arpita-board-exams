@@ -1,0 +1,467 @@
+{
+ "year": 2022,
+ "source": "official",
+ "sourceFile": "research/extracted/pyq-2022-english.txt",
+ "paperNote": "Full marks: 80, 14 questions, 7 printed pages.",
+ "questions": [
+  {
+   "id": "eng-2022-q1a",
+   "year": 2022,
+   "qno": "1(a)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch1",
+   "question": "Whom does the soldier remember fondly from his childhood days and why?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] The soldier (Jean-Victor) remembers fondly those few figures and moments of his childhood — above all the kindness shown him in his earliest days, before poverty and misfortune drove him into the apprenticeship with Hardimont the chair mender and later into the army. His memory of childhood is warm precisely because it contrasts with the hardship that followed; the recollection of being cared for as a child is what later gives meaning to his acts of loyalty and sacrifice. (Exact names/details must be checked against the prescribed text.)",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2022-q1b",
+   "year": 2022,
+   "qno": "1(b)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch3",
+   "question": "What are the wants and desires of the youth in Liberia as expressed by Sirleaf?",
+   "answer": "As expressed by Sirleaf in 'A Voice for Freedom', the youth of Liberia want what every youth everywhere wants after two devastating civil wars: peace they have never known, education and skills, jobs and honest opportunities, and an end to the corruption and ethnic division that steal their future. They long for a country in which they can stay instead of fleeing, in which talent rather than tribe decides a career, and above all for the freedom to build their own lives. Sirleaf stresses that these young people are the nation's greatest asset — if their wants for peace, education and work are met, Liberia's recovery is certain; if they are ignored, the gains of peace can unravel.",
+   "confidence": "medium — thematically consistent with Sirleaf's public speeches; exact wording to be verified"
+  },
+  {
+   "id": "eng-2022-q1c",
+   "year": 2022,
+   "qno": "1(c)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch5",
+   "question": "\"Sunshine girl\", everybody said and Susan smiled for she had understood where her shine came from. Where did Susan's shine come from?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Susan's shine did not come from the sun or from anyone else's approval — it came from within herself. Having earned the nickname 'Sunshine girl' by facing her challenges (learning to ride the motorbike against everyone's expectations) with patience, courage and persistence, she understood that her brightness was her own inner strength: her determination, her cheerfulness in the face of ridicule and her refusal to give up. The smile in the quoted line is the smile of a girl who has discovered her own worth.",
+   "confidence": "low-medium — interpretation consistent with the quoted line; details to be verified"
+  },
+  {
+   "id": "eng-2022-q1d",
+   "year": 2022,
+   "qno": "1(d)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch7",
+   "question": "What did Red Chief do when he learn that the two kidnappers were planning to leave him behind?",
+   "answer": "When the boy learned that Bill and Sam meant to take him back home, he raised 'a howl like a calliope' and 'fastened himself as tight as a leech to Bill's leg'. His father old Dorset had to peel him away 'gradually, like a porous plaster', and even then Bill could hold him only about ten minutes. Earlier, whenever the kidnappers threatened to send him home ('If you don't behave, I'll take you straight home'), he at once promised to behave — showing that going home was the one punishment he dreaded, because, as he confessed, 'I don't have any fun at home.'",
+   "sourceText": "verified against O. Henry, 'The Ransom of Red Chief' (Project Gutenberg, Whirligigs)"
+  },
+  {
+   "id": "eng-2022-q1e",
+   "year": 2022,
+   "qno": "1(e)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch7",
+   "question": "What was the excuse Bill and Sam made up to convince the boy to go home?",
+   "answer": "To get Red Chief into the buggy without a fight, Bill and Sam told him that his father had bought him a silver-mounted rifle and a pair of moccasins, and that they were going to hunt bears together the next day. The promise of bear-hunting with a new rifle made the 'cave life' and the war-whoops suddenly lose their appeal, and the kid eagerly agreed to go 'home'. (O. Henry, 'The Ransom of Red Chief'.)",
+   "sourceText": "verified against the original story"
+  },
+  {
+   "id": "eng-2022-q1f",
+   "year": 2022,
+   "qno": "1(f)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch8",
+   "question": "What are the promises of EQ development?",
+   "answer": "According to 'Self Measure in the Making of Brilliant Leaders', developing Emotional Intelligence promises: better understanding and regulation of one's own emotions; greater resilience under pressure; healthier, more cooperative relationships at home, at work and in society; better communication, leadership and teamwork; improved decision-making, since emotions are weighed rather than obeyed; and, ultimately, higher personal achievement and well-being. The chapter's central claim is that EQ — unlike IQ — can be learned and strengthened at any age, and that leaders of brilliance are made as much by this 'self measure' as by talent.",
+   "confidence": "medium — standard EI framework (Goleman-style four domains); verify exact list against the Orchids lesson"
+  },
+  {
+   "id": "eng-2022-q2a",
+   "year": 2022,
+   "qno": "2(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch1",
+   "question": "What kind of person was Jean- Victor? What does his act of volunteering in place of the Duke tell you about him?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Jean-Victor was a man of quiet dignity forged in hardship: an orphan of poverty who served as an apprentice under Hardimont the chair mender, who remembered his childhood fondly, and who later became a soldier. His defining traits were gratitude, loyalty and an unforgiving sense of personal honour — qualities instilled by his hardships and by the rare kindness of Hardimont. His act of volunteering in place of the Duke reveals the deepest layer of his character: he was capable of self-sacrifice for someone with whom he shared a bond born of the 'piece of bread' episode. Where the Duke had once treated the poor with contempt, Jean-Victor — raised on want and taught compassion — stepped forward to take on the danger or obligation himself. The act shows that Jean-Victor had converted his own suffering into generosity: he measured worth not by rank but by humanity, and it is this moral courage, rather than his rank, that makes him the hero of the story.",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2022-q2b",
+   "year": 2022,
+   "qno": "2(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch5",
+   "question": "What challenges did Susan face to follow her dreams and how did she learn to believe in herself?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Susan's challenges were both outer and inner. Outer: she lived in a community where a girl learning to ride a motorbike invited ridicule — the neighbours mocked her, expected her to fail, and could not imagine 'the girls doing such things'; there were also the practical difficulties of the machine itself, the fear of falling and the cost of lessons. Inner: the same doubts began to live in her own head — she had to overcome shyness, fear of failure and the habit of accepting other people's estimates of what was 'impossible' for her. She learned to believe in herself through her grandmother, who acted as the driving force of her life: the grandmother's stories — above all the frog story of patient, repeated effort — taught Susan that ability grows from trying again after failure. Sitting under the November tree, the brainwave struck: she would learn. Fall by fall, effort by effort, she mastered the bike, and when the mockers renamed her 'Sunshine girl' she smiled, having understood that her shine came from her own persistence. Her dream, in short, was achieved not by talent but by disciplined, cheerful repetition — and that discovery was the real belief in herself.",
+   "confidence": "low-medium — flagged for human review"
+  },
+  {
+   "id": "eng-2022-q2c",
+   "year": 2022,
+   "qno": "2(c)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch8",
+   "question": "Define Emotional Intelligence. Explain the four factors of Emotional Intelligence.",
+   "answer": "Emotional Intelligence (EQ/EI) is the ability to recognise, understand, manage and effectively use one's own emotions and those of others — to motivate oneself, persevere in the face of setbacks, control impulses, delay gratification, and empathise with other people's feelings. Unlike IQ, it is not fixed at birth; it can be developed through deliberate practice at any stage of life. The four factors (domains) of Emotional Intelligence are:\n\n1. Self-awareness — the ability to know one's own emotions, strengths, weaknesses and values as they happen, and to maintain a clear, realistic view of oneself. Emotionally intelligent people recognise what they feel, why they feel it, and how it affects their performance; they have strong self-confidence and honest self-assessment.\n\n2. Self-management (management of emotions) — the ability to control or redirect disruptive impulses and moods, and to think before acting. It includes emotional self-control, trustworthiness, integrity, adaptability, achievement-drive and initiative: staying calm under pressure, keeping clarity of purpose, and bouncing back from disappointment.\n\n3. Social awareness (empathy) — the ability to sense and understand other people's emotions, needs and concerns, especially organisational relationships. Empathy lets a person 'feel the room', read non-verbal signals, serve clients and colleagues, and pick up on cultural differences. It is the foundation of teamwork and of service orientation.\n\n4. Relationship management — the ability to put all of the above into action in dealing with people: communication, conflict management, leadership, inspiring others, building bonds and managing change. It is where self-awareness, self-management and empathy combine to produce influence and cooperation.\n\nThe chapter's thesis is that brilliance in leaders is measured as much by this 'self measure' — the development of these four faculties — as by raw intellectual ability.",
+   "confidence": "medium — standard four-domain EI model; verify exact terminology against the Orchids lesson"
+  },
+  {
+   "id": "eng-2022-q3a",
+   "year": 2022,
+   "qno": "3(I)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "Read the lines: \"If this be error, and upon me prov'd, / I never writ, nor no man ever lov'd.\" — What is the error the poet is referring to?",
+   "passage": "If this be error, and upon me prov'd,\nI never writ, nor no man ever lov'd.",
+   "answer": "The 'error' is the possibility that the poet's definition of love given in the sonnet — that it is an ever-fixed mark, never shaken by tempests, never altered by alteration — is false; i.e., that true love is not constant and immutable after all."
+  },
+  {
+   "id": "eng-2022-q3b",
+   "year": 2022,
+   "qno": "3(I)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "What would be the consequence if the poet is proved wrong?",
+   "passage": "If this be error, and upon me prov'd,\nI never writ, nor no man ever lov'd.",
+   "answer": "If his definition of love were proved wrong, the poet vows, he should never have written at all ('I never writ'), and no man had ever loved ('nor no man ever lov'd') — his entire body of writing and his own experience of love would stand confuted together."
+  },
+  {
+   "id": "eng-2022-q3c",
+   "year": 2022,
+   "qno": "3(I)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "Find one pair of rhyming words in the above extract.",
+   "passage": "If this be error, and upon me prov'd,\nI never writ, nor no man ever lov'd.",
+   "answer": "'prov'd' and 'lov'd' rhyme (the closing couplet rhyme of the sonnet)."
+  },
+  {
+   "id": "eng-2022-q3d",
+   "year": 2022,
+   "qno": "3(II)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "Read the lines: \"I am not yet born, rehearse me / In the parts I must play and the cues I must take when / Old men lecture me, bureaucrats hector me, mountains / Frown at me, lovers laugh at me, the white / Waves call me to folly and the desert calls / Me to doom and the beggar refuses / My gift and my children curse me.\" — Who is the speaker here?",
+   "passage": "I am not yet born, rehearse me\nIn the parts I must play and the cues I must take when\nOld men lecture me, bureaucrats hector me, mountains\nFrown at me, lovers laugh at me, the white\nWaves call me to folly and the desert calls\nMe to doom and the beggar refuses\nMy gift and my children curse me.",
+   "answer": "The speaker is the unborn child — the foetus addressing God ('O fill me', 'rehearse me') in Louis MacNeice's 'Prayer Before Birth'. The child speaks as a voice pleading for strength before it enters a hostile world."
+  },
+  {
+   "id": "eng-2022-q3e",
+   "year": 2022,
+   "qno": "3(II)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "What does the speaker want to be rehearse on?",
+   "passage": "I am not yet born, rehearse me\nIn the parts I must play and the cues I must take when\nOld men lecture me, bureaucrats hector me, mountains\nFrown at me, lovers laugh at me, the white\nWaves call me to folly and the desert calls\nMe to doom and the beggar refuses\nMy gift and my children curse me.",
+   "answer": "The speaker wants to be rehearsed — like an actor being taught his lines — 'in the parts I must play and the cues I must take': he asks to be prepared in advance for the roles and responses life will force upon him when old men lecture him, bureaucrats hector him, lovers laugh at him and the world turns against him."
+  },
+  {
+   "id": "eng-2022-q3f",
+   "year": 2022,
+   "qno": "3(II)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "What does the line 'the white waves call me to folly and the desert calls me to doom' mean?",
+   "passage": "I am not yet born, rehearse me\nIn the parts I must play and the cues I must take when\nOld men lecture me, bureaucrats hector me, mountains\nFrown at me, lovers laugh at me, the white\nWaves call me to folly and the desert calls\nMe to doom and the beggar refuses\nMy gift and my children curse me.",
+   "answer": "The images express the seductions and terrors that will beset the child: the 'white waves' calling to folly suggest the intoxicating, reckless allure of a life of pleasure and waste that ends in ruin, while the desert calling to doom suggests barren despair, spiritual emptiness and destruction. In short, the child fears being drawn both to reckless folly and to hopeless doom — and asks to be rehearsed to resist both."
+  },
+  {
+   "id": "eng-2022-q3g",
+   "year": 2022,
+   "qno": "3(III)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "Read the lines: \"Nor mouth had, no nor mind, expressed / What heart heard of, ghost guessed: / It is the blight man was born for, / It is Margaret you mourn for.\" — What has the heart heard that neither the mouth nor the mind can express?",
+   "passage": "Nor mouth had, no nor mind, expressed\nWhat heart heard of, ghost guessed:\nIt is the blight man was born for,\nIt is Margaret you mourn for.",
+   "answer": "The heart has heard the deep, unutterable truth that the grieving childMargaret cannot name: that the falling leaves she mourns are a sign of her own mortality — the 'blight man was born for', i.e., original sin and death that entered the world through Adam and fell upon all humankind. The heart, deeper than mouth or mind, perceives that Margaret's sorrow over the leaves is really a presentiment of her own coming death."
+  },
+  {
+   "id": "eng-2022-q3h",
+   "year": 2022,
+   "qno": "3(III)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "What 'blight' was man born for?",
+   "passage": "Nor mouth had, no nor mind, expressed\nWhat heart heard of, ghost guessed:\nIt is the blight man was born for,\nIt is Margaret you mourn for.",
+   "answer": "The 'blight' is death — the curse inherited from Adam and Eve in the Garden of Eden (the fall of man). Because of that first disobedience, mortality, decay and the loss of Eden came upon all humanity; every human being is born into this blight of death, which the falling leaves of Goldengrove dimly prefigure."
+  },
+  {
+   "id": "eng-2022-q3i",
+   "year": 2022,
+   "qno": "3(III)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch6",
+   "question": "Who, in reality, Margaret is mourning for?",
+   "passage": "Nor mouth had, no nor mind, expressed\nWhat heart heard of, ghost guessed:\nIt is the blight man was born for,\nIt is Margaret you mourn for.",
+   "answer": "In reality Margaret is mourning for herself — for her own mortality. She weeps for the 'wanwood leafmeal' of autumn, but the tears are really a foreshadowing of her own future death; the poet's closing line, 'It is Margaret you mourn for', reveals that the child's grief over nature is really grief prefiguring her own loss."
+  },
+  {
+   "id": "eng-2022-q3j",
+   "year": 2022,
+   "qno": "3(IV)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "Read the lines: \"Cannon to the right of them, / Cannon to the left of them, / Cannon behind them / Volley'd and thunder'd.\" — Describe the scene as evident in these lines.",
+   "passage": "Cannon to the right of them,\nCannon to the left of them,\nCannon behind them\nVolley'd and thunder'd.",
+   "answer": "The scene is the Light Brigade's headlong ride into a semicircle of enemy guns: cannon on the right, cannon on the left and cannon behind — the six hundred completely surrounded and bombarded ('volley'd and thunder'd') from every side, yet still charging forward."
+  },
+  {
+   "id": "eng-2022-q3k",
+   "year": 2022,
+   "qno": "3(IV)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "What did the soldiers do despite being attacked by cannon from all sides?",
+   "passage": "Cannon to the right of them,\nCannon to the left of them,\nCannon behind them\nVolley'd and thunder'd.",
+   "answer": "Despite the cannonade from every side, the soldiers kept charging forward — 'Forward, the Light Brigade!' — riding on into the jaws of Death without wavering, because theirs was 'not to reason why, / Theirs but to do and die'."
+  },
+  {
+   "id": "eng-2022-q3l",
+   "year": 2022,
+   "qno": "3(IV)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "What according to the poet, did the world do?",
+   "passage": "Cannon to the right of them,\nCannon to the left of them,\nCannon behind them\nVolley'd and thunder'd.",
+   "answer": "According to the poet, 'All the world wonder'd' — the whole world stood aghast and marvelled at the wild charge and the glory of the six hundred."
+  },
+  {
+   "id": "eng-2022-q4a",
+   "year": 2022,
+   "qno": "4(a)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch6",
+   "question": "Elucidate the central theme of the poem, 'Spring and Fall'.",
+   "answer": "The central theme of Gerard Manley Hopkins's 'Spring and Fall: To a Young Child' is the mystery of work and sorrow entering the world through the fall of man — expressed through a child's first encounter with mortality. A little child, Margaret, is grieving over 'Goldengrove unleaving' — the autumn leaves falling from the golden groves. The speaker gently questions her: are you grieving over the leaves, 'Leaves, like the things of man, you / With your fresh thoughts care for, can you?' The leafmeal that drifts over the 'wanwood' is a pattern of human life: birth in spring, flourishing in summer, and the unleaving of age and death in autumn. The child does not yet grasp what her tears really mean. As the poem moves on, the narrator assures her that as the heart grows older it will come to such sights colder, 'nor spare a sigh / Though worlds of wanwood leafmeal lie' — yet 'you will weep and know why'. The final revelation is the poem's deepest theme: 'It is the blight man was born for, / It is Margaret you mourn for.' Margaret's sorrow over the dying year is really a presentiment of the blight inherited from Adam — death itself. Thus the poem moves from a small, private grief to a universal religious truth: all nature's decay mirrors the fall of man, every child is born into mortality, and to weep with knowing heart is the beginning of wisdom. The beauty of the poem lies in its transition from innocent pathos to solemn mystery, in Hopkins's sprung rhythm, alliteration ('Goldengrove', 'wanwood leafmeal') and in the tender exchange between the adult's knowledge and the child's intuition."
+  },
+  {
+   "id": "eng-2022-q4b",
+   "year": 2022,
+   "qno": "4(b)",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch9",
+   "question": "Even after realizing that their commander had 'blundered', the soldiers kept charging forward. Write a note on the soldiers as portrayed in the poem, 'The Charge of the Light Brigade'.",
+   "answer": "Tennyson's 'The Charge of the Light Brigade' portrays the six hundred soldiers as the embodiment of heroic obedience and disciplined courage. When the order came — 'Forward, the Light Brigade!' — for a charge against a position that any commander could see was a blunder, with cannon to the right, left and behind, the men did not hesitate: 'Was there a man dismay'd? / Not tho' the soldier knew / Someone had blunder'd'. They recognised, in fact, that the order was mad — they 'knew' — yet they rode on anyway. Their code was absolute: 'Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die.' The poem thus presents them as superlative soldiers whose duty forbade argument: into the valley of the shadow of death they charged, sabring Cossack and Russian, 'shatter'd and sunder'd'. Tennyson intensifies their portrait with repetition and rhythm that mimic galloping hooves, and with the epithet 'the six hundred' becoming a byword of glory. They rode forth cheerfully — some optimistically expecting honour — and very few returned; 'Not all the six hundred rode'. Their sacrifice, however, achieved immortality: 'When can their glory fade? ... Honour the charge they made! Honour the Light Brigade, Noble six hundred!' The soldiers are therefore portrayed simultaneously as victims of military blundering and as martyrs of duty — fearless, obedient, and Nobel in their death, their glory never fading."
+  },
+  {
+   "id": "eng-2022-q5a",
+   "year": 2022,
+   "qno": "5(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch10",
+   "question": "Read the lines: \"Moreover he hath left you all his walks, / His private arbours and new-planted orchards, / On this side Tiber, he hath left them you, / And to your heirs forever, Common pleasures, / To walk abroad, and recreate yourselves. / Here was a Caesar! When comes such another?\" — Who is reading the will and to whom?",
+   "passage": "Moreover he hath left you all his walks,\nHis private arbours and new-planted orchards,\nOn this side Tiber, he hath left them you,\nAnd to your heirs forever, Common pleasures,\nTo walk abroad, and recreate yourselves.\nHere was a Caesar! When comes such another?",
+   "answer": "Mark Antony is reading (or rather, feigning to refuse to read) Caesar's will to the Roman citizens gathered in the Forum — 'you', the plebeians and commoners of Rome who had followed Brutus to the Capitol and now hang on Antony's words."
+  },
+  {
+   "id": "eng-2022-q5b",
+   "year": 2022,
+   "qno": "5(b)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "What does Caesar's will say?",
+   "passage": "Moreover he hath left you all his walks,\nHis private arbours and new-planted orchards,\nOn this side Tiber, he hath left them you,\nAnd to your heirs forever, Common pleasures,\nTo walk abroad, and recreate yourselves.\nHere was a Caesar! When comes such another?",
+   "answer": "Caesar's will, as Antony reveals, leaves to every Roman citizen — 'to you, and to your heirs forever' — his private walks, arbours and new-planted orchards on this side of the Tiber: public pleasure grounds 'to walk abroad, and recreate yourselves'. A generous, personal bequest of common pleasures from the richest man of Rome to the poorest citizen."
+  },
+  {
+   "id": "eng-2022-q5c",
+   "year": 2022,
+   "qno": "5(c)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "Explain the line, 'Here was a Caesar! When comes such another?'",
+   "passage": "Moreover he hath left you all his walks,\nHis private arbours and new-planted orchards,\nOn this side Tiber, he hath left them you,\nAnd to your heirs forever, Common pleasures,\nTo walk abroad, and recreate yourselves.\nHere was a Caesar! When comes such another?",
+   "answer": "The line is Antony's exclamation of admiration for Caesar's magnificence — 'Here was a Caesar!' — a great, generous man who enriched the common people even in death; 'When comes such another?' asks rhetorically whether the world will ever see his like again. Superficially it praises Caesar; in Antony's mouth it is irony — the crowd hears praise and turns against the conspirators, while Antony secretly incites them to revenge. It simultaneously plants in the citizens' minds the thought that such a great man can never be replaced — hinting that the assassins have made Rome orphaned and dangerous without him."
+  },
+  {
+   "id": "eng-2022-q5d",
+   "year": 2022,
+   "qno": "5(d)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch10",
+   "question": "Write the character sketch of Mark Antony. (alternative to 5(a)-(c))",
+   "answer": "Mark Antony, in Shakespeare's Julius Caesar, is the play's political genius and emotional centre — a man of surface courtesy and deep design, whose character unfolds from grieving friend to avenging orator.\n\nAs a public figure Antony is loyal, courageous and beloved of the commoners: he thrice refused the kingly crown offered him on the Lupercal, and his power lies not in legions but in his command of men's hearts. The conspirators underestimate him precisely because he seems the pleasant, harmless Antony, and so they let him speak at Caesar's funeral.\n\nIn that funeral speech Antony reveals his true mastery. Outwardly he obeys Brutus's request — 'I come not to bury Caesar, but to praise him' — a famous inversion; he weeps, he honours Brutus as 'the noblest plotter of his country's weal', and he professes himself a plain, simple speaker and 'no orator'. Yet every phrase is a scalpel. The repeated incantation 'Brutus is an honourable man' turns honour into its opposite; the reading of the will — 'Here was a Caesar! When comes such another?' — converts grief into greed and gratitude into fury; and the showing of Caesar's blood-stained mantle, with its list of wounds taken for the needy and the pattern begged for Rome, finally turns the fickle crowd. By evening the same citizens who applauded Brutus are burning carcasses at Antony's door.\n\nAntony is thus a study in contrasts: superficially the feasting, safe Antony the conspirators tolerate; beneath, the cold, patient avenger who knows 'Cowards die many times before their deaths; / The valiant never taste of death but once'. He is sentimental yet calculating: his tears are genuine, but he weaponises them; he is a genius of mob psychology, proving that rhetoric armed with emotion can topple a republic. In the end he shows the flaw of great orators: having unleashed the mob, he cannot wholly control it — the riot, the executions and the final wars of Philippi follow. Shakespeare's Antony is therefore no simple hero: he is loyalty, vengeance, artistry and fatal passion in one."
+  },
+  {
+   "id": "eng-2022-q6a",
+   "year": 2022,
+   "qno": "6(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Give a detailed character sketch of Mr. Hiram Otis.",
+   "answer": "Mr. Hiram B. Otis, the American Minister to the Court of St. James, is Wilde's portrait of the self-assured, pragmatic, unromantic American — and the chief foil to the old-world superstition of Canterville Chase.\n\nHe is a man of the newest America: rich enough to buy an English estate with its furniture 'and the ghost at a valuation', blunt enough to declare that 'there is no such thing, sir, as a ghost, and I guess the laws of Nature are not going to be suspended for the British aristocracy'. When Lord Canterville warns him of the three-century-old haunting, Otis answers with Yankee incomprehension of Old World dread, proposing that any European ghost could be exhibited in an American public museum or 'on the road as a show'.\n\nHis characteristic weapon is commerce. Confronted with the blood-stain of Lady Eleanore, he rejects superstition with chemistry: he scourges the floor with Pinkerton's Champion Stain Remover and Paragon Detergent, and when the stain returns, bets are laid on its colour changes. Meeting the clanking ghost at one o'clock in the corridor, he calmly takes his pulse, notes the time, and offers the apparition a bottle of Tammany Rising Sun Lubricator for its chains — 'I really must insist on your oiling those chains' — leaving it by the bedroom candles. When the family faints or is upset, his remedies are billing and book-keeping: 'Charge it to her like breakages' to cure fainting housemaids; and when Mrs. Umney is frightened, he increases her salary. He covers the ghost with a revolver 'in accordance with Californian etiquette' and calls upon him to hold up his hands.\n\nYet beneath the materialism there is a solid core: he is a good father and husband (though he names his eldest son Washington 'in a moment of patriotism, which he never ceased to regret'), a diligent worker (he resumes 'his great work on the history of the Democratic Party' when the ghost disappears), and a man of principle. When Virginia's jewels are offered to him, he refuses them on grounds of 'Republican simplicity' and mortmain law — though he is outmanoeuvred by Lord Canterville's logic that he bought the ghost's property by purchase. In the end he gives his daughter in marriage to the young Duke, and though he 'objected to titles' theoretically, 'there was not a prouder man in the whole length and breadth of England'. Wilde's satire is gentle: Otis's commercial rationalism defeats the ghost where courage failed, but his world — plumbing, detergents, bank drafts — is finally shown to need the poetry that Virginia and the ghost's tragedy restore to it."
+  },
+  {
+   "id": "eng-2022-q6b",
+   "year": 2022,
+   "qno": "6(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "How did the Otis family react when the ghost first appeared?",
+   "answer": "The Otis family's reaction to the ghost's first appearance is the comic heart of the story: instead of terror they offer courtesy, commerce and criticism.\n\nWhen Mr. Otis, awakened at exactly one o'clock by the clank of metal and footsteps, opens his door and finds 'an old man of terrible aspect' — eyes 'like red burning coals', matted grey hair, soiled antique garments and heavy manacles — he remains 'quite calm', feels his pulse, strikes a match to note the hour, and then addresses the apparition as a nuisance rather than a monster: 'My dear sir, I really must insist on your oiling those chains, and have brought you for that purpose a small bottle of the Tammany Rising Sun Lubricator.' He leaves the bottle by the bedroom candles, offers to supply more, and quietly returns to bed. The ghost, frozen 'in natural indignation', hurls the bottle to the floor and flees, only to be met at the top of the staircase by two 'little white-robed figures' — the twins — who fling open a door and send a large pillow whizzing past his head; the ghost escapes 'through the Fourth Dimension of Space', vanishing into the wainscoting.\n\nThe twins' treatment of his second appearance is similarly irreverent: when he crashes into the hall in a suit of armour, they 'at once discharged two pellets' from their pea-shooters with writing-master accuracy while Mr. Otis covers him with a revolver and, 'in accordance with Californian etiquette', calls upon him to hold up his hands. Mrs. Otis, emerging in her dressing-gown at his demoniac laugh, worries aloud that he 'is far from well' and offers him 'a bottle of Doctor Dobell's tincture' for indigestion. When he falls ill from the weight of his own armour, the family discusses him at breakfast as a thoughtless householder would discuss a bad tenant — Mr. Otis annoyed that his lubricator gift 'had not been accepted' and that pillow-throwing was 'not at all polite'. In short, the family meets the supernatural with domestic pragmatism: lubricator, peasheoter, tincture and revolver — and the ghost, for the first time in three centuries, is the one who flees."
+  },
+  {
+   "id": "eng-2022-q6c",
+   "year": 2022,
+   "qno": "6(c)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "The Canterville Ghost is a simple ghost story. Would you agree with this statement or do you think that the story has different aspects to it. Substantiate your answer with reasons.",
+   "answer": "I would not agree that 'The Canterville Ghost' is a simple ghost story. On the surface it has the machinery of the genre: a haunted castle (Canterville Chase), a centuries-old murdered wife (Lady Eleanore, killed by Sir Simon in 1575), a blood-stain that returns no matter how often it is scoured, chains, ghostly appearances in the corridor, a secret chamber with a gaunt skeleton, and a midnight procession. But Wilde transforms every element of the genre into satire, irony and, finally, romance.\n\nFirst, it is a satire on Anglo-American relations. The superstitious, aristocratic Old World meets the brash, commercial, democratic New World, and the New World wins effortlessly: the ghost is offered machine oil for his chains, his blood-stain is scrubbed with Pinkerton's Paragon Detergent, his armour crashes to the floor, his great laugh is diagnosed as indigestion, and he is hunted with pea-shooters, nutshells and butter-slides by two American schoolboys. Wilde's joke is that feudal terror is meaningless against American 'spry young fellows... painting the Old World red'.\n\nSecond, it is a comedy of inversion: the ghost is the victim, the living are the tormentors; the haunted house becomes a hotel for a besieged phantom; and the ghost's 'career' of three centuries is listed with the theatrical egoism of a failed actor ('Red Reuben, or the Strangled Babe', 'Guant Gibeon, the Blood-sucker of Bexley Moor').\n\nThird — and most importantly — it is a story of redemption and love. The ghost's misery is spiritual: 'I have not slept for three hundred years'. Virginia's pity ('Poor, poor Ghost... have you no place where you can sleep?'), her tears and prayer, and the old prophecy on the library window ('When a golden girl can win / Prayer from out the lips of sin...') turn the tale into a Christian romance of the soul's release: 'love is stronger than death is'. The ghost earns rest through Virginia's compassion, dies as a freed spirit, leaves his jewels, and is buried with honours; Virginia herself grows into 'the young Duchess of Cheshire', and the secret of what happened in the Tapestry Chamber remains, like all true romance, untold.\n\nThe Canterville Ghost is therefore a many-layered work — satire, comedy, ghost story and moral romance simultaneously — which is precisely why it remains Wilde's most beloved fantasy rather than a mere spook story."
+  },
+  {
+   "id": "eng-2022-q7",
+   "year": 2022,
+   "qno": "7",
+   "type": "SA-II",
+   "marks": 6,
+   "chapter": "eng-ch12",
+   "question": "Read the passage on air pollution (indoor and outdoor pollutants, sick building syndrome, combustion by-products, tobacco smoke, micro-organisms and allergens) and answer: (a) What are air pollutants? (1) (b) How is indoor smoking very hazardous? (1) (c) What is sick building syndrome? How is it increasing? (2) (d) In what form are the air pollutants present? (2) — II. Give the synonyms of the words from the passage: (a) gather (b) humidity (2x1=2)",
+   "passage": "Air pollution is an issue which concerns us all alike. One can willingly choose or reject a food, a drink or a life comfort, but unfortunately there is little choice for the air we breathe. All, what is there in the air is inhaled by one and all living in those surroundings. Air pollutant is defined as a substance which is present while normally it is not there or present in an amount exceeding the normal concentrations. It could either be gaseous or a particulate matter. The important and harmful polluting gases are carbon monoxide, carbon dioxide, ozone and oxides of sulphur and nitrogen. The common particulate pollutants are the dusts of various inorganic or organic origins. Although we often talk of the outdoor air pollution caused by industrial and vehicular exhausts, the indoor pollution may prove to be as or a more important cause of health problems.\n\nRecognition of air pollution is relatively recent. It is not uncommon to experience a feeling of 'suffocation' in a closed environment. It is often ascribed to the lack of oxygen. Fortunately, however, the composition of air is remarkably constant all over the world. There is about 79 percent nitrogen and 21 percent oxygen in the air, the other gases forming a very small fraction. It is true that carbon dioxide exhaled out of lungs may accumulate in a closed and overcrowded place. But such an increase is usually small and temporary unless the room is really airtight. Exposure to poisonous gases such as carbon monoxide may occur in a closed room, heated by burning coal inside. This may also prove to be fatal.\n\nWhat is more common in a poor ventilated home is a vague constellation of symptoms described as the sick building syndrome. It is characterized by a general feeling of malaise, headache, dizziness and irritation of mucous membranes. It may also be accompanied by nausea, itching, aches, pains and depression. Sick building syndrome is getting commoner in big cities with small houses, which are generally over furnished.\n\nSome of the important pollutants whose indoor concentrations exceed those of the outdoors include gases such as carbon monoxide, carbon dioxide, oxides of nitrogen and organic substances like spores, formaldehydes, hydrocarbon aerosols and allergens. The sources are attributed to a variety of construction materials, insulations, furnishings, adhesives, cosmetics, house dusts, fungi and other indoor products.\n\nBy-products of fuel combustion are important in houses with indoor kitchens. It is not only the burning of dried dung and fuel wood which is responsible, but also kerosene and liquid petroleum gas. Oxides of both nitrogen and sulphur are released from their combustion. Smoking of tobacco in the closed environment is an important source of indoor pollution. It may not be high quantitatively, but significantly hazardous for health. It is because of the fact that there are over 3,000 chemical constituents in tobacco smoke, which have been identified. These are harmful for human health.\n\nMicro-organisms and allergens are of special significance in the causation and spread of diseases. Most of the infective illness may involve more persons of a family living in common indoor environment. These include viral and bacterial diseases like tuberculosis. Besides infections, allergic and hypersensitivity disorders are spreading fast. Although asthma is the most common form of respiratory allergic disorders, pneumonia are not uncommon, but more persistent and serious. These are attributed to exposures to allergens from various fungi, moulds and other organic materials. Indoor air ventilation systems, coolers, air conditioners, dampness, decay, pet animals, production and handling of the causative items are responsible for these hyper-sensitivity diseases.\n\nObviously, the spectrum of pollution is very wide and our options are limited. Indoor pollution may be handled relatively easily by an individual. Moreover, the good work must start from one's own house.",
+   "answers": {
+    "a": "An air pollutant is defined as a substance which is present in the air while normally it is not there, or which is present in an amount exceeding the normal concentrations.",
+    "b": "Indoor smoking is hazardous because tobacco smoke contains over 3,000 identified chemical constituents; even though the quantity may not be high, these chemicals are significantly harmful to human health in a closed environment.",
+    "c": "Sick building syndrome is a vague constellation of symptoms — general malaise, headache, dizziness, irritation of mucous membranes, sometimes nausea, itching, aches, pains and depression — experienced in poorly ventilated homes. It is increasing in big cities, where small houses are generally over-furnished.",
+    "d": "Air pollutants are present in two forms: gaseous (e.g., carbon monoxide, carbon dioxide, ozone, oxides of sulphur and nitrogen) and particulate matter (dusts of various inorganic or organic origins)."
+   },
+   "synonyms": {
+    "a_gather": "accumulate / collect",
+    "b_humidity": "moisture / dampness (context: moisture in the air)"
+   }
+  },
+  {
+   "id": "eng-2022-q8",
+   "year": 2022,
+   "qno": "8",
+   "type": "LA-II",
+   "marks": 7,
+   "chapter": "eng-ch13",
+   "question": "Read the following passage and prepare notes on the contents of the passage and summarize in about 80 words using the notes that you have made: (passage on the habit of reading — Ruskin's 'Kings' Treasures', kinds of books, poetry, books as faithful friends) 4+3=7",
+   "passage": "Happy is the man who acquires the habit of reading when he is young. He has secured a life long source of pleasure, instruction and inspiration. So long as he has his beloved books, he need never feel lonely. He always has a pleasant occupation of leisure moment, so that he need never feel bored. He is the possessor of wealth more precious than gold. Ruskin calls books, 'Kings' Treasures' — treasures filled not with gold and silver and precious stones, but with riches more valuable than these — knowledge, noble thoughts and high ideals. Poor indeed is the man who does not read, and empty is his life.\n\nThe blessings which the reading habit confers on its possessor are many. Provided we choose the right kind of books, reading gives the highest kind of pleasure. Some books we read simply for pleasure and amusement — for example, good novels as novels and books of imagination must have their place in everybody's reading. When we are tired or the brain is weary with serious study, it is a healthy recreation to lose ourselves in some absorbing story written by a master hand. However, to read nothing but books of fiction is like eating nothing but cakes and sweetmeats. As we need plain, wholesome food for the body, so we must have serious reading for the mind. We can choose the reading according to our taste. There are many noble books on history, biography, philosophy, religion, travel and science which we ought to read and which will give us not only pleasure but education. We can also develop the taste for serious reading so that in the end it will give us more solid pleasure than even novels and books of fiction.\n\nPoetry should not be neglected either for the best poetry gives us noble thoughts and beautiful imaginings clothed in lovely and musical language. Books are the most faithful of friends. Our friends may change or die; but our books are always patiently waiting to talk to us. They are never cross, peevish or unwilling to converse as our friends sometimes are. No wonder a reader becomes a 'book-lover'.",
+   "modelNotes": {
+    "title": "The Habit of Reading",
+    "I_blessings_of_reading_young": [
+     "Acquired young: lifelong source of pleasure, instruction, inspiration",
+     "Never lonely — beloved books; never bored — pleasant occupation of leisure",
+     "Wealth more precious than gold",
+     "Ruskin: books are 'Kings' Treasures' — riches of knowledge, noble thoughts, high ideals",
+     "The non-reader is poor and his life empty"
+    ],
+    "II_choice_of_books": [
+     "Right kind of books give highest pleasure",
+     "Fiction/imagination: healthy recreation when weary; but only fiction = eating only cakes and sweetmeats",
+     "Need serious reading for the mind as wholesome food for the body",
+     "Noble books on history, biography, philosophy, religion, travel, science — pleasure + education",
+     "Taste for serious reading can be developed"
+    ],
+    "III_poetry": [
+     "Should not be neglected",
+     "Best poetry: noble thoughts, beautiful imaginings in lovely, musical language"
+    ],
+    "IV_books_as_friends": [
+     "Books are the most faithful friends",
+     "Friends may change or die; books wait patiently to talk to us",
+     "Never cross, peevish or unwilling",
+     "Hence the reader becomes a 'book-lover'"
+    ]
+   },
+   "modelSummary": "He who learns to read young secures a lifelong source of pleasure, instruction and inspiration, never lonely or bored, richer than in gold — books being, as Ruskin said, 'Kings' Treasures' of knowledge and noble thought. Reading gives the highest pleasure if the right books are chosen: fiction refreshes the weary mind, but, like sweetmeats alone, it must be balanced with serious reading of history, biography, philosophy and science, which educates as it delights. Poetry, too, must be read for its noble thoughts in musical language. Above all, books are the most faithful friends — always waiting, never cross — so the reader naturally becomes a book-lover."
+  },
+  {
+   "id": "eng-2022-q9",
+   "year": 2022,
+   "qno": "9",
+   "type": "LA-I",
+   "marks": 4,
+   "chapter": "eng-ch14",
+   "question": "You are Michael Konyak. You have passed your HSSLC examination and you are looking for an admission in St. Peter's College Dimapur. Given below is the aforementioned college form. Fill in all the necessary details. (Form: Section-I Applicant's Details — First name, Last name, Date of birth, Permanent address, Nation of citizenship, Contact no; Section-II HSSLC Details — School last attended, Stream, Pass Percentage, Subjects) Or — Read the conversation between Jayden and Mrs. Martha... Write the message in about 50 words.",
+   "modelAnswerA": "ST. PETER'S COLLEGE, DIMAPUR — ADMISSION FORM (Section-I & II)\n\nSection-I: Applicant's Details\nFirst name: Michael    Last name: Konyak\nDate of birth: 14/06/2007\nPermanent address: 12, Hill View Colony, Dimapur, Nagaland — 797112\nNation of citizenship: Indian\nContact no: +91 94360 XXXXX\n\nSection-II: HSSLC Details\nSchool last attended: Crescent Higher Secondary School, Dimapur\nStream: Commerce\nPass Percentage: 88.6%\nSubjects: English Core, Accountancy, Business Studies, Economics, English Honours\n\n(Note: details such as dates, address, phone number and percentage are invented sample data appropriate to the given persona; in the exam, any plausible self-consistent details are acceptable.)",
+   "modelAnswerB": "MESSAGE\n\nFrom: Jayden\nTo: Mom (Mrs. Roseline)\nDate: [today's date]\n\nMom — Mrs. Martha called just now. You were not at home, so I took a message. You are invited to a tea party at 4 p.m. tomorrow at Heritage Café, where some other friends will also be present and there will be a talk by the noted writer Arundhati Roy. Aunt Martha said she will come and pick you up. Please be ready by 3:45 p.m.\n\n— Jayden",
+   "note": "Both alternatives transcribed; answer provided for each. Message format: heading MESSAGE, From/To/Date, body in third person conveying all key points."
+  },
+  {
+   "id": "eng-2022-q10",
+   "year": 2022,
+   "qno": "10",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch15",
+   "question": "You are Aron / Angel, the school captain of Spring Valley School, Phek. Your school is observing the 32nd National Road Safety Week and you are asked to deliver a speech in the morning assembly to create awareness about road safety and the danger of rash and reckless driving. Write the speech in about 200 words. Or — Write an article in about 150-200 words on the topic, 'The Importance of Career Guidance'.",
+   "modelAnswerA": "ROAD SAFETY: A PROMISE WE OWE EACH OTHER\n\nGood morning to the respected Principal, the learned teachers and my dear fellow students.\n\nI am Aron/Angel, school captain of Spring Valley School, Phek, and today, as we observe the 32nd National Road Safety Week, I want to speak to you about something that touches every one of us — the safety of our lives on the road.\n\nEvery year, thousands of people in our country die in road accidents, and most of them are young — students like us. The chief killers are not bad roads or bad luck; they are rash and reckless driving: overspeeding, driving without helmets or seat belts, mobile phones at the wheel, driving under the influence, and careless overtaking. A single moment of recklessness ends a family, an education, a dream.\n\nBut road safety is not only for drivers. As pedestrians we must use crossings; as pillion riders we must wear helmets; as future citizens we must never step into a vehicle driven by someone who has been drinking. Small rules, followed by all, save thousands of lives.\n\nLet us make a promise today, in this assembly: to respect the rules of the road, to urge our elders to drive safely, and to remind one another that no arrival is worth a life. Safety first — always.\n\nJai Hind!",
+   "modelAnswerB": "THE IMPORTANCE OF CAREER GUIDANCE\n\nAt the end of Class XII, every student stands at a crossroads: which subject, which college, which career? It is at exactly this point that career guidance becomes indispensable.\n\nMany students choose a stream because a friend chose it, because 'science is prestige' or because commerce seems 'easy'. Such choices made in ignorance often end in waste — years lost, motivation drained and, later, mid-life career changes that cost dearly. Career guidance helps a student look inward: to recognise aptitude, interest and personality, and to match them with realistic options.\n\nA good career counsellor does more than list courses. He interprets aptitude tests, explains the difference between a degree and a profession, updates students on emerging fields — data science, design, law, hospitality, civil services — and keeps expectations anchored to the family's means and the local job market. Above all, guidance teaches the student that a career is not a single leap but a series of decisions, each informed by information.\n\nFor countries like ours, where many first-generation learners have no one at home to demystify careers, school-based guidance is a great equaliser. It converts anxiety into planning and talent into direction.\n\nCareer guidance, then, is not about telling a student what to choose; it is about teaching him how to choose well. A guided dream becomes a plan — and a plan becomes a life's work.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2022-q11",
+   "year": 2022,
+   "qno": "11",
+   "type": "LA-II",
+   "marks": 6,
+   "chapter": "eng-ch16",
+   "question": "You saw an advertisement in the local daily newspaper and wish to apply for the post advertised. Write a job application with a covering letter. Give your essential details in a CV. Sign your name as Justin/Emily. (6) — Advertisement: SALES MANAGER WANTED: Candidate should be 25-30 years of age, should be a graduate with at least 2 years of experience as assistant or sales manager, must be fluent in English, with good communication skills and have sound computer knowledge. Apply to the CEO Puma Showroom, Kohima-797001",
+   "modelAnswer": "Justin/Emily Sharma\n14, Lavassaie Road, Kohima — 797001\nEmail: justin.s@example.com | Mob: +91 70855 XXXXX\n\nDated: [any date]\n\nTo\nThe CEO\nPuma Showroom\nKohima — 797001\n\nSub: Application for the post of Sales Manager — reg.\n\nRespected Sir,\n\nWith reference to your advertisement in the local daily newspaper dated [date] for the post of Sales Manager, I would like to offer myself as a candidate for the same. I am fully eligible, as my qualifications and experience fulfil all the requirements laid down.\n\nYours faithfully enclose my curriculum vitae and copies of certificates for your kind perusal. I am confident that my communication skills, my fluency in English and my sound computer knowledge will be an asset to your showroom, and I shall be grateful for an opportunity to appear before you in person.\n\nThanking you,\nYours faithfully,\nJustin/Emily Sharma\n\nENCLOSURE: Curriculum Vitae\n\n--------------------------------------------------\nCURRICULUM VITAE\n\nName: Justin/Emily Sharma\nDate of Birth: 10/03/1996 (age 28 — within the prescribed 25–30 years)\nNationality: Indian\nLanguages Known: English (fluent), Hindi, Nagamese\n\nEducational Qualifications:\n- MBA (Marketing), Kohima Business School — 2018, 1st class\n- B.Com (Hons.), Nagaon College — 2016\n\nWork Experience:\n- Assistant Sales Manager, Fashion Point, Kohima — 2 years (2021–2023)\n- Sales Executive, Trendsetters Retail Pvt. Ltd. — 1 year (2020–2021)\n\nComputer Proficiency: MS Office (Word, Excel, PowerPoint), Tally, POS billing software; DTP basics.\n\nStrengths: good communication skills, customer handling, team management, target achievement.\n\nPersonal Details:\nFather's Name: Mr. K. Sharma\nHobbies: reading, badminton, travelling\n\nReference: available on request.\n\n(Date, Place)\nJustin/Emily Sharma\n\n(Note: personal particulars are invented sample data consistent with the advertisement's eligibility conditions.)"
+  },
+  {
+   "id": "eng-2022-q12",
+   "year": 2022,
+   "qno": "12",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch17",
+   "question": "Rewrite the following as directed: (a) I was sleeping on the couch. The telephone rang. (Combine the sentence using Past Perfect Continuous Tense) (b) He ______(spend) most of his time playing game. (Present Perfect Tense) (c) I __________(work) on my assignment for a while. (Future Continuous Tense) 3x1=3",
+   "answers": {
+    "a": "I had been sleeping on the couch when the telephone rang. (Past Perfect Continuous: had been + -ing — an action in progress interrupted by another past action.)",
+    "b": "He has spent most of his time playing games. (Present Perfect: has/have + past participle.)",
+    "c": "I will be working on my assignment for a while. (Future Continuous: will be + -ing — action in progress at a future time.)"
+   }
+  },
+  {
+   "id": "eng-2022-q13",
+   "year": 2022,
+   "qno": "13",
+   "type": "VSA",
+   "marks": 3,
+   "chapter": "eng-ch18",
+   "question": "Write the meaning of the following idioms and phrases and make sentences of your own: (a) Be in high spirits (b) Cross the bridge when you come to it (c) Stick to one's guns 3x1=3",
+   "answers": {
+    "a": "BE IN HIGH SPIRITS — to be very happy and cheerful. Sentence: The whole team was in high spirits after winning the inter-school football match.",
+    "b": "CROSS THE BRIDGE WHEN YOU COME TO IT — to deal with a problem only when it actually arises, instead of worrying about it in advance. Sentence: I haven't decided where I'll go for higher studies; I'll cross that bridge when I come to it.",
+    "c": "STICK TO ONE'S GUNS — to refuse to change one's opinion or course of action despite opposition or pressure. Sentence: Although his friends advised him to give up the idea, he stuck to his guns and started the venture."
+   }
+  },
+  {
+   "id": "eng-2022-q14",
+   "year": 2022,
+   "qno": "14",
+   "type": "VSA",
+   "marks": 4,
+   "chapter": "eng-ch19",
+   "question": "Fill in the blanks with correct modals: (a) He____speak five languages, including French. (b) I looked everywhere for my glasses but I_____find them anywhere. (c) I_____like to see the owner. (d) This is impossible, it _______be a mistake. 4x1=4",
+   "answers": {
+    "a": "He can speak five languages, including French. ('can' — ability)",
+    "b": "I looked everywhere for my glasses but I could not find them anywhere. ('could' — past ability/possibility; in negative context: could not = was unable to)",
+    "c": "I would like to see the owner. ('would like' — polite wish/desire)",
+    "d": "This is impossible, it can't / couldn't be a mistake. ('can't' — negative logical deduction: impossibility)"
+   }
+  }
+ ]
+}

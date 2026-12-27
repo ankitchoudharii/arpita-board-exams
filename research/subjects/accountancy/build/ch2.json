@@ -1,0 +1,171 @@
+{
+  "id": "acc-ch2",
+  "name": "Accounting for Companies",
+  "blueprintUnit": "II",
+  "weightage": 24,
+  "syllabusTopics": [
+    "Company and its documents (MOA, AOA, Prospectus); features; share vs debenture; types of shares",
+    "Share Capital: authorised, issued, subscribed, called-up, paid-up, reserve capital; Securities Premium and its uses (Section 52(2))",
+    "Issue of shares for cash: application, allotment, calls; oversubscription and pro-rata allotment; excess application money adjustment; calls-in-advance and calls-in-arrears",
+    "Forfeiture and reissue of shares; Share Forfeiture Account; Capital Reserve on reissue",
+    "Disclosure of Share Capital in the Balance Sheet as per Schedule III of the Companies Act, 2013",
+    "Issue of debentures at par, at premium and at discount; debentures as consideration; debentures issued as collateral security (Debenture Suspense A/c)",
+    "Redemption of debentures: sources, methods, Debenture Redemption Reserve (DRR), premium on redemption, transfer of DRR to Capital Reserve",
+    "Purchase of business / assets: purchase consideration; payment by shares, debentures, cash and promissory note; goodwill or capital reserve on combination",
+    "Types of debentures; features of debentures; public deposits (classification)"
+  ],
+  "notes": [
+    {
+      "section": "1. Share Capital — Terms and Types",
+      "points": [
+        "Authorised (Registered/Nominal) Capital: maximum capital a company is authorised to issue as per its Memorandum of Association (Capital Clause, Clause III).",
+        "Issued Capital: that part of authorised capital which is issued to the public for subscription.",
+        "Subscribed Capital: that part of issued capital which is actually subscribed by the public. (If a company issues shares to vendors/promoters for consideration other than cash, the subscribed capital may be less than issued.)",
+        "Called-up Capital: that part of subscribed capital which has been called for payment by the company.",
+        "Paid-up Capital: called-up capital actually received from shareholders. Called-up but unpaid = Calls-in-Arrears.",
+        "Reserve Capital: part of UNCALLED capital which the company resolves (special resolution + alteration of Articles) to call only in the event of winding up — a safeguard for creditors; NOT synonymous with Capital Reserve.",
+        "Securities Premium: amount received in excess of face value; credited to Securities Premium Account (shown under Reserves & Surplus, Schedule III). Uses per Section 52(2): issue of fully paid-up bonus shares; writing off issue expenses/commission/discount; providing premium payable on redemption of debentures/preference shares; (also preliminary expenses and buy-back as per rules).",
+        "Types of shares: Equity (voting, residual claim, variable dividend) and Preference (fixed dividend, priority in dividend and capital, usually no voting); also sweat equity shares, bonus shares, right shares.",
+        "Equity vs Preference: fixed vs variable dividend; priority; voting rights; participation in surplus — NBSE staple (asked 2021, 2022, 2024, 2025)."
+      ],
+      "formulas": [],
+      "examples": [
+        {
+          "title": "Schedule III disclosure (NBSE 2023 pattern)",
+          "problem": "Authorised capital ₹10,00,000 in shares of ₹10; 40,000 shares issued and fully subscribed; final call of ₹2 unpaid on 1,000 shares; 500 of these forfeited. Show Share Capital note.",
+          "solution": "Issued after forfeiture = 39,500 shares (₹3,95,000). Subscribed & fully paid-up: ₹10 on 39,000 shares = ₹3,90,000. Subscribed but not fully paid-up: ₹10 on 500 shares = ₹5,000 less calls-in-arrears (₹2 × 500 = ₹1,000) = ₹4,000. Total paid-up = ₹3,94,000. (See acc-2023-q11.)"
+        }
+      ]
+    },
+    {
+      "section": "2. Issue of Shares for Cash",
+      "points": [
+        "Procedure: Prospectus (inviting public to apply; Statement in lieu of prospectus for private placement) → Application money → Allotment → Calls (first, second & final). Minimum subscription: 90% of the issue must be subscribed (SEBI) before allotment; application money must be received before allotment; money refunded if minimum subscription not received within 60 days (interest @ 15% p.a. if delayed — for theory).",
+        "Money flow per call: Application (received in advance of allotment) → Allotment (including any premium) → Calls. Premium may be collected in any call, commonly on allotment — the Share Capital Account is credited ONLY with face value; premium goes to Securities Premium Account.",
+        "Oversubscription: allotment on pro-rata basis; excess application money of rejected applicants is REFUNDED; excess on allotted applicants is either refunded or ADJUSTED against allotment (as per terms — adjust first if the question says so).",
+        "Calls-in-Advance: shareholder pays future calls before they are called → credited to Calls-in-Advance Account (shown under Current Liabilities/Other liabilities); utilised when the call is made.",
+        "Calls-in-Arrears: called amount not paid → debited to Calls-in-Arrears Account (maintained when the question says so); shown as deduction from 'Subscribed but not fully paid-up' capital in the Balance Sheet note.",
+        "Key accounts: Share Application, Share Allotment, Share First Call, Share Second & Final Call (each: Dr. when due — to Share Capital/Securities Premium; Cr. when received — by Bank).",
+        "Forfeiture: when a shareholder fails to pay a call, shares may be forfeited (per Articles). Entry: Share Capital Dr. (called-up amount incl. premium treatment), Share Forfeiture Cr. (amount already received), and the called-but-unpaid call accounts (Allotment/Call) credited (reversed); Securities Premium Dr. if premium was called but unpaid.",
+        "Reissue of forfeited shares: can be reissued at a discount, but the discount cannot exceed the amount already forfeited on those shares. Entry: Bank Dr. (received), Share Forfeiture Dr. (discount allowed), To Share Capital (as agreed paid-up). Gain on reissue = forfeiture balance on reissued shares − discount allowed → transferred to CAPITAL RESERVE.",
+        "Balance of Share Forfeiture A/c on shares NOT reissued remains in the account (transferred to Capital Reserve only when those shares are also reissued, or kept as per practice)."
+      ],
+      "formulas": [
+        "Number of shares to be issued to a class = Shares available × (Shares applied by class ÷ Total shares applied for allotment) [pro-rata]",
+        "Excess application money adjusted = Application money received on allotted shares − Application money due on allotted shares"
+      ],
+      "examples": [
+        {
+          "title": "Forfeiture and reissue (NBSE 2023 question-bank staple)",
+          "problem": "50 shares of ₹100 each issued at 10% premium; allotment ₹30 (incl. premium) and first call ₹30 unpaid; second & final call ₹20 not yet called; 20 shares reissued at ₹80 as ₹90 paid up. Journalise.",
+          "solution": "Called-up per share = 30+30+30 = 90 (face 80 + premium 10); received = 30 (application). Forfeiture: Equity Share Capital Dr. 4,000 + Securities Premium Dr. 500, To Share Forfeiture 1,500, To Share Allotment 1,500, To Share First Call 1,500. Reissue: Bank Dr. 1,600 + Share Forfeiture Dr. 200, To Equity Share Capital 1,800. Gain: forfeiture on 20 shares 600 − discount 200 = 400 → Share Forfeiture Dr. 400, To Capital Reserve 400. (See acc-2023-q14.)"
+        },
+        {
+          "title": "Pro-rata allotment with excess adjustment (NBSE 2021/2023 pattern)",
+          "problem": "20,000 shares of ₹10 at premium ₹2; application ₹2; allotment ₹5 (incl. premium); first call ₹3; second & final ₹2. Applied 30,000; 2,000 accepted in full, 6,000 rejected, pro-rata to the rest; excess application money utilised against allotment; X (400 shares) and Y (600 shares) fail both calls.",
+          "solution": "Allotted = 20,000 (2,000 + 18,000 from the 22,000 class at 9:11). Application received 60,000; refund 12,000 (6,000 rejected); due on allotted 40,000; excess 8,000 adjusted against allotment. Allotment due 1,00,000 (face 60,000 + premium 40,000); cash received 92,000. First call 60,000: cash 57,000 + CIA 3,000 (1,000 shares × 3). Final call 40,000: cash 38,000 + CIA 2,000. (See acc-2023-q21.)"
+        }
+      ]
+    },
+    {
+      "section": "3. Issue and Redemption of Debentures",
+      "points": [
+        "Debenture: instrument evidencing a loan; holder is a creditor; fixed interest; interest is a charge against profit regardless of profits; repaid at maturity; secured debentures backed by charge on assets.",
+        "Issue at par: Bank Dr., To Debentures (application/allotment/call stages as with shares).",
+        "Issue at premium: premium collected per terms → Securities Premium Account.",
+        "Issue at discount: discount is a CAPITAL LOSS in nature (NBSE 2025 MCQ). Debentures credited at face; Discount on Issue of Debentures Dr. and written off against Securities Premium/Capital Reserve or charged to P&L as per policy.",
+        "Debentures as collateral security for a loan: Debenture Suspense A/c Dr., To Bank Loan A/c — no interest payable on collateral debentures; shown as deduction from the loan (or addition to it) in the Balance Sheet. (NBSE 2024 MCQ: debited to Debenture Suspense A/c.)",
+        "Redemption at par/premium/discount: on redemption — Debentures Dr. (face), To Debenture-holders; if at premium: Premium on Redemption of Debentures Dr. (loss/nominal), written off against Capital Reserve/Securities Premium/DRR-provision; DRR (Debenture Redemption Reserve) created out of profits equal to the nominal value of debentures to be redeemed; after redemption, DRR balance → CAPITAL RESERVE (NBSE 2024 MCQ).",
+        "Sources of redemption: P&L (profits), Securities Premium/Capital Reserve, DRR, fresh issue of debentures/shares, sinking fund, sale of assets/investments. Methods: installments, draw of lots, fresh issue, purchase in market, conversion (convertible debentures). NBSE staple — asked 2021, 2022, 2023 (sources) and 2024 (methods).",
+        "Types of debentures: secured/unsecured; redeemable/irredeemable; convertible/non-convertible; at par/premium/discount; registered/bearer; fixed-rate/zero-coupon; revenue (interest out of profits only).",
+        "Public deposits: accepted from public under Companies Act (Sec 73-76); shown under CURRENT LIABILITIES (NBSE 2025 MCQ)."
+      ],
+      "formulas": [
+        "Premium on redemption = Face value × Premium %; DRR transfer to Capital Reserve after full redemption",
+        "Discount on issue = Face value × Discount % (capital loss)"
+      ],
+      "examples": [
+        {
+          "title": "Debentures at discount, over-subscribed (NBSE 2022 pattern)",
+          "problem": "10,000, 12% debentures of ₹100 at 6% discount, redeemable at 10% premium after 5 years; ₹60 on application, balance on allotment; oversubscribed by 1,000; pro-rata allotment; all money received. Journalise.",
+          "solution": "Issue price 94 (60 + 34). Applications 11,000 → pro-rata 10,000; refund 60,000. Bank Dr. 6,60,000, To Debenture Application 6,60,000; Application Dr. 6,60,000, To 12% Debentures 6,00,000, To Bank 60,000; Allotment Dr. 3,40,000, To Debentures 3,40,000; Bank Dr. 3,40,000, To Allotment. Debentures credited at 9,40,000 (issue proceeds); discount 60,000 written off per policy. (See acc-2022-q16.)"
+        }
+      ]
+    },
+    {
+      "section": "4. Purchase of Business / Assets (Amalgamation basics)",
+      "points": [
+        "Purchase consideration: the price agreed for the business/assets purchased. Net assets = Assets taken − Liabilities taken over.",
+        "If consideration > net assets → GOODWILL arises (debit Goodwill A/c). If consideration < net assets → CAPITAL RESERVE (credit). (Purchase price below net assets = capital reserve; above = goodwill.)",
+        "Lump-sum sum method vs proportionate method (lump-sum is the NBSE standard): total consideration allocated to assets/liabilities in their agreed/intrinsic proportions.",
+        "Payment by: (i) equity shares at par/premium — Share Capital Cr. (face), Securities Premium Cr. (premium); (ii) debentures at par/premium/discount — Debentures Cr. (face), Securities Premium (premium) or Discount on Issue Dr. (discount); (iii) cash; (iv) promissory note (Bills Payable).",
+        "Standard entries: Business Purchase Dr., To Vendor; Sundry Assets Dr. (+ Goodwill Dr. if any), To Sundry Liabilities, To Business Purchase; Vendor Dr., To Shares/Debentures/Bank/Bills Payable.",
+        "NBSE recurrence: purchase consideration by issue of shares/debentures asked in 2021 (machinery by debentures), 2024 (assets by debentures at par/premium/discount), 2025 (assets + creditors by debentures at premium; machinery by shares + debentures + note)."
+      ],
+      "formulas": [
+        "Number of shares/debentures to be issued = Purchase consideration ÷ Issue price per share/debenture",
+        "Goodwill = Purchase consideration − Net assets (if positive); Capital Reserve = Net assets − Purchase consideration (if positive)"
+      ],
+      "examples": [
+        {
+          "title": "Purchase by shares + debentures + note (NBSE 2025 pattern)",
+          "problem": "Z Ltd purchased machinery from K Ltd paying: 5,000 equity shares of ₹10 at 30% premium; 1,000 8% debentures of ₹100 at 10% discount; balance by 2-month promissory note of ₹48,000.",
+          "solution": "Consideration = 5,000×13 + 1,000×90 + 48,000 = 65,000 + 90,000 + 48,000 = ₹2,03,000 = cost of machinery. Entries: Machinery Dr. 2,03,000, To K Ltd 2,03,000; K Ltd Dr. 2,03,000 + Discount on Issue of Debentures Dr. 10,000, To Equity Share Capital 50,000, To Securities Premium 15,000, To 8% Debentures 1,00,000, To Bills Payable 48,000. (See acc-2025-q22b.)"
+        },
+        {
+          "title": "Goodwill/capital reserve on purchase",
+          "problem": "X Ltd purchases assets worth ₹2,20,000 and takes over creditors of ₹40,000 of Y Ltd for ₹1,92,000, paying by 12% debentures of ₹100 at 20% premium.",
+          "solution": "Net assets = 1,80,000; consideration 1,92,000 → Goodwill 12,000. Debentures = 1,92,000 ÷ 120 = 1,600. Entries: Business Purchase Dr. 1,92,000, To Y 1,92,000; Sundry Assets Dr. 2,20,000 + Goodwill Dr. 12,000, To Sundry Liabilities 40,000, To Business Purchase 1,92,000; Y Dr. 1,92,000, To 12% Debentures 1,60,000, To Securities Premium 32,000. (See acc-2025-q15.)"
+        }
+      ]
+    },
+    {
+      "section": "5. Company — Theory staples",
+      "points": [
+        "Features of a company: separate legal entity; limited liability; perpetual succession; common seal; capital divided into transferable shares; separate ownership and management; capacity to sue/be sued. (NBSE 2024 LA-I 4 marks.)",
+        "Documents: Memorandum of Association (charter document — clauses: Name, Situation, Objects, Power, Capital; authorised capital is here); Articles of Association (rules & regulations; partnership deed's company analogue); Prospectus (invitation to the public to subscribe — Red Herring Prospectus etc.).",
+        "Share vs Debenture (NBSE recurrence 2021/2022/2024/2025): ownership vs loan; variable vs fixed return; appropriation vs charge; repayment at winding up vs maturity; no charge vs charge; voting vs no voting; risk vs safety.",
+        "Reserve Capital vs Capital Reserve (2023, 2025): uncalled capital callable only in winding up vs reserve from capital profits; different sources, uses, balance-sheet placement; NOT synonymous.",
+        "Why invest partly in shares and partly in debentures (2025): fixed safe income + priority (debentures) vs higher/growing returns + voting (shares); diversification.",
+        "Objectives of financial statements (2025): ascertain financial position (Balance Sheet) and profitability (P&L); provide information to users; legal compliance."
+      ],
+      "formulas": [],
+      "examples": []
+    }
+  ],
+  "mcqs": [
+    {"q": "Authorised capital of a company is mentioned in:", "options": ["Memorandum of Association", "Articles of Association", "Prospectus", "Statement in lieu of Prospectus"], "answer": 0, "explanation": "The Capital Clause (Clause III) of the Memorandum of Association fixes the authorised capital."},
+    {"q": "Securities Premium appears in the Balance Sheet under:", "options": ["Share Capital", "Long-term Provisions", "Short-term Borrowings", "Reserves and Surplus"], "answer": 3, "explanation": "Schedule III places Securities Premium under 'Reserves and Surplus' within Shareholders' Funds (NBSE 2025 MCQ)."},
+    {"q": "The portion of uncalled capital callable only at winding up is:", "options": ["Authorised Capital", "Capital Reserve", "Unpaid Capital", "Reserve Capital"], "answer": 3, "explanation": "Reserve Capital is resolved to be called only in the event of winding up (NBSE 2025 MCQ)."},
+    {"q": "Discount on issue of debentures is in the nature of:", "options": ["Revenue loss", "Capital loss", "Deferred revenue expenditure", "None of the above"], "answer": 1, "explanation": "It is a cost of raising long-term finance — a capital loss (NBSE 2025 MCQ; standard answer across sources)."},
+    {"q": "Debentures issued as collateral security are debited to:", "options": ["Bank A/c", "Debenture Suspense A/c", "Debenture A/c", "Bank Loan A/c"], "answer": 1, "explanation": "Debenture Suspense A/c Dr., To Bank Loan A/c; no interest is payable on collateral debentures (NBSE 2024 MCQ)."},
+    {"q": "After redemption of all debentures, the Debenture Redemption Reserve is transferred to:", "options": ["Capital Reserve A/c", "General Reserve A/c", "Statement of Profit & Loss", "Sinking Fund A/c"], "answer": 0, "explanation": "DRR balance is transferred to Capital Reserve on complete redemption (NBSE 2024 MCQ)."},
+    {"q": "Public deposits appear in a company's Balance Sheet under:", "options": ["Intangible Assets", "Current Liabilities", "Long-term Provisions", "Long-term Borrowings"], "answer": 1, "explanation": "Public deposits are shown under Current Liabilities (NBSE 2025 MCQ)."},
+    {"q": "'Loose tools' appear in the Balance Sheet under:", "options": ["Inventories", "Non-Current Assets", "Other Current Assets", "Stores and Spare Parts"], "answer": 0, "explanation": "Loose tools are included in Inventories (Current Assets) per Schedule III classification (NBSE 2024 MCQ)."},
+    {"q": "A company issued 50,000 shares of ₹20 each at 5% premium; ₹10 payable on application, balance on allotment. The allotment amount is:", "options": ["₹5,00,000", "₹4,75,000", "₹5,50,000", "₹5,25,000"], "answer": 2, "explanation": "Issue price 21; allotment = 21 − 10 = 11 per share × 50,000 = ₹5,50,000 (NBSE 2024 MCQ)."},
+    {"q": "The balance of Share Forfeiture Account on reissue of all forfeited shares is transferred to:", "options": ["General Reserve", "Securities Premium", "Capital Reserve", "Statement of Profit & Loss"], "answer": 2, "explanation": "Gain on reissue of forfeited shares (forfeiture balance minus discount allowed) goes to Capital Reserve."},
+    {"q": "Interest on debentures is paid:", "options": ["Only when the company earns profits", "Whether or not the company earns profits", "Out of securities premium only", "At the discretion of directors"], "answer": 1, "explanation": "Interest on debentures is a charge against profit — it must be paid regardless of profits; failure to pay can lead to winding up."},
+    {"q": "Minimum subscription as per SEBI guidelines cannot be less than:", "options": ["50% of the issue", "75% of the issue", "90% of the issue", "100% of the issue"], "answer": 2, "explanation": "A company must receive subscriptions for at least 90% of the issue before allotment; otherwise application money is refunded (within 60 days, failing which @ 15% p.a. interest is payable)."}
+  ],
+  "repeated": [
+    {"question": "Sources/methods of redemption of debentures", "years": [2021, 2022, 2023, 2024], "pattern": "Asked FOUR consecutive years (3 marks × 2021/2022/2023; 2 marks 'any two methods' in 2024)", "answer": "Sources: P&L/profits, Securities Premium/Capital Reserve/DRR, fresh issue of debentures or shares, sinking fund, sale of assets. Methods: installments, draw of lots, fresh issue, purchase in market, conversion. See acc-2021-q12, acc-2022-q10, acc-2023-q12, acc-2024-q14."},
+    {"question": "Share issue journal entries (application/allotment/calls; oversubscription; pro-rata; excess adjustment; calls-in-arrears/advance)", "years": [2021, 2022, 2023, 2024, 2025], "pattern": "Every single year — 3 to 10 marks; 2023 had TWO such questions (Q21 shares, Q22 debentures); 2024 Q13 + Q21; 2025 Q21a + Q22a (debentures)", "answer": "Master template: application received → transferred (face to Share Capital, premium to Securities Premium); allotment due → received (adjust excess application money if directed); calls due → received except defaulters (Calls-in-Arrears if maintained; Calls-in-Advance for prepayments). See acc-2021-q17a/b, acc-2022-q21, acc-2023-q21/q22, acc-2024-q13/q21a/b, acc-2025-q21a/q22a."},
+    {"question": "Share vs Debenture — points of difference", "years": [2021, 2022, 2024, 2025], "pattern": "3 marks (2021 equity vs preference variant), 6 marks (2022, 2024), 2 marks (2025 equity vs preference)", "answer": "Ownership vs loan; variable vs fixed dividend/interest; appropriation vs charge; repayment; voting; security; risk. See acc-2021-q10, acc-2022-q15, acc-2024-q22a, acc-2025-q14."},
+    {"question": "Purchase consideration paid by issue of shares/debentures (incl. premium/discount variants)", "years": [2021, 2024, 2025], "pattern": "2021: machinery by debentures at par (3 marks); 2024: assets by debentures at par/premium/discount (6 marks); 2025: debentures at 20% premium (2 marks) and shares+debentures+note (6 marks)", "answer": "Template: Business Purchase/Vendor entries; shares → face to Share Capital + premium to Securities Premium; debentures → face to Debentures A/c + discount Dr. (capital loss). See acc-2021-q11, acc-2024-q22b, acc-2025-q15/q22b."},
+    {"question": "Reserve Capital vs Capital Reserve", "years": [2023, 2025], "pattern": "6 marks both years (2023 Q13; 2025 Q21b internal choice)", "answer": "Uncalled capital callable only in winding up vs reserve from capital profits; sources, uses, balance-sheet placement differ; not synonymous. See acc-2023-q13, acc-2025-q21b."},
+    {"question": "Forfeiture and reissue of shares", "years": [2023, 2024], "pattern": "2023 Q14 (6 marks, the classic 50-share problem); 2024 Q21b (forfeiture only, 6 marks choice)", "answer": "Share Capital Dr. (called-up), Share Forfeiture Cr. (received), unpaid call accounts reversed; reissue discount ≤ forfeiture; gain → Capital Reserve. See acc-2023-q14, acc-2024-q21b."},
+    {"question": "Debenture issue journal entries (at par/premium/discount; over-subscription)", "years": [2021, 2022, 2025], "pattern": "2021 Q11 (as consideration), 2022 Q16 (at discount, over-subscribed), 2025 Q22a (calls-in-arrears)", "answer": "Same call-stage mechanics as shares; discount = capital loss; premium → Securities Premium. See acc-2021-q11, acc-2022-q16, acc-2025-q22a."},
+    {"question": "Schedule III / Balance Sheet presentation of share capital", "years": [2023], "pattern": "3 marks (2023 Q11); related MCQs in 2024/2025 (loose tools, securities premium, public deposits)", "answer": "Authorised → Issued → Subscribed (fully paid / not fully paid less calls-in-arrears). See acc-2023-q11."},
+    {"question": "Uses/objects of securities premium; features of debentures; define share capital", "years": [2022], "pattern": "2022 Q22 (1+3+6 = 10 marks)", "answer": "Sec 52(2) uses: bonus shares, write off issue expenses/commission/discount, premium on redemption, preliminary expenses. See acc-2022-q22."}
+  ],
+  "expected": [
+    {"question": "Pass necessary journal entries for an issue of shares (or debentures) with oversubscription/pro-rata allotment, excess application money adjustment and calls-in-arrears (6-8 marks, internal choice).", "answer": "The single most frequent Company-accounts question in NBSE history — asked every year 2021-2025, often twice in a paper. Follow the call-stage template; maintain Calls-in-Arrears when directed; remember Share Capital is credited only with face value.", "rationale": "Blueprint 2027 Unit II = 4 MCQ(1) + 2 SA-I(2) + 1 SA-II(4) + 2 LA-I(6 with internal choice); frequency of a share/debenture journal question is 5/5 years — the highest-probability item.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Issue and/or redemption of debentures: journalise issue at premium/discount; explain sources & methods of redemption; DRR treatment.", "answer": "Redemption sources/methods asked 2021-2024 consecutively; 2025 asked debenture issue journal (Q22a). A 2027 question combining redemption theory + DRR/premium-on-redemption entries is likely.", "rationale": "Core Unit II topic with 4-year streak; Blueprint 2027 gives Unit II two 6-mark LA-I slots with internal choice.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Purchase of business/assets — purchase consideration by issue of shares/debentures (with goodwill/capital reserve on combination).", "answer": "Asked 2021, 2024, 2025. Expect a 4-6 mark question; remember: consideration > net assets → Goodwill; < → Capital Reserve; debentures at discount → Discount on Issue Dr. (capital loss).", "rationale": "Recurrence every 1-2 years; standard 4-6 mark staple.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Show Share Capital in the Balance Sheet as per Schedule III (with forfeiture and calls-in-arrears).", "answer": "Asked in 2023 (3 marks); Schedule III presentation is explicitly in the syllabus and pairs with forfeiture topics. A 2-4 mark version likely in 2027.", "rationale": "Schedule III is named in the 2023 paper; syllabus topic not asked since.", "confidence": "medium", "source": "composed-blueprint-based"},
+    {"question": "MCQs (4 × 1 mark): reserve capital; securities premium head; DRR transfer; collateral debentures; discount on debentures nature; public deposits; loose tools; minimum subscription.", "answer": "Unit II gets 4 MCQ slots. Recent MCQs covered: authorised capital/MOA (2024), allotment amount (2024), collateral debentures (2024), DRR (2024), loose tools (2024), reserve capital (2025), discount nature (2025), public deposits (2025), securities premium head (2025). Expect fresh angles: minimum subscription, uses of securities premium, bonus shares, types of debentures.", "rationale": "4 MCQ slots; rotation across sub-topics.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Distinguish between equity and preference shares / share and debenture (4 marks).", "answer": "Difference questions rotate in the 4-6 mark slots; asked 2021 (equity vs preference), 2022 & 2024 (share vs debenture), 2025 (equity vs preference, 2 marks).", "rationale": "Guaranteed rotation; Unit II has 1×SA-II(4) + 2×LA-I(6)* slots for theory/difference questions.", "confidence": "high", "source": "composed-blueprint-based"},
+    {"question": "Forfeiture of shares and reissue at discount — journal entries and Capital Reserve on reissue.", "answer": "Asked 2023 (6 marks) and 2024 (choice, 6 marks). The classic 50-share problem is from the NBSE question bank — expect a variant.", "rationale": "Question-bank proven + 2-year recurrence.", "confidence": "medium", "source": "composed-blueprint-based"}
+  ],
+  "coverage": {"topicsInSyllabus": 9, "topicsWithQuestions": 9, "note": "All nine Unit-II topic clusters covered by 2021-2025 PYQs (public deposits and collateral debentures appear via MCQs)."}
+}

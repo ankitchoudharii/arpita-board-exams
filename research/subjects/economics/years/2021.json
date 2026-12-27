@@ -1,0 +1,426 @@
+{
+ "year": 2021,
+ "paper": {
+  "year": 2021,
+  "code": "NB/XII/ECO/1",
+  "sourceFile": "research/extracted/pyq-2021-economics.txt",
+  "sourcePdf": "research/sources/pyq-2021-economics.pdf",
+  "nbseDoc": "https://nbsenl.edu.in/cms/document/144/qn_banks",
+  "printedTotalMarks": 90,
+  "computedTotalMarks": 90,
+  "duration": "3 hours",
+  "printedInstructions": [
+   "Approximately 15 minutes is allotted to read the question paper and revise the answers.",
+   "The question paper consists of 31 questions.",
+   "Marks are indicated against each question.",
+   "Answers to questions carrying 1 mark should not exceed one sentence.",
+   "Answers to questions carrying 2 marks should not exceed 50 words.",
+   "Answers to questions carrying 4 marks should not exceed 80 words.",
+   "Answers to questions carrying 6 marks should not exceed 120 words.",
+   "Answers to questions carrying 8 marks should not exceed 200 words."
+  ],
+  "choiceGroups": [
+   {
+    "questions": "22-26",
+    "instruction": "Answer any three from questions 22 – 26.",
+    "marks": "3x6=18"
+   },
+   {
+    "questions": "27-29",
+    "instruction": "Answer any two from questions 27 – 29.",
+    "marks": "2x6=12"
+   },
+   {
+    "questions": "30-31",
+    "instruction": "Internal choice (a Or b) in each question.",
+    "marks": "2x8=16"
+   }
+  ],
+  "anomalies": [
+   "Header prints 'Total marks : 90' although the 2026/2027 blueprints specify 80 marks; the printed structure of this paper does indeed total 90 marks (verified by summation).",
+   "No MCQ section in 2021; 1-mark questions are descriptive (VSA)."
+  ]
+ },
+ "questions": [
+  {
+   "no": 1,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c1",
+   "question": "Who authored the book “General Theory of Employment, Interest and Money”?",
+   "answer": "John Maynard Keynes. The book, popularly called the General Theory, was published in 1936 and laid the foundation of macroeconomics as a distinct subject.",
+   "id": "eco-2021-q1",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 2,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c2",
+   "question": "Who is a resident?",
+   "answer": "A resident is a person whose centre of economic interest lies within the country's economic territory — normally, a person who has resided or intends to reside in that country for a period of one year or more. Income of residents is counted towards the country's national income.",
+   "id": "eco-2021-q2",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 3,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p2c3",
+   "question": "Define externalities.",
+   "answer": "Externalities are unintended side-effects of economic activities (production or consumption) that spill over and affect third parties who are not directly involved in the transaction — e.g., pollution emitted by a factory that damages the health of nearby residents (a negative externality).",
+   "id": "eco-2021-q3",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 4,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c3",
+   "question": "What is aggregate supply?",
+   "answer": "Aggregate supply is the total quantity of goods and services that all producers in an economy are willing to offer for sale at different prices during a given period of time.",
+   "id": "eco-2021-q4",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 5,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c3",
+   "question": "What is Average Propensity to Consume (APC)?",
+   "answer": "APC is the ratio of household consumption expenditure to income, i.e. APC = C/Y. It indicates the fraction of total income spent on consumption.",
+   "id": "eco-2021-q5",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 6,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c4",
+   "question": "What is banking?",
+   "answer": "Banking is the business of accepting deposits, lending money and providing financial services such as transferring funds, granting overdrafts and collecting or negotiating cheques, demand drafts and other payment instruments on behalf of customers.",
+   "id": "eco-2021-q6",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 7,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p2c5",
+   "question": "State any two indicators of Human Development Index.",
+   "answer": "Any two of: (i) Health — life expectancy at birth; (ii) Education — mean/expected years of schooling; (iii) Standard of living — per capita income (GDP per capita, PPP dollars).",
+   "id": "eco-2021-q7",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 8,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p1c3",
+   "question": "What is employment?",
+   "answer": "Employment is a situation in which a person of working age engages in some kind of productive work (work that provides income, goods or services) — i.e., people who perform work for pay or profit during a given period.",
+   "id": "eco-2021-q8",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 9,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p2c3",
+   "question": "Define organic farming.",
+   "answer": "Organic farming is a method of agriculture that avoids chemical fertilisers and synthetic pesticides, and instead uses natural inputs such as compost, manure, crop rotation, green manure and biological pest control to maintain soil fertility and crop health.",
+   "id": "eco-2021-q9",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 10,
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eco-p2c4",
+   "question": "When was the Planning Commission of India set up?",
+   "answer": "The Planning Commission was set up in March 1950 (3 March 1950) by a resolution of the Government of India. It was an executive body later replaced by NITI Aayog on 1 January 2015.",
+   "id": "eco-2021-q10",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 11,
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eco-p1c2",
+   "question": "How is factor cost different from market price?",
+   "answer": "Factor cost is the cost of all factors of production used in producing a commodity (rent + wages + interest + profit). Market price is the price actually paid by the buyer, which includes indirect taxes minus subsidies. Market price = factor cost + net indirect taxes (indirect taxes − subsidies). Example: if factor cost is ₹100 and net indirect taxes are ₹20, market price = ₹120.",
+   "id": "eco-2021-q11",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 12,
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eco-p1c2",
+   "question": "Distinguish between depreciation and capital loss.",
+   "answer": "Depreciation (consumption of fixed capital) is the gradual, normal decline in the value of fixed assets due to wear and tear and ordinary obsolescence from use over an accounting year; it is treated as intermediate consumption in national income estimation. Capital loss is a sudden, unplanned fall in the value of capital assets due to accidents, fire, flood or other unforeseen events; it is not treated as depreciation and is not deducted while measuring national income, because it does not represent productive capital used up in producing the year's output.",
+   "id": "eco-2021-q12",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 13,
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eco-p1c5",
+   "question": "Write the meaning of tax revenue and non-tax revenue.",
+   "answer": "Tax revenue is the revenue collected by the government in the form of taxes — e.g., income tax, corporate tax, GST — and it forms part of revenue receipts. Non-tax revenue is revenue earned by the government from sources other than taxes — e.g., interest on loans and investments, fees, fines and penalties, dividends and profits of public sector enterprises, and postal services.",
+   "id": "eco-2021-q13",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 14,
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eco-p2c4",
+   "question": "Explain any one cause of slow growth rate during economic planning.",
+   "answer": "Rapid population growth: during the plan period population grew faster than national output (the so-called 'Hindu rate of growth' of about 3.5% per annum), so the increase in per capita income remained small and the overall pace of development was slow. (Other acceptable causes: licence-permit bureaucracy and controls, inadequate capital formation, low agricultural productivity.)",
+   "id": "eco-2021-q14",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 15,
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eco-p2c5",
+   "question": "Give the full form of PPP. Write the meaning of PPP.",
+   "answer": "PPP stands for Purchasing Power Parity. PPP is the rate of exchange at which the currencies of two countries would buy an identical basket of goods — i.e., it compares income or output after adjusting for differences in price levels between countries (expressed in 'international dollars'), giving a more realistic comparison of living standards between countries such as India and China.",
+   "id": "eco-2021-q15",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 16,
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eco-p1c1",
+   "question": "State any four importance of macroeconomics.",
+   "answer": "(i) Policy framework — it supplies the basis for government policy (fiscal, monetary and foreign-trade policy) aimed at stability and growth. (ii) National income accounting — it shows how aggregates like national income, employment and prices are measured, which is essential for planning and comparison. (iii) Determination of income and employment — it explains how the level of national income, output and employment is determined, and why unemployment and inflation occur. (iv) Understanding of business cycles — it helps to analyse and control fluctuations in employment, output and prices, and to devise corrective measures.",
+   "id": "eco-2021-q16",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 17,
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eco-p1c2",
+   "question": "Explain the differences between Gross National Disposable Income (GNDI) and Net National Disposable Income (NNDI).",
+   "answer": "GNDI (Gross National Disposable Income) = GDP at market price + net factor income from abroad + net current transfers from abroad (i.e., GNP at market price + net current transfers from abroad); it is the total income available to the nation for final consumption and gross saving, before providing for depreciation. NNDI (Net National Disposable Income) = GNDI − consumption of fixed capital (depreciation) = NNP at market price + net current transfers from abroad; it shows the maximum amount a country can consume (plus save net) without depleting its wealth. Main difference: GNDI is a gross concept (includes depreciation), while NNDI is a net concept (after deducting depreciation); NNDI = GNDI − depreciation.",
+   "id": "eco-2021-q17",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 18,
+   "type": "SA-II",
+   "marks": 4,
+   "markSplit": "1+3= 4",
+   "chapter": "eco-p1c3",
+   "question": "What is Marginal Propensity to Consume? State briefly any three features of Marginal Propensity to Consume.",
+   "answer": "MPC is the addition to household consumption expenditure resulting from a unit increase in income: MPC = ΔC/ΔY. Features: (i) its value always lies between 0 and 1 (0 < MPC < 1); (ii) according to Keynes's psychological law, MPC tends to fall as income rises; (iii) MPC and MPS always sum to one (MPC + MPS = 1); (iv) MPC is higher at low levels of income and lower at high levels of income.",
+   "id": "eco-2021-q18",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 19,
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eco-p2c1",
+   "question": "Explain briefly any four features of Indian agriculture.",
+   "answer": "(i) Monsoon-dependent — a large part of the cropped area still depends on the uncertain south-west monsoon, making output unstable. (ii) Subsistence and fragmented — holdings are small and scattered, and much farming remains subsistence-level rather than fully commercial. (iii) Disguised unemployment — surplus labour exists in agriculture where the marginal productivity of labour is very low or near zero. (iv) Seasonal — farm work follows the cropping season and provides employment mainly in rural areas for part of the year. (v) Low productivity — yield per hectare is low compared with developed countries, though the sector still supports a large share of the population.",
+   "id": "eco-2021-q19",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 20,
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eco-p2c3",
+   "question": "Explain any two dimensions of sustainable development.",
+   "answer": "(i) Economic dimension — development requires growth and employment, but growth must be eco-friendly and its benefits widely shared; resources must be used so that the resource base is not degraded. (ii) Social dimension — sustainable development seeks equity: equal access to resources and opportunities, poverty removal, and better health and education for all sections. (iii) Environmental dimension — pollution must be controlled and renewable resources used no faster than they regenerate. (iv) Intergenerational equity — needs of the present must be met without compromising the ability of future generations to meet their own needs (Brundtland definition). (Any two, explained.)",
+   "id": "eco-2021-q20",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 21,
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eco-p2c4",
+   "question": "Explain any two drawbacks of economic planning.",
+   "answer": "(i) Lack of flexibility — plans rest on forecasts and assumptions; in a dynamic economy with changing conditions, targets often become unrealistic and require frequent revision. (ii) Bureaucratic delays and weak implementation — excessive controls, red tapism and corruption often cause plans to miss their targets. (iii) Difficulty in obtaining correct data — unreliable statistics make plan targets and evaluation inaccurate. (iv) Population growth erodes gains — the benefits of planning are partly offset by a growing population, keeping per capita gains low. (Any two, explained.)",
+   "id": "eco-2021-q21",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 22,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p1c3",
+   "choice": "Answer any three from questions 22 – 26.",
+   "question": "Explain any three components of aggregate demand.",
+   "answer": "Aggregate demand is the total demand for goods and services in an economy at a given price level. Components: (i) Private consumption demand (C) — expenditure of households on consumption goods; it depends mainly on disposable income and the marginal propensity to consume. (ii) Private investment demand (I) — expenditure of firms on capital goods such as machinery, buildings and stock; it depends on the rate of interest and expected profitability. (iii) Government expenditure (G) — spending by the government on goods, services and wages; it is a policy variable. (iv) Net exports (X − M) — exports minus imports; foreign demand for domestic goods adds to aggregate demand. In a closed economy AD = C + I + G; in an open economy AD = C + I + G + (X − M).",
+   "id": "eco-2021-q22",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 23,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p1c2",
+   "choice": "Answer any three from questions 22 – 26.",
+   "question": "Explain the precautions required to be taken while measuring national income through income method.",
+   "answer": "(i) Avoid double counting — only factor incomes (rent, wages, interest, profit) arising from current productive services should be added. (ii) Exclude transfer payments — old-age pensions, scholarships, gifts and doles are not factor incomes and are not included in national income. (iii) Exclude income from purely financial assets — interest on public debt and dividends on shares merely transfer ownership of existing income and do not represent new production. (iv) Exclude income from sale of second-hand goods — their value was counted when first produced. (v) Count only current year's income — income earned during the current year through productive services. (vi) Include imputed values — production for self-consumption (e.g., food grown by farmers for their own use, imputed rent of owner-occupied houses) should be included.",
+   "id": "eco-2021-q23",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 24,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p1c4",
+   "choice": "Answer any three from questions 22 – 26.",
+   "question": "Explain any three problems of barter exchange.",
+   "answer": "(i) Lack of double coincidence of wants — barter requires each person to have exactly what the other wants, which is rare and makes exchange difficult and time-consuming. (ii) Indivisibility of goods — some commodities (e.g., a bullock or a piece of land) cannot be divided into small units without losing value, so small-scale exchanges are impossible. (iii) No common measure of value — with many commodities there is no single unit in which prices can be expressed, leading to a large number of relative prices and confusion. (iv) Difficulty of storing value — many goods used in barter (grains, milk) perish or lose value, so wealth cannot be stored easily. (v) Divisibility of cost of transport — bulky or perishable goods cannot be carried conveniently over distance or time. (Any three.)",
+   "id": "eco-2021-q24",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 25,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p1c5",
+   "choice": "Answer any three from questions 22 – 26.",
+   "question": "Explain the three types of budget.",
+   "answer": "(i) Surplus budget — government receipts other than borrowings exceed its total expenditure (T > E). It is contractionary in effect and is used to control inflation; the surplus helps in debt reduction. (ii) Deficit budget — total expenditure exceeds receipts other than borrowings (E > T). It is expansionary and is used during deflation/recession to boost aggregate demand through more spending and/or lower taxes; the gap is financed by borrowing. (iii) Balanced budget — government receipts are equal to its expenditure (T = E). It is neither expansionary nor contractionary and suits a stable economy. Note: a 'balanced' budget need not mean zero overall deficit — borrowing requirements are treated as part of receipts.",
+   "id": "eco-2021-q25",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 26,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p1c5",
+   "choice": "Answer any three from questions 22 – 26.",
+   "question": "Explain any three contractionary monetary policy tools.",
+   "answer": "Contractionary (restrictive) monetary policy is used to check inflation by reducing money supply and credit. Tools: (i) Raise bank rate — the RBI increases the rate at which it lends to banks; borrowing becomes costlier, credit contracts and money supply falls. (ii) Raise repo rate — the rate at which banks borrow short-term funds from the RBI rises, discouraging borrowing and lending. (iii) Raise CRR (Cash Reserve Ratio) — banks must keep a larger fraction of their deposits as cash with the RBI, reducing their lendable funds. (iv) Raise SLR (Statutory Liquidity Ratio) — banks must hold a larger fraction of deposits as liquid assets (cash, gold, approved securities), restricting credit creation. (v) Open market operations (sell securities) — the RBI sells government securities, draining liquidity from the banking system and contracting money supply. (Any three.)",
+   "id": "eco-2021-q26",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 27,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p2c2",
+   "choice": "Answer any two from questions 27 – 29.",
+   "question": "Explain any three merits and three demerits of globalisation.",
+   "answer": "Merits: (i) Domestic firms gain access to larger markets and economies of scale. (ii) Inflows of foreign capital, technology and managerial skills (FDI/FII) boost production and efficiency. (iii) Consumers get a wider choice of goods at lower prices due to international competition. Demerits: (i) Multinational corporations of developed countries may dominate and squeeze out small domestic producers. (ii) Volatile capital flows ('hot money') make the economy vulnerable to external shocks and balance-of-payments crises. (iii) Benefits may not be evenly distributed, widening regional and social disparities, and domestic firms may lose cultural identity or pollute in the race to compete. (Three of each.)",
+   "id": "eco-2021-q27",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 28,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p2c3",
+   "choice": "Answer any two from questions 27 – 29.",
+   "question": "Explain any three significance of rural development.",
+   "answer": "(i) It raises agricultural productivity and farm incomes through credit, irrigation, technology and better markets, which in turn fuels overall economic growth and food security. (ii) It reduces rural poverty and unemployment by creating non-farm employment and building rural infrastructure (roads, electrification, markets). (iii) It narrows the urban–rural divide by balancing regional development and checking distress migration to cities. (iv) It improves the rural standard of living — education, health, housing and sanitation. (Any three.)",
+   "id": "eco-2021-q28",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 29,
+   "type": "LA-I",
+   "marks": 6,
+   "chapter": "eco-p2c5",
+   "choice": "Answer any two from questions 27 – 29.",
+   "question": "Discuss the occupational structure (employment growth) of India and China.",
+   "answer": "India: a very large share of workers (about two-fifths or more) remains engaged in agriculture, mostly as small cultivators and casual labour, though agriculture's share in GDP is much smaller — indicating low productivity and disguised unemployment; the organised/public sector historically absorbed limited labour, and the services sector has grown without a matching manufacturing employment boom. China: after economic reforms, labour shifted rapidly out of agriculture into export-oriented manufacturing and construction, making China the 'factory of the world'; urban wage employment grew fast and the occupational structure changed from agrarian to industrial at an unprecedented speed. Conclusion: China's manufacturing-led employment absorption is the key reason its growth and job creation outpaced India's services-led, slow-manufacturing transition. (Structural comparison; volatile year-specific figures intentionally avoided.)",
+   "id": "eco-2021-q29",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 30,
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eco-p1c3",
+   "option": "a",
+   "choice": "Internal choice: Q30 a. … Or b. …",
+   "question": "a. Explain how is equilibrium achieved through AD =AS approach with the help of a diagram.",
+   "answer": "Keynes determined the equilibrium level of national income where aggregate demand (AD) equals aggregate supply (AS). Diagram: take income/output (Y) on the X-axis and aggregate demand on the Y-axis; draw the AD schedule (C + I, rising with income) and the 45° line, which represents AS (output = income). The AD curve cuts the 45° line at point E, determining equilibrium output Y₀E. Adjustment: if output is less than Y₀E, AD exceeds AS — inventories are drawn down and firms expand production, pushing output up to equilibrium; if output is more than Y₀E, AD is less than AS — unsold stock piles up and firms cut production, pulling output down to equilibrium. Hence equilibrium is achieved at the point where AD = AS. (The same equilibrium is also given by the S = I approach.)",
+   "id": "eco-2021-q30a",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 30,
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eco-p1c2",
+   "option": "b",
+   "choice": "Internal choice: Q30 a. … Or b. …",
+   "question": "b. Explain the precautions required to be taken while measuring national income through value added/ product method.",
+   "answer": "(i) Avoid double counting — count only the value added at each stage of production (value of output minus value of intermediate inputs), or alternatively count only the value of final goods. (ii) Distinguish final goods from intermediate goods — only final goods and services are counted; intermediate goods used up in production are excluded. (iii) Count only current year's production — goods produced in earlier years are excluded. (iv) Exclude sale of second-hand goods — their value was already counted when first produced (but the commission/brokerage on such sales is a current service and is included). (v) Exclude transfer income — no production is involved. (vi) Include production for self-consumption — e.g., food grown by farmers for own use and imputed rent of owner-occupied houses. (vii) Include only legal/market production and imputed value of non-market production consistently.",
+   "id": "eco-2021-q30b",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 31,
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eco-p2c3",
+   "option": "a",
+   "choice": "Internal choice: Q31 a. … Or b. …",
+   "question": "a. Explain any four Poverty Alleviation Programmes undertaken by the Government of India.",
+   "answer": "(i) MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act, 2005) — provides at least 100 days of guaranteed wage employment per rural household, directly attacking rural poverty. (ii) SGSY (Swarna Jayanti Gram Swarozgar Yojana, 1999) — organised the rural poor into self-help groups and assisted them with income-generating employment away from agriculture (later subsumed under NRLM, 2011). (iii) Indira Awaas Yojana (1985) — provided financial assistance for construction of houses for Below Poverty Line families in rural areas (renamed PMAY-Gramin, 2016). (iv) National Social Assistance Programme (1995) — pension scheme for the elderly, widows, persons with disabilities and bereaved women, giving social security to the weakest sections. (v) Antyodaya Anna Yojana (2000-01) — targeted public distribution of food grains at highly subsidised rates for the 'poorest of the poor'. Note: the rationalised syllabus (2022-23) removed 'critical assessment' of poverty-alleviation programmes; the programmes remain valid background knowledge.",
+   "id": "eco-2021-q31a",
+   "year": 2021,
+   "source": "official"
+  },
+  {
+   "no": 31,
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eco-p2c2",
+   "option": "b",
+   "choice": "Internal choice: Q31 a. … Or b. …",
+   "question": "b. Explain trade and capital flows reforms undertaken in 1991.",
+   "answer": "Trade (current account) reforms: (i) Rupee became freely convertible on the current account (achieved in 1994 under Article VIII of the IMF Agreement), removing restrictions on trade-related payments. (ii) Import liberalisation — steep cuts in tariffs and abolition of quantitative restrictions and licensing on most imports. (iii) Export promotion — demerger of the EXIM policy, duty-drawback schemes, special economic zones and currency depreciation to encourage exports. (iv) Exchange-rate rationalisation — the multiple exchange-rate system was simplified and the rupee's value made more market-determined. Capital account reforms: (i) Foreign institutional/corporate investment was liberalised — FDI up to 51% (later raised) in priority industries was allowed under the automatic route, with FIPB approval beyond it. (ii) Foreign institutional investors (FIIs) were permitted to enter Indian capital markets. (iii) External commercial borrowings (ECB) by Indian firms were made easier and cheaper. (iv) Regulations on foreign investment in Indian companies and on Indian companies investing abroad were gradually relaxed. Overall: the reforms shifted the regime from import-substitution controls to openness, in sync with India's WTO membership (1995).",
+   "id": "eco-2021-q31b",
+   "year": 2021,
+   "source": "official"
+  }
+ ]
+}

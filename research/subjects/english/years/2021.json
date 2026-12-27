@@ -1,0 +1,380 @@
+{
+ "year": 2021,
+ "source": "official",
+ "sourceFile": "research/extracted/pyq-2021-english.txt",
+ "paperNote": "Header prints 'Full marks : 90' with 13 questions; sum of printed sub-marks is approx 87. Transcribed as printed.",
+ "questions": [
+  {
+   "id": "eng-2021-q1a",
+   "year": 2021,
+   "qno": "1(a)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch1",
+   "question": "How did Jean –Victor describe his stay with the chair mender?",
+   "answer": "[FLAG — chapter text not independently verifiable online; answer reconstructed from the chapter's exam-question trail. Verify against Orchids text.] Jean-Victor described his stay with Hardimont, the chair mender, as a period of hardship and humiliation in which he was treated less like a pupil and more like a drudge — yet it was also the school of his patience and self-respect. Hardimont, on learning about Jean-Victor's past, proved kind and eventually promised to help him (see 2025 Q2(a)), so Jean-Victor's recollection combines gratitude for the master's eventual generosity with the memory of a hard apprenticeship.",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2021-q1b",
+   "year": 2021,
+   "qno": "1(b)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch1",
+   "question": "What happened when the Duke threw away the rest of his bread into the mud?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] When the Duke contemptuously threw the remainder of his bread into the mud, the poor watched their food — which for them was life itself — trampled underfoot; the incident exposed the Duke's callous waste and indifference to the hunger of ordinary people, and it set in motion the chain of events that later bound the Duke and the soldier Jean-Victor together (the 'piece of bread' being the story's central symbol of charity, contempt and redemption).",
+   "confidence": "low — flagged for human review"
+  },
+  {
+   "id": "eng-2021-q1c",
+   "year": 2021,
+   "qno": "1(c)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch3",
+   "question": "How does the speaker describe the price women have paid for the brutality against them?",
+   "answer": "In 'A Voice for Freedom' the speaker (Ellen Johnson Sirleaf) describes the price women have paid for the brutality of war and oppression as the highest of any group: women have been systematically raped, mutilated, displaced from their homes, widowed and excluded from the very peace processes that decide their futures. Yet, she insists, the same women have also paid the price by refusing to be broken — mothers, wives and daughters of Liberia laid down their lives in non-violent protest (as Leymah Roberta Gbowee's women's movement did) until the guns fell silent. The price, then, is both suffering endured and courage offered: women have borne the brutality and simultaneously paid for peace with their own lives' risk."
+  },
+  {
+   "id": "eng-2021-q1d",
+   "year": 2021,
+   "qno": "1(d)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch5",
+   "question": "What brainwave struck Susan as she sat under the November tree?",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] As Susan sat under the November tree, the brainwave that struck her was the idea of learning to ride the motorbike herself — a decision born of her refusal to be seen as weak or left behind. Recalling her grandmother's stories of quiet persistence (the frog story), she resolved that her 'shine' came from within, and that with patience and practice she could master the machine on her own terms. This resolve set her on the path by which she earned the nickname 'Sunshine girl'."
+  },
+  {
+   "id": "eng-2021-q1e",
+   "year": 2021,
+   "qno": "1(e)",
+   "type": "VSA",
+   "marks": 2,
+   "chapter": "eng-ch7",
+   "question": "Why does Bill want to charge an extra amount in the ransom?",
+   "answer": "Bill wants an extra amount in the ransom because the kidnapped boy, Johnny Dorset ('Red Chief'), fought like a 'welter-weight cinnamon bear' during the abduction and hit Bill neatly in the eye with a piece of brick. As Bill climbs over the buggy wheel he quips, 'That will cost the old man an extra five hundred dollars' — i.e., the pain and injury inflicted by the boy justify raising the demand beyond the original two thousand dollars. (O. Henry, 'The Ransom of Red Chief'.)"
+  },
+  {
+   "id": "eng-2021-q2a",
+   "year": 2021,
+   "qno": "2(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch7",
+   "question": "Write the character sketch of the Red Chief.",
+   "answer": "The Red Chief — Johnny Dorset, ten-year-old only son of the respectable 'mortgage fancier' Ebenezer Dorset — is one of the most memorable characters in comic literature. Outwardly he is a formidable little savage: hair 'the colour of the cover of the magazine you buy at the news-stand', bas-relief freckles, a buzzard tail-feather stuck in his hair, and a vocabulary of war-whoops, scalping parties and burning at the stake. He christens himself 'Red Chief, the terror of the plains', calls Sam 'Snake-eye, the Spy' and pronounces death-sentences on his captives — Bill as 'Old Hank, the Trapper' is to be scalped at daybreak, and Sam is to be burned at the stake. He is ferocious in play: he kicks, bites, throws rocks, puts a red-hot boiled potato down Bill's back, and keeps the whole camp awake for hours.\n\nBut beneath the paint and the bravado the boy is simply an ordinary, lonely child. He hates school ('I hate to go to school... I don't have any fun at home'), he confounds his captives with a torrent of childish non-sequiturs ('Do oxen make any noise? Why are oranges round?'), and he begs not to be taken home. The reversal at the heart of the story is that his 'savagery' is so unbearable that his own father counter-offers two hundred and fifty dollars to take him back — the kidnappers end up paying for the privilege of releasing their victim. O. Henry thus sketches, with inimitable irony, a child so boisterous and so unhomelike that even professional criminals pray to be rid of him; the Red Chief is at once tyrant, tomboy and victim of his own boundless energy."
+  },
+  {
+   "id": "eng-2021-q2b",
+   "year": 2021,
+   "qno": "2(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch5",
+   "question": "Elaborate how Susan gave a befitting response to her neighbours.",
+   "answer": "[FLAG — chapter text not independently verifiable online; verify against Orchids text.] Susan's neighbours mocked and underestimated her, expecting her to fail at the motorbike and treating her ambition as ridiculous. Instead of answering with anger or retreat, Susan answered with action: she trained patiently, fell, got up, and finally rode the machine with competence and calm. Her 'befitting response' was therefore not a wordy retort but her visible success — she proved the doubters wrong by demonstrating that a girl could master the bike, and in doing so she turned ridicule into admiration. The neighbours who had laughed came to call her 'Sunshine girl', and Susan smiled, 'for she had understood where her shine came from' — from her own persistence, courage and self-belief. The episode is Susan's quiet vindication of every person society tells is 'not for this'."
+  },
+  {
+   "id": "eng-2021-q3a",
+   "year": 2021,
+   "qno": "3(I)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "Read the lines from the poem and answer: \"It is the star to every wandering bark, / Whose worth's unknown although his height be taken.\" — What does 'it' refer to?",
+   "passage": "It is the star to every wandering bark,\nWhose worth's unknown although his height be taken.",
+   "answer": "'It' refers to Love — the love the poet has defined in the preceding lines as the 'ever-fixed mark' that looks on storms and shakes them not. Love is the one sure star by which every wandering bark (ship) of life can steer."
+  },
+  {
+   "id": "eng-2021-q3b",
+   "year": 2021,
+   "qno": "3(I)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "What do you understand by the phrase 'wandering bark'?",
+   "passage": "It is the star to every wandering bark,\nWhose worth's unknown although his height be taken.",
+   "answer": "'Wandering bark' is an extended metaphor for the human soul/ship of life drifting without direction on the sea of existence; 'bark' (from Old English 'beorca', ship) suggests a vessel tossed on the waters of change and storm, needing a fixed star — Love — to guide it home."
+  },
+  {
+   "id": "eng-2021-q3c",
+   "year": 2021,
+   "qno": "3(I)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch2",
+   "question": "What poetic device does Shakespeare use here?",
+   "passage": "It is the star to every wandering bark,\nWhose worth's unknown although his height be taken.",
+   "answer": "Metaphor (extended astronomical metaphor): Love is directly compared to the guiding star (the Pole Star) and lovers/human lives to a 'wandering bark' (ship). Allusion to navigation/astronomy reinforces the metaphor."
+  },
+  {
+   "id": "eng-2021-q3d",
+   "year": 2021,
+   "qno": "3(II)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "Read the lines: \"I am not yet born; O fill me. / With strength against those who would freeze my humanity, / Would dragoon me into a lethal automaton, / Would make me a cog in a machine.\" — What is the speaker's plea in these lines?",
+   "passage": "I am not yet born; O fill me.\nWith strength against those who would freeze my humanity,\nWould dragoon me into a lethal automaton,\nWould make me a cog in a machine.",
+   "answer": "The unborn speaker prays to be filled with strength even before birth — strength to resist forces that would freeze his humanity, turn him into a heartless machine ('lethal automaton') or reduce him to a meaningless 'cog in a machine'. The plea is for the preservation of his human dignity, sensitivity and free individuality."
+  },
+  {
+   "id": "eng-2021-q3e",
+   "year": 2021,
+   "qno": "3(II)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "What does the speaker want to fight?",
+   "passage": "I am not yet born; O fill me.\nWith strength against those who would freeze my humanity,\nWould dragoon me into a lethal automaton,\nWould make me a cog in a machine.",
+   "answer": "The speaker wants to fight the dehumanising powers of a cruel, mechanised world — forces (tyranny, hatred, violence, materialism) that would freeze his humanity, coerce him ('dragoon' him) into mechanical obedience and erase his individual soul."
+  },
+  {
+   "id": "eng-2021-q3f",
+   "year": 2021,
+   "qno": "3(II)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch4",
+   "question": "What do 'lethal automaton' and 'a cog in a machine' signify?",
+   "passage": "I am not yet born; O fill me.\nWith strength against those who would freeze my humanity,\nWould dragoon me into a lethal automaton,\nWould make me a cog in a machine.",
+   "answer": "Both images signify dehumanisation: a 'lethal automaton' is a living person turned into a soulless, violent machine that kills without feeling; 'a cog in a machine' is a faceless, replaceable part of a huge indifferent system with no will, thought or identity of its own. Together they express the poet's fear of being born into a world that manufactures humans into instruments."
+  },
+  {
+   "id": "eng-2021-q3g",
+   "year": 2021,
+   "qno": "3(III)(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "Read the lines: \"When can their glory fade? / O the wild charge they made! / All the world wonder'd. / Honour the charge they made! / Honour the Light Brigade, / Noble six hundred!\" — Whose 'glory' is the poet referring to?",
+   "passage": "When can their glory fade?\nO the wild charge they made!\nAll the world wonder'd.\nHonour the charge they made!\nHonour the Light Brigade,\nNoble six hundred!",
+   "answer": "The poet refers to the glory of the six hundred soldiers of the Light Brigade who, obeying a blundered order, rode deliberately to their deaths against overwhelming odds. Their unquestioning courage and self-sacrifice constitute their imperishable glory."
+  },
+  {
+   "id": "eng-2021-q3h",
+   "year": 2021,
+   "qno": "3(III)(b)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "What is the world wondering over?",
+   "passage": "When can their glory fade?\nO the wild charge they made!\nAll the world wonder'd.\nHonour the charge they made!\nHonour the Light Brigade,\nNoble six hundred!",
+   "answer": "The whole world wonders over the 'wild charge' — the fearless, suicidal forward ride of the six hundred into the mouths of the enemy guns, and over the heroic discipline with which the soldiers met it."
+  },
+  {
+   "id": "eng-2021-q3i",
+   "year": 2021,
+   "qno": "3(III)(c)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch9",
+   "question": "The poem ends with a couple of commands. What do the speaker want the readers to do?",
+   "passage": "When can their glory fade?\nO the wild charge they made!\nAll the world wonder'd.\nHonour the charge they made!\nHonour the Light Brigade,\nNoble six hundred!",
+   "answer": "The closing imperative commands ('Honour the charge they made! Honour the Light Brigade, Noble six hundred!') ask readers — and the world — to remember and honour the brave six hundred: to celebrate their courage, keep their sacrifice alive in memory, and honour the glory that no blunder and no death can fade."
+  },
+  {
+   "id": "eng-2021-q4",
+   "year": 2021,
+   "qno": "4",
+   "type": "SA-II",
+   "marks": 4,
+   "chapter": "eng-ch2",
+   "question": "How is the central idea of the poem, 'Let Me Not To The Marriage Of True Minds' presented through different images?",
+   "answer": "Shakespeare's Sonnet 116 presents its central idea — that true love is constant, absolute and immovable — through a chain of astronomical and navigational images. (1) Love is 'the ever-fixed mark / That looks on tempests and is never shaken' — a headland or beacon that endures every storm, suggesting genuine love does not waver under adversity. (2) Love is 'the star to every wandering bark, / Whose worth's unknown although his height be taken' — the Pole Star by which ships steer: as a sailor may measure a star's altitude but never plumb its worth, so love's value exceeds all computation. (3) Love is set against time and change itself: it 'alters not when it alteration finds, / Or bends with the remover to remove', and the 'marriage of true minds' admits no impediments — love is therefore timeless, 'the star' whose worth is infinite. (4) Finally the poet stakes his whole credibility on this definition: 'If this be error and upon me prov'd, / I never writ, nor no man ever lov'd.' Through the images of the fixed mark, the guiding star and the unchangeable light, the sonnet establishes love as an absolute, time-defying spiritual force that no alteration, distance or calamity can dissolve."
+  },
+  {
+   "id": "eng-2021-q5a",
+   "year": 2021,
+   "qno": "5(a)",
+   "type": "VSA",
+   "marks": 1,
+   "chapter": "eng-ch10",
+   "question": "Read the lines: \"When that the poor have cried, Caesar hath wept; / Ambition should be made of sterner stuff: / Yet Brutus said he was ambitious; / And Brutus is an honourable man. / You all did see that on the Lupercal / I thrice presented him a kingly crown, / Which he did thrice refuse: Was this ambition?\" — What do you understand by the term 'ambitious' used for Caesar?",
+   "passage": "When that the poor have cried, Caesar hath wept;\nAmbition should be made of sterner stuff:\nYet Brutus said he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: Was this ambition?",
+   "answer": "In Antony's usage 'ambitious' means power-hungry — craving kingship and rule over Rome. He presents the word as a serious charge: to be 'ambitious' in this sense is to want to be king. But by juxtaposing it with Caesar's mercy (weeping for the poor) and his thrice-refused crown, Antony implies that the label is a slander — Caesar's alleged ambition is never proved."
+  },
+  {
+   "id": "eng-2021-q5b",
+   "year": 2021,
+   "qno": "5(b)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "'Ambition should be made of sterner stuff'. What is Antony referring to?",
+   "passage": "When that the poor have cried, Caesar hath wept;\nAmbition should be made of sterner stuff:\nYet Brutus said he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: Was this ambition?",
+   "answer": "Antony refers to Caesar's demonstrated tenderness: when the poor cried out, Caesar wept. A truly ambitious man — one hungry for absolute power — 'should be made of sterner stuff', i.e., hard, unfeeling and pitiless. Since Caesar showed a man's soft, compassionate heart, the charge of ambition rings false. Antony is subtly reminding the Romans that a weeping Caesar cannot be the monster Brutus claimed he was."
+  },
+  {
+   "id": "eng-2021-q5c",
+   "year": 2021,
+   "qno": "5(c)",
+   "type": "SA-I",
+   "marks": 2,
+   "chapter": "eng-ch10",
+   "question": "Why, according to you, might Caesar have refused the kingly crown?",
+   "passage": "When that the poor have cried, Caesar hath wept;\nAmbition should be made of sterner stuff:\nYet Brutus said he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: Was this ambition?",
+   "answer": "Plausible reasons, drawn from the play and Antony's insinuations: (i) Caesar may have genuinely loved the Roman populace and feared the hatred and instability that the title of king would bring — the Romans hated kings (Tarquin the Proud); (ii) he may have been playing the political game, enjoying the acclamation while testing Roman appetite for monarchy; (iii) he may have believed himself more safe and powerful as dictator than as king, since a king could be easily attacked. Antony's rhetorical question 'Was this ambition?' suggests Caesar's refusal was proof of his loyalty to Rome — yet Antony himself secretly craved power, so the refusal only intensified the conspirators' fear."
+  },
+  {
+   "id": "eng-2021-q6a",
+   "year": 2021,
+   "qno": "6(a)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Give a detailed character sketch of the Otis twins.",
+   "answer": "The Otis twins — christened, with the family's 'moment of patriotism', after the Star-Spangled Banner tradition and usually called 'The Star and Stripes' — are two delightful American boys whose irrepressible spirits turn Canterville Chase into a hunting ground for their ghost. They are 'delightful boys' and, with the exception of their father, 'the only true republicans of the family'.\n\nPhysically they are small, white-robed schoolboys — at one moment the twin images of two 'little white-robed figures' flinging open a door and sending a pillow whizzing past the ghost's head. Yet they are fearless, mischievous and devastatingly practical. Armed with pea-shooters, they 'at once discharged two pellets' on the ghost when he crashes into the hall in a suit of armour, with 'that accuracy of aim which can only be attained by long and careful practice on a writing-master'. They stretch strings across the dark corridor so the ghost trips; they build a butter-slide from the Tapestry Chamber to the top of the oak staircase, causing the ghost, disguised as 'Black Isaac', to fall severely; they strew the passages with nutshells nightly in wait for him; and they shriek 'BOO!' at a corpse-snatcher ghost so effectively that he vanishes into an unlit iron stove and has to escape through the flues and chimneys.\n\nTheir humour is entirely unmalicious — they are schoolboys at play, and the ghost's 'feelings' are the joke. When Virginia returns from her night with the ghost they caper and shriek, 'Except on the Ghost! except on the Ghost!' and execute a wild war-dance. Wilde uses the twins as chief instruments of his satire: the robust, noisy, commercial-age America that treats the terrors of the old feudal world as a game. Defeated, mocked and finally driven to seek peace, the ghost is undone less by any exorcism than by two boys with pea-shooters, butter-slides and nutshells — the triumph of American practical joking over three centuries of aristocratic terror."
+  },
+  {
+   "id": "eng-2021-q6b",
+   "year": 2021,
+   "qno": "6(b)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Describe in detail the funeral service arranged for Sir Simon, the ghost.",
+   "answer": "Four days after the ghost's death, a funeral started from Canterville Chase at about eleven o'clock at night — a wonderfully impressive spectacle arranged with old-world magnificence for a ghost who had been tormenting the house for three centuries.\n\nThe hearse was drawn by eight black horses, each carrying on its head a great tuft of nodding ostrich-plumes, and the leaden coffin was covered by a rich purple pall embroidered in gold with the Canterville coat-of-arms. By the side of the hearse and the coaches walked the servants with lighted torches. Lord Canterville was chief mourner, having come specially from Wales; he sat in the first carriage with little Virginia. Next came the United States Minister and his wife, then Washington and the three boys, and in the last carriage rode Mrs. Umney — it being felt that, as she had been frightened by the ghost for more than fifty years of her life, she had a right to see the last of him.\n\nA deep grave was dug in the corner of the churchyard, just under the old yew-tree, and the service was read in the most impressive manner by the Rev. Augustus Dampier. When the ceremony was over, the servants, according to an old Canterville custom, extinguished their torches; and as the coffin was being lowered into the grave, Virginia stepped forward and laid upon it a large cross made of white and pink almond-blossoms. As she did so the moon came out from behind a cloud and flooded the little churchyard with its silent silver, and from a distant copse a nightingale began to sing. Thinking of the ghost's description of the Garden of Death, Virginia's eyes became dim with tears, and she hardly spoke a word during the drive home. The tombstone later bore only Sir Simon's initials and the verse from the library window — 'When a golden girl can win prayer from out the lips of sin... then shall all the house be still and peace come to Canterville.'"
+  },
+  {
+   "id": "eng-2021-q6c",
+   "year": 2021,
+   "qno": "6(c)",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch11",
+   "question": "Why is Mr. Otis reluctant to let Virginia keep the jewels and what reason does Lord Canterville give to convince Mr. Otis to accept the jewels?",
+   "answer": "Mr. Otis is reluctant because the jewels — magnificent above all, a ruby necklace with old Venetian setting, a superb specimen of sixteenth-century work — are of enormous value, and he feels 'considerable scruples' about letting a child keep them. He argues to Lord Canterville that in England 'mortmain is held to apply to trinkets as well as to land', so the jewels are, or should be, family heirlooms of the Cantervilles; his daughter is 'merely a child' with 'but little interest in such appurtenances of idle luxury'; and such 'vain gauds and toys' are completely out of place among people brought up on 'the severe, and I believe immortal, principles of Republican simplicity'.\n\nLord Canterville refuses, giving several reasons: (i) Virginia 'rendered my unlucky ancestor, Sir Simon, a very important service', and the family is much indebted to her for her 'marvellous courage and pluck' — the jewels are clearly hers; (ii) if he were heartless enough to take them from her, 'the wicked old fellow would be out of his grave in a fortnight, leading me the devil of a life'; (iii) nothing is an heirloom 'that is not so mentioned in a will or legal document', and the existence of these jewels had been quite unknown — he has no more claim to them than Mr. Otis's butler; (iv) when Virginia grows up she will be pleased to have pretty things to wear; and (v) most legally, Mr. Otis himself 'took the furniture and the ghost at a valuation', so anything belonging to the ghost passed at once into his possession by purchase — 'whatever activity Sir Simon may have shown in the corridor at night, in point of law he was really dead'. The good-natured peer stays firm, and Virginia keeps the jewels; in the spring of 1890, when the young Duchess of Cheshire was presented at court, 'her jewels were the universal theme of admiration'."
+  },
+  {
+   "id": "eng-2021-q7",
+   "year": 2021,
+   "qno": "7",
+   "type": "SA-II",
+   "marks": 9,
+   "chapter": "eng-ch12",
+   "question": "Unlike India, a student in the US is not eligible for postgraduate study, unless he has completed four years of undergraduate study. This criteria holds true for any foreign national too. For Indian students seeking to study in the US, this is a problem. Majority of bachelor's degree courses here are of three years's duration, except the professional courses like engineering and medicine. So the advice is to put in an extra year of study. As in undergraduate study, the admission process begins 18 months prior to getting enrolled in a university. While applying for a postgraduate course, one has to keep in mind the high degree of improbability of securing a master's level admission in a field that is remotely connected to the undergraduate field of study. Those who do choose such an option, must clear some minimum prerequisites in the opted major... (passage continues on GRE, subject tests, TOEFL, subject choices, financial assistance) ...Based on your reading of the passage, answer the following questions: (a) Under what condition a student in the US can be admitted to postgraduate study? (1) (b) What is the problem faced by the Indian students seeking to study in the US? (2) (c) Write down the methodology of GRE. (2) (d) What specific purpose does the 'Subject Test' involve? (2) (e) Students can get financial aid too. What is the basis of this aid? (2) — II. Give the synonyms of the words from the passage: (a) To get registered (b) mandatory (c) scope (3x1=3)",
+   "passage": "Unlike India, a student in the US is not eligible for postgraduate study, unless he has completed four years of undergraduate study. This criteria holds true for any foreign national too. For Indian students seeking to study in the US, this is a problem. Majority of bachelor's degree courses here are of three years's duration, except the professional courses like engineering and medicine. So the advice is to put in an extra year of study.\n\nAs in undergraduate study, the admission process begins 18 months prior to getting enrolled in a university. While applying for a postgraduate course, one has to keep in mind the high degree of improbability of securing a master's level admission in a field that is remotely connected to the undergraduate field of study. Those who do choose such an option, must clear some minimum prerequisites in the opted major. The prerequisites deal with subjects taught at the undergraduate level in the concerned subject.\n\nOne has to be particularly careful about the universities one applies to. Though the general trend is to apply to the Ivy League universities, \"students carry one percent chance of selection, considering the flood of applications from students the world over\", says Vijaya Rao, educational counselor, USEFI, New Delhi. Hence, one must apply to the lesser ranked universities as well. One can seek advice from USEFI on this issue.\n\nOnce the ball has been set rolling with the admission procedure, one needs to take the GRE (Graduate Record Examination) general test, a requirement for all graduate programme except MBA and related management degrees. The exam measures a candidate's verbal, quantitative and analytical reasoning. The duration of the exam is three and a half hours, divided into seven sections - verbal, quantitative and analytical - carries a maximum score to GRE general, there is a GRE subject also.\n\nThe total testing time for each subject is two hours and fifty minutes and only one subject test can be taken on any given test date. The test is not mandatory, though some universities, especially engineering schools, ask for the subject test scores. The purpose of the subject test is to measure knowledge and understanding of subject matter basic to graduate study in specific fields. TOEFL (Test of English as a Foreign Language), however, remains a compulsory exam for a university admission.\n\nOne can choose from 16 subjects ranging from biochemistry, cell and molecular biology, biology, computer science, economics, education, engineering, geology, history, mathematics, music, English literature, physics, political science, psychology to sociology.\n\nThe range of financial assistance at the graduate level is very broad. One might be awarded fellowships, scholarships and grants. These awards are usually decided on the basis of merit and competition for them is high. No service to the university or faculty is required in return. Unfortunately foreign students, except in rare cases, are not eligible for such assistance in the first year of admission. Teaching assistantships provide for full or partial tuition waivers. The recipients have to provide the institution with some specified amount of undergraduate teaching. Some teaching assistantships are limited to grading papers, monitoring lab readings and so on.",
+   "answers": {
+    "a": "A student in the US can be admitted to postgraduate study only if he has completed four years of undergraduate study; the condition holds for foreign nationals as well.",
+    "b": "Most Indian bachelor's degree courses are of three years' duration (except professional courses like engineering and medicine), whereas US postgraduate admission requires four years of undergraduate study. Indian students therefore face the problem of ineligibility and are advised to put in an extra year of study.",
+    "c": "The GRE (Graduate Record Examination) general test is required for all graduate programmes except MBA and related management degrees. It measures a candidate's verbal, quantitative and analytical reasoning, lasts three and a half hours and is divided into seven sections. A GRE subject test also exists; each subject test lasts two hours and fifty minutes and only one subject test can be taken on a given test date.",
+    "d": "The purpose of the subject test is to measure the candidate's knowledge and understanding of subject matter basic to graduate study in specific fields. It is not mandatory, though some universities — especially engineering schools — ask for subject test scores.",
+    "e": "Financial aid at the graduate level (fellowships, scholarships, grants) is decided on the basis of merit; competition for them is high, and no service to the university or faculty is required in return. Foreign students are usually ineligible in the first year. Teaching assistantships, which provide full or partial tuition waivers, require the recipient to give a specified amount of undergraduate teaching (e.g., grading papers, monitoring lab readings)."
+   },
+   "synonyms": {
+    "a_to_get_registered": "to get enrolled / to be admitted",
+    "b_mandatory": "compulsory / required",
+    "c_scope": "range / extent"
+   }
+  },
+  {
+   "id": "eng-2021-q8",
+   "year": 2021,
+   "qno": "8",
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eng-ch13",
+   "question": "Read the following passage and prepare notes on the contents of the passage and summarize in about 80 words using the notes that you have made: (passage on how animals defend themselves — fighting with weapons, protective coverings, escape, playing dead, staying still) 5+3=8",
+   "passage": "When an animal is attacked by an enemy, there are various ways in which it can defend itself. Many animals use the defense of staying and fighting. These animals may be equipped with special weapons such as claws, sharp teeth, tusks or beaks which they use in attacking the predators. Snakes like the python and the boa constrictor and other large snakes have strong coiling bodies which they can wrap around the enemy so as to cut off its air supply. Still other fighting animals have chemical weapons such as those used by insects, snakes and even the skunk.\n\nOther animals use the defense of some sort of protective outside covering. Turtles and clams have shells into which they can withdraw, and the armadillo has an armour-like skin that covers its vulnerable parts when it curls up into a ball. The porcupine has sharp quills as its protection from predators.\n\nAttempting to escape from the enemy is a defense used by many animals under attack. The antelope, horse, deer and ostrich find that running away is their best defence, because they can usually outrun their predators in both speed and distance. Others, particularly small animals, find that their best defense is fleeing to a protected spot, such as a hole in the ground or dense foliage where the enemy cannot get them.\n\nAnother defence is playing dead. The opossum is famous for this trick; hopefully the predator will lose interest if it thinks the intended prey is already dead.\n\nOne last method of defence is not doing anything at all. If the animal stays very still, it may blend into the background and hence go undetected. Many birds, deer and even toads fall into this last category.",
+   "modelNotes": {
+    "title": "Defences of Animals",
+    "I_introduction": [
+     "Animals attacked by enemies use various self-defence methods"
+    ],
+    "II_fighting": [
+     "Special weapons: claws, sharp teeth, tusks, beaks",
+     "Large snakes (python, boa constrictor): coiling bodies cut off enemy's air supply",
+     "Chemical weapons: used by insects, snakes, skunk"
+    ],
+    "III_protective_coverings": [
+     "Turtles, clams: withdraw into shells",
+     "Armadillo: armour-like skin when curled into ball",
+     "Porcupine: sharp quills"
+    ],
+    "IV_escape": [
+     "Fast runners (antelope, horse, deer, ostrich): outrun predators in speed and distance",
+     "Small animals: flee to protected spots — holes, dense foliage"
+    ],
+    "V_playing_dead": [
+     "Opossum famous for this trick",
+     "Hope: predator loses interest if prey seems dead"
+    ],
+    "VI_staying_still": [
+     "Blending into background to go undetected",
+     "Birds, deer, toads use this method"
+    ]
+   },
+   "modelSummary": "When attacked, animals defend themselves in various ways. Some fight with natural weapons like claws, teeth, tusks, coiling bodies or chemicals. Others rely on protective coverings — shells, armoured skin or quills. Many escape: the swift outrun predators, while small animals hide in holes or foliage. The opossum plays dead to make predators lose interest, and some animals simply stay very still, blending into the background to escape detection. Thus animals use weapons, coverings, speed, cunning or camouflage to survive."
+  },
+  {
+   "id": "eng-2021-q9",
+   "year": 2021,
+   "qno": "9",
+   "type": "LA-I",
+   "marks": 5,
+   "chapter": "eng-ch14",
+   "question": "Crossword Higher Secondary School, Phek, requires an English teacher for Higher Secondary section. Draft an advertisement for the Situation Vacant column to be published in a local newspaper. Or — Read the following paragraph and express your opinion in not more than 100 words on whether you agree or disagree with the ideas mentioned in it: 'It is crazy to wear high-heeled sandals...'",
+   "modelAnswerA": "CLASSIFIED — SITUATION VACANT\n\nCrossword Higher Secondary School, Phek, requires a qualified and experienced English Teacher for the Higher Secondary section. Candidates must be Graduates in English with B.Ed.; those with NET/SET qualification and prior teaching experience will be preferred. The teacher should be proficient in English language and literature, committed to the All India/State Council curriculum, and able to conduct co-curricular language activities. Salary as per state norms. Applications with detailed bio-data and copies of certificates should reach the Head of the Institution, Crossword Higher Secondary School, Phek, within fifteen days of the publication of this advertisement.\n\n— The Principal",
+   "modelAnswerB": "I disagree with the views given in the paragraph. While high-heeled sandals can indeed cause loss of balance, the writer exaggerates the danger: injuries from heels are avoidable with sensible heel heights, sturdy designs and cautious walking. Millions of people, including professionals, walk, stand and even run comfortably in moderate heels; ankle injuries are far more common in unstable flat sandals and worn-out footwear. Moreover, fashion is not merely frivolous — well-chosen heels boost posture, confidence and professional appearance, and for many women they are part of cultural and ceremonial dress. The real issue is not heels themselves but poor fit and overuse. Instead of declaring heels 'crazy', wearers should choose comfortable, well-fitted pairs and use them judiciously. Blanket condemnation ignores individual choice and the genuine benefits of well-designed footwear.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2021-q10",
+   "year": 2021,
+   "qno": "10",
+   "type": "LA-I",
+   "marks": 7,
+   "chapter": "eng-ch15",
+   "question": "You are Michael, a staff reporter for a local daily. You have witnessed a fire accident in Central Market, Dimapur. Write a report in about 150-200 words. Or — Write an article in about 200 words on the topic, 'The impact of Advertisement on the younger generations'.",
+   "modelAnswerA": "FIRES BREAK OUT IN CENTRAL MARKET; TRADERS WAIL LOSS OF MILLIONS\n\nBy Michael, Staff Reporter\n\nDimapur, [Date]: A fire that broke out in the early hours of yesterday at Central Market, Dimapur's busiest trading hub, reduced dozens of shops to ashes before being brought under control at dawn.\n\nThe blaze, apparently started by a short circuit in one of the ground-floor godowns, spread rapidly because narrow lanes blocked fire-tender access. Shopkeepers said the fire alarm system had been non-functional for months. Dozens of stalls containing clothing, electronics and provisions were gutted; initial estimates of loss run into several crores of rupees.\n\nWitnesses described scenes of panic as traders poured out of their shops carrying bundles of goods. The Dimapur Fire Station rushed four tenders to the spot; civilians formed buckets chains to save neighbouring shops. Fortunately, no casualty was reported, though two firemen were hospitalised for smoke inhalation.\n\nMarket association president, speaking to this daily, condemned the 'lethargic' municipal maintenance of hydrant points and promised full cooperation with the inquiry commission constituted by the deputy commissioner. Traders have demanded temporary relief and rehabilitation in the rebuilt market.\n\nThe district administration has announced ex-gratia compensation for the affected families and ordered a safety audit of all market complexes in the city.",
+   "modelAnswerB": "THE IMPACT OF ADVERTISEMENT ON THE YOUNGER GENERATIONS\n\nWalking through any shopping mall or scrolling through any social-media feed, a young person today is surrounded by advertising — an average child now sees thousands of ads every day. Its impact on the younger generation is vast, and largely one-directional.\n\nThe positive effects are real. Advertising informs young consumers about new products, health campaigns, educational opportunities and government schemes; it funds the free apps, websites and content that young people consume daily; and clever, creative campaigns can inspire aspirations, reading habits and even entrepreneurship.\n\nYet the darker side dominates. Advertisements equate happiness with buying: the latest phone, sneaker or soft drink becomes a passport to popularity. This manufactures endless wants a student cannot afford, breeding frustration, materialism and, often, debt among young adults. Food and cola ads quietly fuel the obesity epidemic. Beauty filters and slimming-product ads attack self-esteem, pushing teenagers — girls especially — toward body image disorders. And because young minds cannot yet detect persuasive intent, they absorb ad claims as truth.\n\nThe remedy is not banning ads, impossible in a free media, but teaching media literacy in schools: how ads work, who pays for them, and what they omit. A young generation that can decode advertising can enjoy its creativity without becoming its customers for life.",
+   "note": "Both alternatives transcribed; answer provided for each."
+  },
+  {
+   "id": "eng-2021-q11",
+   "year": 2021,
+   "qno": "11",
+   "type": "LA-II",
+   "marks": 8,
+   "chapter": "eng-ch16",
+   "question": "Write a letter to the manager of a bookstore in Guwahati, asking him to supply textbooks for class XII science stream of your school, Highhope School Wokha. Mention that you shall make the payment on delivery of the books. (8)",
+   "modelAnswer": "Highhope School\nWokha, Nagaland\n\nDated: [any date]\n\nTo\nThe Manager\nM/s Eastern Book House\nGS Road, Guwahati, Assam — 781001\n\nSub: Supply of Class XII Science stream textbooks — reg.\n\nSir,\n\nI am writing on behalf of Highhope School, Wokha, a reputed institution of this district, to request you to supply textbooks for the Class XII Science stream for the academic session [year]. We require the prescribed titles in Mathematics, Physics, Chemistry, Biology and English, as per the latest CBSE/State syllabus, together of a working year — say, forty sets of each title. Kindly quote your best terms, including applicable discounts on bulk orders and the delivery schedule.\n\nOur school requires the books to reach our store at Wokha on or before [date], so that distribution to students can commence with the new session. Please let us know the total cost at your earliest convenience.\n\nWe propose to make the payment in full by crossing a bank draft in your favour on delivery and verification of the goods at our school.\n\nLooking forward to your early reply.\n\nYours faithfully,\nFor Highhope School, Wokha\n[Name]\nPurchasing In-charge / Head of the Science Department",
+   "note": "Business/order letter format: sender's address, date, receiver's designation and address, subject, salutation, body (requirement, quantity, terms, delivery, payment), complimentary close."
+  },
+  {
+   "id": "eng-2021-q12",
+   "year": 2021,
+   "qno": "12",
+   "type": "VSA",
+   "marks": 5,
+   "chapter": "eng-ch17",
+   "question": "Rewrite the following as directed: (a) Mike____(learn) to drive by next month. (Future perfect Tense) (b) Jumbo _______(go) to the supermarket. (Simple Future Tense) (c) I am going to bed early. (Past Perfect Tense) (d) David has worked on the book for a few years. (Present Perfect Continuous Tense) (e) I will read all evening. (Past Continuous Tense) 5x1=5",
+   "answers": {
+    "a": "Mike will have learned to drive by next month. (Future Perfect: will + have + past participle — action completed before a future time.)",
+    "b": "Jumbo will go to the supermarket. (Simple Future: will + base form.)",
+    "c": "I had gone to bed early. (Past Perfect: had + past participle — an action completed before another past action/time.)",
+    "d": "David has been working on the book for a few years. (Present Perfect Continuous: has/have + been + -ing — action begun in the past and continuing into the present.)",
+    "e": "I was reading all evening. (Past Continuous: was/were + -ing — action in progress at a past time.)"
+   }
+  },
+  {
+   "id": "eng-2021-q13",
+   "year": 2021,
+   "qno": "13",
+   "type": "VSA",
+   "marks": 5,
+   "chapter": "eng-ch19",
+   "question": "Fill in the blanks with correct modals: (a) Kriti ____to pay her debts. (b) They______ sell their car because they are in dire need of money. (c) Martha_____ apply for the position soon. (d) _____I assist you? (e) Samantha _____not lose any more weight, she is already slim. 5x1=5",
+   "answers": {
+    "a": "Kriti has to pay her debts. ('has to' — obligation arising from circumstances.)",
+    "b": "They have to / must sell their car because they are in dire need of money. (necessity)",
+    "c": "Martha should apply for the position soon. (advice — 'should'; 'must' also acceptable as strong recommendation)",
+    "d": "Shall I assist you? / Can I assist you? ('Shall I...?' — polite offer of help, standard with first person)",
+    "e": "Samantha need not / doesn't need to lose any more weight, she is already slim. (absence of obligation — 'need not' or 'doesn't have to')"
+   }
+  }
+ ]
+}
