@@ -4,8 +4,8 @@
   "description": "NBSE Class 12 Commerce board prep: PYQs, repeated & expected questions, notes, quizzes, mock tests.",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#fdf6f0",
-  "theme_color": "#7c2d4e",
+  "background_color": "#faf7f2",
+  "theme_color": "#9d2e5d",
   "icons": [
     {
       "src": "icon.svg",
