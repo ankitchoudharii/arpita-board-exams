@@ -175,14 +175,18 @@ function countdownHTML() {
 function startCountdownTicker() {
   clearInterval(window.__cdTimer);
   window.__cdTimer = setInterval(() => {
-    const el = $('[data-cd="d"]');
-    if (!el) return clearInterval(window.__cdTimer);
+    const dEl = $('[data-cd="d"]');
+    if (!dEl) return clearInterval(window.__cdTimer);
     const diff = EXAM_DATE - Date.now();
     if (diff <= 0) return;
-    $('[data-cd="d"]').textContent = Math.floor(diff / 86400000);
-    $('[data-cd="h"]').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, "0");
-    $('[data-cd="m"]').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
-    $('[data-cd="s"]').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, "0");
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    dEl.textContent = d;
+    $('[data-cd="h"]').textContent = String(h).padStart(2, "0");
+    $('[data-cd="m"]').textContent = String(m).padStart(2, "0");
+    $('[data-cd="s"]').textContent = String(s).padStart(2, "0");
   }, 1000);
 }
 
@@ -200,17 +204,11 @@ function chapterStats(ch) {
   const rep = (ch.repeated || []).length;
   const exp = (ch.expected || []).length;
   const mcq = (ch.mcqs || []).length;
-  
-  // Calculate revision percentage
-  const revisedCount = (ch.notes ? Object.keys(ch.notes.reduce((acc, n) => {
-    // This is a placeholder - actual revision tracked via progress store
-    return acc;
-  }, {}).length || 0);
-  
+
   const totalChapters = ch.coverage ? ch.coverage.topicsInSyllabus : null;
   const topicsWithQuestions = ch.coverage ? ch.coverage.topicsWithQuestions : 0;
   const pct = totalChapters && topicsWithQuestions ? Math.round(100 * topicsWithQuestions / totalChapters) : null;
-  
+
   return { pyq, rep, exp, mcq, pct };
 }
 
@@ -218,7 +216,6 @@ function coveragePct(ch) {
   const c = ch.coverage;
   if (!c || !c.topicsInSyllabus) return null;
   const pct = Math.round((100 * (c.topicsWithQuestions || 0)) / c.topicsInSyllabus);
-  // Also return revised percentage if available
   return { pct, topicsInSyllabus: c.topicsInSyllabus, topicsWithQuestions: c.topicsWithQuestions || 0 };
 }
 
@@ -268,10 +265,20 @@ async function viewHome() {
       ${streak > 1 ? `<p class="info-line" style="margin-top:8px">🔥 ${streak}-day study streak — keep it going!</p>` : ""}
     </div>
     <div class="grid-2">${cards}</div>
-    
-  <div class="fab" id="reviseFab" style="display:none">
-    <button class="btn primary block">Mark All as Revised</button>
-  </div>${footerHTML()}`;
+  `;
+
+  const fab = document.getElementById('reviseFab');
+  if (fab) {
+    const hash = location.hash.replace(/^#\//, '');
+    fab.style.display = hash.startsWith('subject/') ? 'block' : 'none';
+    if (fab.onclick && typeof fab.onclick === 'function') {
+      fab.onclick();
+    }
+  }
+
+  if (typeof window.viewHomeRefresh === 'function') window.viewHomeRefresh();
+
+  ${footerHTML()}
   startCountdownTicker();
 }
 
@@ -288,10 +295,12 @@ async function viewSubjects() {
         <div><div class="sc-name">${esc(m.name)}</div><div class="sc-marks">${esc(m.marks)}</div></div>
       </div></a>`;
   }
+  const fab = document.getElementById('reviseFab');
+  if (fab) {
+    fab.style.display = 'none';
+  }
   app.innerHTML = `${headerHTML("Subjects")}<div class="grid-2">${rows}</div>
-  <div class="fab" id="reviseFab" style="display:none">
-    <button class="btn primary block">Mark All as Revised</button>
-  </div>${footerHTML()}`;
+  ${footerHTML()}`;
 }
 
 /* ================= view: subject ================= */
@@ -328,7 +337,7 @@ async function viewSubject(subjId) {
 
   const legacyRows = (data.legacySyllabus || [])
     .map(
-      (ch) => `<a class="chapter-row" href="#/subject/${subjId}/ch/${ch.id}/pyq">
+      (ch) => `<a class="chapter-row legacy" href="#/subject/${subjId}/ch/${ch.id}/pyq">
       <div class="ch-num">🕰</div>
       <div class="ch-main">
         <div class="ch-name">${esc(ch.name)}</div>
@@ -354,10 +363,100 @@ async function viewSubject(subjId) {
     </div>
     ${legacyRows ? `<div class="card"><h2>🕰 Legacy Syllabus (Archive)</h2><p class="info-line" style="margin-bottom:8px">These appeared in older papers but are <b>not</b> in the 2027 syllabus — kept for reference only.</p>${legacyRows}</div>` : ""}
     <a class="btn primary block" href="#/subject/${subjId}/mock">🎯 Full Mock Test</a>
-    
+
   <div class="fab" id="reviseFab" style="display:none">
     <button class="btn primary block">Mark All as Revised</button>
   </div>${footerHTML()}`;
+
+  // Update FAB with chapter checkmarks
+  setTimeout(() => {
+    const fab = document.getElementById('reviseFab');
+    if (fab) {
+      const hash = location.hash.replace(/^#\//, '');
+      fab.style.display = hash.startsWith('subject/') ? 'block' : 'none';
+      if (hash.startsWith('subject/')) {
+        const parts = hash.slice(8).split('/');
+        if (parts.length >= 2) {
+          const subjId = parts[0];
+          const revisedList = loadStore().revised?.[subjId] || [];
+          const rows = document.querySelectorAll('.chapter-row');
+          let allRevised = true;
+
+          rows.forEach((row) => {
+            // Get chapter ID from the link href
+            const link = row.querySelector('a');
+            if (link && !link.classList.contains('legacy')) {
+              const hrefParts = link.getAttribute('href').split('/');
+              const chId = hrefParts[hrefParts.length - 1];
+              if (chId) {
+                const isRev = revisedList.includes(chId);
+                if (!isRev) allRevised = false;
+                const check = row.querySelector('.ch-check');
+                if (check) check.textContent = isRev ? '📗' : '';
+              }
+            }
+          });
+
+          const btn = fab.querySelector('button');
+          if (btn) {
+            btn.textContent = allRevised ? '✅ All Done!' : 'Mark All as Revised';
+          }
+
+          fab.onclick = () => {
+            const s = loadStore();
+            s.revised = s.revised || {};
+            let allMarked = true;
+
+            rows.forEach((row) => {
+              const link = row.querySelector('a');
+              if (link && !link.classList.contains('legacy')) {
+                const hrefParts = link.getAttribute('href').split('/');
+                const chId = hrefParts[hrefParts.length - 1];
+                if (chId) {
+                  const list = s.revised[subjId] || (s.revised[subjId] = []);
+                  const i = list.indexOf(chId);
+                  if (i < 0) {
+                    list.push(chId);
+                  } else {
+                    allMarked = false;
+                  }
+                }
+              }
+            });
+
+            saveStore(s);
+
+            // Re-render
+            if (parts.length >= 2) {
+              router();
+            }
+
+            // Update FAB state
+            const newFab = document.getElementById('reviseFab');
+            if (newFab) {
+              const rows = document.querySelectorAll('.chapter-row');
+              let allRev = true;
+              rows.forEach((row) => {
+                const link = row.querySelector('a');
+                if (link && !link.classList.contains('legacy')) {
+                  const hrefParts = link.getAttribute('href').split('/');
+                  const chId = hrefParts[hrefParts.length - 1];
+                  if (chId) {
+                    const revList = s.revised[subjId] || [];
+                    if (!revList.includes(chId)) allRev = false;
+                  }
+                }
+              });
+              const btn = newFab.querySelector('button');
+              if (btn) {
+                btn.textContent = allRev ? '✅ All Done!' : 'Mark All as Revised';
+              }
+            }
+          };
+        }
+      }
+    }
+  }, 100);
 }
 
 /* ================= view: chapter ================= */
@@ -409,7 +508,6 @@ async function viewChapter(subjId, chId, tab = "notes") {
     <div style="margin-top:16px">
       <button class="btn ${read ? "ghost" : "green"} block" id="revToggle">${read ? "📗 Revised — tap to unmark" : "✅ Mark chapter as revised"}</button>
     </div>
-    
   <div class="fab" id="reviseFab" style="display:none">
     <button class="btn primary block">Mark All as Revised</button>
   </div>${footerHTML()}`;
@@ -456,9 +554,6 @@ function renderNotes(ch) {
 }
 
 function qaBlock(q, opts = {}) {
-  // Support two data shapes:
-  //  - question-level: { question, answer, type, marks, year, pattern }
-  //  - topic-level (English repeats): { topic, note, years }
   const qText = q.question || q.topic || "";
   const note = q.pattern || q.note || "";
   const badges = [
@@ -654,7 +749,7 @@ async function viewMockSetup(subjId) {
     </div>
     <button class="btn primary block" id="startMock">Start mock test (3:00:00) ⏱</button>
     <a class="btn ghost block" style="margin-top:10px" href="#/subject/${subjId}">← Back</a>
-    
+
   <div class="fab" id="reviseFab" style="display:none">
     <button class="btn primary block">Mark All as Revised</button>
   </div>${footerHTML()}`;
@@ -673,7 +768,6 @@ function buildMockPaper(data) {
     for (const q of ch.expected || [])
       if (q.question && q.answer) pool.written.push({ ...q, marks: q.marks || 4, chapter: ch.name, type: q.type || "SA-I", source: q.source });
   }
-  // Blueprint-shaped paper: 10 MCQ + 8×2 + 5×4 + 3×6 + 2×8 (generic NBSE commerce shape)
   const shape = [
     { label: "Section A — MCQs (10 × 1)", pick: () => shuffle(pool.mcq).slice(0, 10), kind: "mcq", marks: 1 },
     { label: "Section B — Short Answer I (8 × 2)", pick: () => shuffle(pool.written.filter((q) => (q.marks || 0) <= 2)).slice(0, 8), kind: "written", marks: 2 },
@@ -684,7 +778,6 @@ function buildMockPaper(data) {
   const sections = [];
   for (const s of shape) {
     let qs = s.pick();
-    // backfill from any remaining pool if a band is thin
     if (qs.length < (s.label.match(/\((\d+)/)?.[1] || 0)) {
       const used = new Set(qs.map((q) => q.question));
       const extra = shuffle(pool[s.kind === "mcq" ? "mcq" : "written"].filter((q) => !used.has(q.question)));
@@ -829,7 +922,6 @@ function finishMock(timedOut) {
           mcqCorrect++;
           mcqMarks += marks;
         }
-        // colour reveal
         const opts = $$(`#mockq-${qid} .mock-mcq-opt`);
         opts.forEach((b, i) => {
           b.disabled = true;
@@ -876,10 +968,9 @@ function finishMock(timedOut) {
     </div>
     <a class="btn primary block" href="#/subject/${st.subjId}">← Back to ${esc(st.subjId)}</a>
     <a class="btn ghost block" style="margin-top:10px" href="#/">🏠 Home</a>
-    
   <div class="fab" id="reviseFab" style="display:none">
     <button class="btn primary block">Mark All as Revised</button>
-  </div>${footerHTML()}`;
+  </div>${footerHTML()}
   window.scrollTo(0, 0);
 }
 
@@ -933,7 +1024,6 @@ async function viewProgress() {
     </div>
     <div class="card"><h2>📚 By subject</h2>${subjRows || '<div class="empty-note">Nothing yet.</div>'}</div>
     <div class="card"><h2>🎯 Recent mock tests</h2>${mockRows || '<div class="empty-note">No mock tests yet — take your first one! 💪</div>'}</div>
-    
   <div class="fab" id="reviseFab" style="display:none">
     <button class="btn primary block">Mark All as Revised</button>
   </div>${footerHTML()}`;
@@ -962,113 +1052,5 @@ async function router() {
   }
 }
 
-
-  // Floating Action Button for Revise
-  const fab = document.getElementById('reviseFab');
-  if (fab) {
-    // Show FAB on subject pages
-    const hash = location.hash.replace(/^#\/?, '');
-    const isSubject = hash.startsWith('subject/');
-    fab.style.display = isSubject ? 'block' : 'none';
-    
-    fab.onclick = () => {
-      const hash = location.hash.replace(/^#\/?, '');
-      const parts = hash.split('/');
-      if (parts[0] === 'subject' && parts[1]) {
-        const subjId = parts[1];
-        const revisedList = loadStore().revised?.[subjId] || [];
-        const rows = document.querySelectorAll('.chapter-row:not(.legacy)');
-        let allRevised = true;
-        
-        rows.forEach(row => {
-          const chId = row.dataset && row.dataset.chapterId ? row.dataset.chapterId : null;
-          if (chId) {
-            const isRev = revisedList.includes(chId);
-            if (!isRev) allRevised = false;
-            const check = row.querySelector('.ch-check');
-            if (check) check.style.display = isRev ? 'block' : 'none';
-          }
-        });
-        
-        // Update button text
-        const btn = fab.querySelector('button');
-        if (btn) {
-          btn.textContent = allRevised ? 'Mark All Revised' : 'Mark All as Revised';
-        }
-      }
-    };
-  }
 window.addEventListener("hashchange", router);
 router();
-  // Ensure home view renders on load
-  setTimeout(() => { if (!document.getElementById("app").innerHTML) viewHome(); }, 100);
-  // Ensure home view renders on load
-  setTimeout(() => { if (!document.getElementById("app").innerHTML) viewHome(); }, 100);
-
-
-/**
- * Toggle all chapters as revised/unrevised for the current subject
- */
-function toggleAllRevised() {
-  const hash = location.hash.replace(/^#\/?, "");
-  const parts = hash.split("/");
-  if (parts[0] !== "subject" || !parts[1]) return;
-  
-  const subjId = parts[1];
-  const revisedKey = "arpita_board_hub_v1";
-  const revisedList = JSON.parse(localStorage.getItem(revisedKey) || "{}").revised || {};
-  
-  // Get all chapter rows (excluding legacy)
-  const rows = document.querySelectorAll(".chapter-row:not(.legacy)");
-  const fab = document.getElementById("reviseFab");
-  
-  let allRevised = true;
-  
-  rows.forEach((row, i) => {
-    const chId = row.getAttribute("data-chapter-id");
-    if (chId) {
-      const isRev = revisedList[chId];
-      if (!isRev) allRevised = false;
-      
-      // Update checkmark visibility
-      const check = row.querySelector(".ch-check");
-      if (check) {
-        check.style.display = isRev ? "block" : "none";
-      }
-    }
-  });
-  
-  // Update FAB text
-  if (fab) {
-    const btn = fab.querySelector("button");
-    if (btn) {
-      btn.textContent = allRevised 
-        ? "Mark All as Revised" 
-        : "Mark All Revised";
-    }
-  }
-  
-  // Save to storage
-  saveStore({ revised: revisedList });
-
-// Ensure home view renders on load
-setTimeout(() => {
-  const app = document.getElementById("app");
-  if (!app || !app.innerHTML.trim()) {
-    // If app is empty, try to load home view
-    viewHome();
-  }
-}, 500)
-}
-// Wait for DOM to load, then ensure router runs
-document.addEventListener('DOMContentLoaded', () => {
-  // Force router to run and wait for home view
-  router().then(() => {
-    // Ensure home view is visible
-    const app = document.getElementById('app');
-    if (app && app.innerHTML.trim() === '') {
-      // If app is empty, load home view manually
-      viewHome().then().catch(e => console.error(e));
-    }
-  }).catch(e => console.error(e));
-});

@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash
 # Build: copy subject data JSONs into site/ and generate the manifest.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
