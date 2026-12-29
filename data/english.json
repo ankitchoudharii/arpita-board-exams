@@ -387,24 +387,38 @@
       ],
       "expected": [
         {
-          "question": "Expect a 5-mark LA-I question with internal choice (Blueprint 2027: 1(5)*), most likely on Jean-Victor's character or the significance of the title/bread episode.",
-          "rationale": "Highest-frequency chapter in PYQs (asked all 5 years); blueprint weightage 5 marks; the two most-repeated angles are Jean-Victor's character and the title's symbolism.",
+          "question": "Write a detailed character sketch of Jean-Victor. What does his act of volunteering in place of Duke Henri de Hardimont reveal about his moral stature?",
+          "answer": "Jean-Victor, the orphan soldier in François Coppée's 'A Piece of Bread', is a portrait of quiet nobility shaped by hardship. Born into poverty, he fondly remembers the few kindnesses of his childhood and speaks with mixed feelings of suffering and gratitude about his apprenticeship under Hardimont, the chair mender. Though his trade was one 'by which no man can support himself', he developed deep admiration for his master's honesty and eventual promise of help.\n\nWhen the Franco-Prussian War brings him face to face with Duke Henri de Hardimont — the aristocrat who once contemptuously threw the rest of his bread into the mud — Jean-Victor carries no bitterness. Later, when the Duke stands in desperate need of someone to take his place in a perilous duty, Jean-Victor voluntarily steps forward.\n\nThis act reveals three defining traits:\n1. Gratitude and loyalty: He honours the memory of Hardimont's goodness and refuses to let hatred govern him.\n2. Moral courage: He willingly risks his life for a social superior who had once humiliated the poor.\n3. True nobility of spirit: In reversing the roles of giver and receiver, Jean-Victor proves that dignity lies in character and compassion rather than aristocratic birth.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates LA-I 1(5)*. Character of Jean-Victor and his volunteering act are the highest-frequency angles across 2021–2025 PYQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Possible 2-mark VSA on Hardimont's promise or the Duke's behaviour with the bread.",
-          "rationale": "Short questions on this chapter appeared in 2021 (bread episode) and 2025 (Hardimont's promise).",
-          "confidence": "medium",
+          "question": "Justify the title 'A Piece of Bread' with special reference to the episode where the Duke throws his bread into the mud.",
+          "answer": "The title 'A Piece of Bread' is deeply symbolic and central to the plot, theme, and moral reversal of Coppée's story. In wartime, bread represents basic survival, human solidarity, and charity. When Duke Henri de Hardimont contemptuously throws the remainder of his bread into the mud, he displays aristocratic waste and callous indifference toward the starving poor. The discarded piece of bread crystallises the wide gulf between the privileged class and struggling commoners like Jean-Victor.\n\nYet the same humble piece of bread becomes the emotional bridge between the two men. For Jean-Victor, who grew up hungry and valued every morsel, the sight leaves an unforgettable mark — not of revenge, but of moral awakening. When circumstances later bring the Duke low and dependent on the soldier's sacrifice, Jean-Victor repays contempt with mercy.\n\nThus, the title captures both the story's central incident and its core message: bread withheld in arrogance exposes moral poverty, while the spirit of sharing and forgiveness turns a simple piece of bread into a lasting bond between a duke and a soldier.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Title justification and the bread-in-the-mud episode recurred in 2021 and 2023 as prime OR choices.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch1-3",
-          "question": "What does the title A Piece of Bread signify about the storys central theme? Justify your answer.",
-          "answer": "The title A Piece of Bread signifies the story as the bond between a duke and a soldier. Bread stands for life itself: what the Duke throws carelessly into the mud is, for the hungry poor, existence. The Dukes contemptuous waste exposes the moral gulf between aristocrat and common people, while the soldier who has known hunger, served as Hardimonts apprentice, and remembers his childhood understands breads true worth. Later, when fate places the Duke in the soldiers power, the bread-memory teaches Jean-Victor mercy, and his act of volunteering in place of the Duke becomes the bread of charity returned: the poor man feeding the man who spurned the poor. The title works on every level as a literal object, as a symbol of class contempt and human solidarity, and as a measure of the transformation both men undergo. A title so small contains the whole morality: one piece of bread, given or withheld, decides whether men become brothers or strangers.",
+          "question": "Compare and contrast the worlds of Duke Henri de Hardimont and Jean-Victor. How does the story use the Franco-Prussian War to challenge class prejudice?",
+          "answer": "François Coppée sets 'A Piece of Bread' during the Franco-Prussian War to expose the hollowness of rigid class divisions. Before the war, Duke Henri de Hardimont inhabits a world of privilege, comfort, and casual waste — symbolised by his arrogant act of throwing leftover bread into the mud. In contrast, Jean-Victor's early life is marked by hunger, poverty, and gruelling labour as an apprentice to Hardimont the chair mender, struggling in a trade that barely sustains a man.\n\nThe war acts as a great leveller. On the battlefield, titles and wealth lose their power to protect a man; courage, endurance, and brotherhood become the true currencies of worth. When the Duke is vulnerable and requires aid, it is the former apprentice — the very class the Duke once overlooked — who volunteers in his place.\n\nThrough this reversal, Coppée asserts that true nobility is moral, not hereditary. While the aristocrat exhibits indifference in times of plenty, the poor soldier demonstrates charity, loyalty, and self-sacrifice in times of crisis.",
           "marks": 5,
           "type": "LA-I",
-          "rationale": "Blueprint 2027: 1 LA-I question of 5 marks with internal choice (1(5)*). Highest-frequency chapter in PYQs (asked all 5 years). Blueprint weightage 5 marks. The two most-repeated angles are Jean-Victors character and the titles symbolism.",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Theme of class, war, and dignity offers a strong alternative long-answer angle.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How did Jean-Victor's memories of his childhood and his admiration for Hardimont the chair mender shape his character as a soldier?",
+          "answer": "Jean-Victor's moral strength as a soldier did not appear suddenly on the battlefield; it was forged in his childhood and apprenticeship. Despite poverty and hunger, he cherished fond memories of his early days, keeping his capacity for affection and hope alive rather than letting deprivation turn him cynical.\n\nHis stay with Hardimont, the chair mender, was filled with hardship — he later described the craft as 'this trade by which no man can support himself'. Yet he remembered his master with mixed feelings of hardship and deep gratitude. When Hardimont learned about Jean-Victor's difficult past, he showed compassion and promised to help him. That genuine kindness planted a lifelong sense of admiration and respect in the young apprentice.\n\nThese early experiences taught Jean-Victor endurance, humility, and the value of human empathy. Consequently, as a soldier facing the harshness of war, he retains a generous heart capable of rising above social resentment and making the noble sacrifice of volunteering for the Duke.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Integrates the recurring short-answer facts on Hardimont (2021, 2023, 2025) and childhood memories (2022) into a full 5-mark synthesis.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -785,24 +799,47 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on imagery/device or meaning (Blueprint 2027: MCQ 1(1)), e.g., on 'ever-fixed mark', 'wandering bark', or the rhyme scheme.",
-          "rationale": "Blueprint assigns one MCQ; the chapter has appeared with MCQs in 2024-2025 patterns.",
+          "question": "In Sonnet 116, Shakespeare describes true love as 'the star to every wandering bark'. What does the phrase 'wandering bark' refer to?",
+          "answer": "Option (b) — A lost or drifting ship on the sea. (Explanation: 'Bark' is a poetic word for a ship; here it symbolises human lives or lovers tossed by the storms of life, guided by constant love like sailors guided by the Pole Star.)",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Imagery meaning questions are the top MCQ pattern for Sonnet 116.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 4-mark LA question with internal choice on how the central idea is presented through images, or on love vs time.",
-          "rationale": "Blueprint 1(4)*; the 'images' question was asked in 2021 and 2025 and the 'time' angle in 2023 — a 2027 paper will rotate among these.",
+          "question": "What is the rhyme scheme of Shakespeare's Sonnet 116 ('Let Me Not To The Marriage Of True Minds')?",
+          "answer": "Option (a) — ABAB CDCD EFEF GG. (Explanation: Like all English/Shakespearean sonnets, it consists of three quatrains and a concluding heroic couplet in iambic pentameter.)",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Form and rhyme scheme are frequently tested in 2024–2025 MCQ rotations.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch2-3",
-          "question": "How does Shakespeare present love triumph over time in Sonnet 116? Refer to at least three poetic images in your answer.",
-          "answer": "Shakespeare presents love as triumphant over time through images: (1) Love is the ever-fixed mark That looks on tempests and is never shaken a beacon enduring every storm, love does not waver under adversity. (2) Love is the star to every wandering bark Whose worth unknown although his height be taken the Pole Star by which ships steer; loves value exceeds all computation. (3) Love alters not when alteration finds, Or bends with the remover to remove: love is timeless, the marriage of true minds admits no impediments. (4) The poet stakes credibility: If this be error and upon me proved, I never writ, nor no man ever lovd. Through fixed mark, guiding star and unchangeable light, love is established as an absolute, time-defying spiritual force.",
+          "question": "How does Shakespeare present the central idea of 'Let Me Not To The Marriage Of True Minds' through vivid imagery?",
+          "answer": "In Sonnet 116, Shakespeare defines true love as absolute, constant, and untouched by change or time. To make this abstract ideal concrete, he uses two powerful nautical images:\n1. 'An ever-fixed mark': Love is compared to a lighthouse or rocky headland that 'looks on tempests and is never shaken'. Storms (conflicts, trials, or misfortune) cannot dislodge genuine love.\n2. 'The star to every wandering bark': Love is likened to the Pole Star guiding drifting ships ('wandering barks') across the sea. Though sailors can measure its altitude ('his height be taken'), its true worth remains immeasurable.\n\nBy contrasting these enduring landmarks with the fleeting beauty of 'rosy lips and cheeks' vulnerable to Time's 'bending sickle', Shakespeare visually proves that true love is a permanent guiding force.",
           "marks": 4,
           "type": "LA-I",
-          "rationale": "Blueprint 1(4)*; images question asked in 2021 and 2025; time angle in 2023. 2027 will rotate among these. Central idea presented through different images appeared in 2021 (4 marks) and 2025 (4 marks) virtually the same question.",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. The central idea via imagery question appeared in 2021 and 2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain Shakespeare's view of the relationship between true love and Time in Sonnet 116. What does 'Love's not Time's fool' mean?",
+          "answer": "In Sonnet 116, Shakespeare personifies Time as a ruthless reaper carrying a 'bending sickle' that destroys youth and physical beauty ('rosy lips and cheeks'). Physical attraction inevitably fades within Time's compass. However, true love stands outside Time's control.\n\nThe metaphor 'Love's not Time's fool' means that true love is not a plaything, victim, or jester controlled by Time's passing hours and weeks. It does not weaken, alter, or decay as people grow old; instead, it 'bears it out even to the edge of doom' — enduring steadfastly until the Day of Judgement.\n\nBy concluding that he stakes his entire poetic truth on this claim ('I never writ, nor no man ever loved'), Shakespeare elevates true love into an eternal spiritual union rather than a temporary emotion.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. The love vs. Time angle was asked in 2023 and rotates strongly for 2027.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Comment on the poetic devices and the significance of the closing couplet in Sonnet 116.",
+          "answer": "Shakespeare enriches Sonnet 116 with precise poetic devices:\n1. Metaphor: 'marriage of true minds' (spiritual union), 'ever-fixed mark' (steadfast beacon), 'star to every wandering bark' (guiding Pole Star).\n2. Personification: Time is personified as a reaper wielding a 'bending sickle' and Love as resisting being 'Time's fool'.\n3. Polyptoton / Repetition: 'alters not when it alteration finds' and 'bends with the remover to remove' reinforce permanence through echoing sound.\n4. Alliteration: 'marriage… minds', 'bends… remover', 'compass come'.\n\nIn the closing heroic couplet — 'If this be error and upon me proved, / I never writ, nor no man ever loved' — Shakespeare makes a bold, hyperbolical wager. He stakes his entire identity as a poet and the very existence of human love on the truth of his definition, giving the sonnet an unforgettable, authoritative seal.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Poetic devices and closing couplet analysis cover the remaining syllabus angle.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -1110,25 +1147,48 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on a fact from the lesson — e.g., who won the Nobel Peace Prize 2011 with Sirleaf, or which activist is called 'Mother of Revolution'.",
-          "rationale": "Blueprint MCQ 1(1); both 2024 and 2025 used fact MCQs from this chapter.",
+          "question": "Who was awarded the 2011 Nobel Peace Prize alongside Ellen Johnson Sirleaf for leading the Women of Liberia Mass Action for Peace?",
+          "answer": "Option (b) — Leymah Roberta Gbowee. (Note: Tawakkul Karman of Yemen was the third co-laureate in 2011, recognised for women's rights and non-violent struggle.)",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Factual recall of Sirleaf and Gbowee frequently anchors the MCQ slot.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 2-mark VSA on Sirleaf's message — e.g., the challenges women face, or the wants of the youth.",
-          "rationale": "Blueprint VSA 1(2); these angles were asked in 2022, 2023 and 2024.",
+          "question": "Which historic political office did Ellen Johnson Sirleaf hold in Liberia after the 2005 elections?",
+          "answer": "Option (c) — President of Liberia (Africa's first elected female head of state; took office in January 2006 and re-elected in 2011).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Key biographical fact about the speaker in 'A Voice for Freedom'.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch3-3",
-          "question": "What are the key themes of Ellens Johnson Sirleaf A Voice for Freedom as presented in the lesson?",
-          "answer": "The lesson presents themes of democracy, human rights, and political freedom through Sirleafs journey from imprisonment to presidency. Key themes: (1) struggle for democratic governance against authoritarian rule, (2) role of women in leadership and peacebuilding, (3) personal sacrifice and national reconciliation, (4) importance of free speech and civic engagement. Connected to Sirleafs experiences as Liberias first elected female president (2006-2018), Nobel Peace Prize 2011 co-laureate, and work in governance reform empowering marginalized communities. Freedom requires continuous vigilance and participation.",
-          "marks": 4,
-          "type": "SA-II",
-          "rationale": "Sirleaf A Voice for Freedom appears every year (2021 Q1, 2022 Q1, 2023 Q3, 2024 Q1, 2025 Q3). 2025 MCQ options reference KarmanMaathai. Case-study version asked in 2024. High probability for 2027 given blueprint Unit XI (Consumer Protection, 6 marks) overlap.",
-          "confidence": "medium",
+          "question": "According to 'A Voice for Freedom', what price have women paid during wartime brutality, and how have they also paid the price for peace?",
+          "answer": "During armed conflict, women suffer systematic brutality including violence, displacement, widowhood, and exclusion from formal peace negotiations. Yet women also pay the price for peace through tireless non-violent sacrifice — staging protests, sit-ins, and prayer vigils, risking personal safety to demand an end to bloodshed and rebuild torn communities.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Directly reflects 2021 Q1(c) pattern.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State two major challenges that women around the world continue to face, as highlighted in the lesson.",
+          "answer": "1. Structural inequality: Women still face unequal access to education, fair pay, and economic opportunities, leaving many trapped in poverty.\n2. Under-representation and violence: They remain largely excluded from political decision-making and leadership roles while continuing to confront gender-based violence.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Reflects 2023 Q2(a) short-answer rotation.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How did Leymah Gbowee contribute to ending the Second Liberian Civil War?",
+          "answer": "Leymah Gbowee united thousands of Christian and Muslim women under the Women of Liberia Mass Action for Peace. Through courageous, sustained non-violent protests — including public sit-ins, marches, and prayer vigils — she pressured warring factions to negotiate, paving the way for peace and the historic 2005 democratic elections.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Covers 2024 Q2(a) angle on collective female agency.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1514,15 +1574,39 @@
       ],
       "expected": [
         {
-          "question": "Expect a 4-mark LA question with internal choice on the message/theme of the poem — likely rotating between 'message to the readers' (2023) and the 'world devoid of love' angle (2025).",
-          "rationale": "Blueprint LA-I 1(4)*; the chapter carries a 4-mark question every cycle.",
+          "question": "Discuss the central theme of Louis MacNeice's 'Prayer Before Birth'. Why does the poet choose an unborn child as the speaker?",
+          "answer": "Written in the shadow of the Second World War, 'Prayer Before Birth' is a passionate protest against totalitarianism, war, violence, and the dehumanisation of modern society. Its central theme is the desperate plea to preserve human innocence, individuality, and moral conscience in a world driven by cruelty, bureaucracy, and hatred.\n\nMacNeice chooses an unborn child as the speaker because the unborn represents pure potential — completely free from prejudice, corruption, and learned malice. By voicing fears of being turned into a 'cog in a machine' or a 'lethal automaton' before birth even occurs, the child dramatically exposes how hostile the adult world is to human dignity. The dramatic monologue thus functions as a haunting warning to every generation to protect humanity before society corrupts it.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Central theme and dramatic persona are primary 4-mark angles.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Possible extract-based 1-markers (in the MCQ slot under the 2024-25 pattern) on 'lethal automaton', 'cog in a machine', or the 'white light'.",
-          "rationale": "Extract questions appeared in all five years; the 2027 blueprint's MCQ column suggests MCQ-format testing.",
-          "confidence": "medium",
+          "question": "Explain the imagery of nature and the 'white light' in 'Prayer Before Birth'. What role does the speaker want them to play?",
+          "answer": "In the second stanza of the prayer, the unborn child asks God for the nurturing embrace of nature: 'water to dandle me, grass to grow for me, trees to talk to me, sky to sing to me, birds and a white light in the back of my mind to guide me'.\n\nHere, nature is personified as a caring, protective mother — water gently rocks ('dandles') the child like a baby, while trees and sky offer companionship and joy. This warm organic world contrasts sharply with the cold, mechanical world of bureaucrats, walls, and deadly weapons.\n\nThe 'white light in the back of my mind' symbolises moral purity, inner conscience, hope, and spiritual guidance. The child prays that this inner light will steer it safely through deceit and darkness once it enters human society.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Connects the 2024 MCQ image ('caring mother') into a complete 4-mark analysis.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What does the unborn child mean by pleading not to be made 'a cog in a machine' or 'a lethal automaton'? Why is this warning relevant today?",
+          "answer": "The phrase 'a cog in a machine' symbolises a faceless, replaceable worker stripped of personal identity, emotions, and free will inside a rigid bureaucratic or totalitarian system. Similarly, 'a lethal automaton' refers to a human being conditioned into a soulless killing machine — obeying destructive orders without empathy or moral reflection.\n\nBoth metaphors capture MacNeice's terror of wartime dehumanisation, where propaganda and blind obedience turn ordinary people into instruments of violence. This warning remains deeply relevant today in an age of hyper-efficiency, algorithmic control, social conformity, and automated warfare, reminding us that progress without empathy threatens to erase what makes us truly human.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Key dehumanisation metaphors are high-probability exam targets.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why does the unborn child ask God to 'rehearse me' and 'forgive me' in 'Prayer Before Birth'? What final choice does the poem affirm?",
+          "answer": "The unborn child asks God to 'rehearse me / In the parts I must play and the cues I must take' because human society resembles a cruel stage filled with hypocrisy — old men lecturing, bureaucrats hectoring, lovers laughing, and children cursing. The child feels unprepared to survive without losing goodness.\n\nLater, the child asks God to 'forgive me / For the sins that in me the world shall commit', recognising that evil is often socially forced upon individuals, turning them into unwilling accomplices of society's crimes.\n\nYet the poem does not end in passive despair. The speaker affirms one final free choice: to stand among 'those men who have loved and suffered' and never to turn away in indifference — asserting that love and empathy remain the ultimate defence of humanity.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Completes full coverage of the poem's dramatic structure.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1835,25 +1919,48 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on a fact/quality — e.g., Susan's qualities, the source of her 'shine', or grandma's story.",
-          "rationale": "Blueprint MCQ 1(1); 2025 used exactly such an MCQ.",
+          "question": "Which of the following sets of qualities best describes Susan in Deepa Kiran's 'Sunshine Susan'?",
+          "answer": "Option (a) — Strong-willed, smart, courageous, and spriteful. (She is NOT dainty or dominant; her strength comes from persistence and self-belief.)",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Mirrors the 2025 Q1(c) character-quality MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 2-mark VSA on Susan's achievement, grandma's inspiration, or the neighbours' change of attitude.",
-          "rationale": "Blueprint VSA 1(2); these angles rotate every year.",
+          "question": "What lesson did Susan's grandmother teach her through the frog story?",
+          "answer": "Option (c) — Patient, repeated effort and persistence decide success, not innate talent or luck.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Directly reflects 2025 Q2(b) focus on Grandma's frog story.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch5-3",
-          "question": "What qualities does Nehru identify as essential for human civilisation progress, and how does he warn against the misuse of scientific power?",
-          "answer": "Nehru identifies the human minds curiosity, spirit of enquiry, and desire to explore as essential forces propelling civilisation forward. However, he warns that scientific power without wisdom and moral responsibility leads to destruction: Science has been diverted into producing terrible weapons to kill fellow humans and destroy the very civilisation built with immense labour. Knowledge must always be guided by imagination, humanity, and moral responsibility. Humanity has often misused this power, turning scientific achievements into instruments of war and destruction, especially in the two World Wars. Knowledge divorced from wisdom threatens civilisation itself.",
-          "marks": 5,
-          "type": "LA-I",
-          "rationale": "Sunshine Susan appears every year (2021 Q2, 2022 Q1, 2023 Q2, 2024 Q1, 2025 Q2). Ved Mehta attribution could NOT be verified and is flagged in-record. Content (motorcycle, frog story, qualities MCQ) is PYQ-evidenced. 2025 Q2b tests similar themes. Blueprint Unit A (Nature and Significance, 8 marks) has overlap.",
-          "confidence": "medium",
+          "question": "How did Susan give a befitting response to her mocking neighbours?",
+          "answer": "Instead of arguing or giving in to her neighbours' ridicule over a girl learning to ride a motorbike, Susan answered with quiet action and visible success. She practised tirelessly despite falls, fear, and self-doubt until she mastered the motorbike — silencing her critics and earning their admiration as the 'Sunshine girl'.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Covers 2021 Q2(b) angle on ridicule vs. competence.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why is Grandma called the driving force of Susan's life?",
+          "answer": "Grandma nurtured Susan's confidence with warmth and wisdom. Through simple, memorable tales like the frog story — about a little frog reaching its goal by never stopping — she taught Susan to convert frustration and fear into steady persistence, giving her the inner courage to chase her dream.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Covers 2024 Q3(b) angle on Grandma's mentorship.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "\"Sunshine girl\", everybody said and Susan smiled for she had understood where her shine came from. Where did Susan's shine really come from?",
+          "answer": "Susan's 'shine' did not come merely from the neighbours' praise or the novelty of riding a motorbike. It came from within — from her own self-belief, courage, resilience after falling, and quiet determination to break stereotypes and finish what she began.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Covers the recurring 2022 Q1(c) title-line question.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2195,14 +2302,47 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on meaning/device — e.g., who 'you' is, what 'fresh thoughts' represent, or the blight.",
-          "rationale": "Blueprint MCQ 1(1); extract MCQs dominate this chapter's recent appearances.",
+          "question": "In Gerard Manley Hopkins's 'Spring and Fall', what does the word 'unleaving' mean in the line 'Over Goldengrove unleaving'?",
+          "answer": "Option (b) — Losing or shedding leaves (the onset of autumn, symbolising decay and passing time).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Vocabulary/coined-word MCQs dominate Hopkins's poem.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 3-mark SA question on the central theme (mortality/the fall of man) — rotating between 'unleaving' (2024) and 'central theme' (2022).",
-          "rationale": "Blueprint SA-II 1(3)*; theme questions asked in 2022 and 2024.",
+          "question": "In 'Spring and Fall', what is 'the blight man was born for' that Margaret is unconsciously mourning?",
+          "answer": "Option (d) — Human mortality and the inevitable sorrow/decay stemming from the Fall of Man (death and loss).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). High-frequency extract MCQ target.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Elucidate the central theme of 'Spring and Fall: To a Young Child'.",
+          "answer": "The central theme of Hopkins's poem is the inevitability of human mortality and the awakening of sorrow. Watching young Margaret weep over autumn leaves falling in Goldengrove, the adult speaker recognises that nature's cycle reflects human life — moving from the 'spring' of childhood innocence to the 'fall' of ageing and death.\n\nAlthough Margaret thinks she cries simply for the trees, her innocent heart intuitively senses 'the blight man was born for': the universal curse of decay and death. Hopkins suggests that growing up does not remove grief; rather, it transforms unconscious sorrow into conscious understanding ('It is Margaret you mourn for').",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Central theme rotates steadily (asked 2022, 2024).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does the speaker contrast a child's reaction to autumn with that of an older person?",
+          "answer": "In childhood, Margaret's 'fresh thoughts' feel the loss of Goldengrove's leaves with raw, immediate sympathy, even though she cannot yet name the deeper reason for her tears. Her grief is pure and instinctual.\n\nThe speaker warns, however, that 'as the heart grows older / It will come to such sights colder', eventually refusing to 'spare a sigh / Though worlds of wanwood leafmeal lie'. Experience dulls outward sensitivity to falling leaves. Yet maturity brings painful self-awareness: instead of merely crying for nature, the adult will 'weep and know why' — understanding that all sorrow ultimately springs from human mortality.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Key contrast in stanza 2–3.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Comment on Hopkins's distinctive poetic craft and coined vocabulary in 'Spring and Fall'.",
+          "answer": "Hopkins creates haunting beauty through compressed diction, sound, and rhythm:\n1. Coined compound/new words: 'Goldengrove' (fuses beauty and autumn), 'unleaving' (quietly strips leaves away), 'wanwood' (pale, fading forest), and 'leafmeal' (leaves scattered bit by bit, echoing 'piecemeal').\n2. Alliteration and assonance: 'Goldengrove unleaving', 'worlds of wanwood', 'heart heard of, ghost guessed' give the lines a musical, incantatory flow.\n3. Rhythm: His spring-loaded stress pattern (sprung rhythm) slows down over heavy sorrowful words while mimicking a gentle, tender conversation with a child.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Strong alternative 3-mark question on poetic devices.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -2543,24 +2683,47 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ — most likely on a spoken line ('Great pirates of Penzance'), a fact (ransom amounts, the excuse), or a name.",
-          "rationale": "Blueprint MCQ 1(1); 2024 and 2025 both used fact MCQs from this story.",
+          "question": "On reading Ebenezer Dorset's counter-proposal, Sam exclaims: \"'Great pirates of Penzance!'\" What was Dorset's surprising offer?",
+          "answer": "Option (c) — That Bill and Sam pay him $250 to take Johnny (Red Chief) back off their hands.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Mirrors 2024 Q1(c) quote-and-fact MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 2-mark VSA on a plot point — e.g., the excuse, the punishments, or Dorset's counter-proposal.",
-          "rationale": "Blueprint VSA 1(2); 2025 Q2(c) used exactly such a question.",
+          "question": "What was the original joint capital of Bill Driscoll and Sam before they planned the kidnapping in Summit?",
+          "answer": "Option (a) — About six hundred dollars ($600), and they hoped to raise $2,000 more for a fraudulent town-lot scheme in Western Illinois.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Key factual plot detail from O. Henry's opening.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch7-3",
-          "question": "How does O Henry use irony and twist ending in The Ransom of Red Chief to convey his message about kidnapping?",
-          "answer": "O Henry employs dramatic irony the reader knows the kidnappers are at the mercy of their captive boy, not the reverse. The triple twist ending reveals: (1) the ransom is actually a payment by parents to get rid of the boy, (2) the kidnappers have become victims of the boys boundless energy and imagination, (3) the sheriffs comment that the kidnapper has been done over reveals the full reversal. The story ironically conveys that kidnapping backfires: parents pay to be rid of the child, kidnappers suffer endless torment, and the ransom flow reverses completely. Henrys message: crime never pays, especially kidnapping.",
-          "marks": 4,
-          "type": "SA-II",
-          "rationale": "The Ransom of Red Chief appears every year (2021 Q2, 2022 Q4, 2023 Q3, 2024 Q6, 2025 Q1). 2025 Q4c tests the Ah As the heart grows older extract. Irony and twist ending are a near-certain 4-mark question in 2027 given consistent appearance.",
+          "question": "Describe two comic punishments or torments that Red Chief inflicted on Bill Driscoll during his captivity.",
+          "answer": "1. Pretending to be an outlaw/Indian chief, Red Chief sat on Bill's chest, pulled out a rusty knife, and threatened to scalp him at sunrise.\n2. He stuffed a hot boiled potato down Bill's back and later hit him behind the ear with a rock from a slingshot — turning the hardened kidnapper into a terrified, exhausted victim.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Covers the recurring comic-torment plot angle.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What excuse did Bill and Sam make up to convince Red Chief to go back home?",
+          "answer": "They told Johnny that his father had bought him a silver-mounted rifle and a pair of moccasins, and that they were going to hunt bears in the woods the very next day. Excited by the promise of adventure and gifts, the boy agreed to travel back with them.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). High-probability 2-mark plot question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does O. Henry create situational irony at the end of 'The Ransom of Red Chief'?",
+          "answer": "Typically, kidnappers hold all the power and demand ransom from desperate parents. O. Henry completely inverts this expectation: Johnny's wild behaviour breaks the kidnappers' nerves so thoroughly that they reduce their demand from $2,000 to $1,500 — and finally gratefully pay his father $250 in cash just to take the boy back under cover of night.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027: VSA/SA-I 1(2). Core literary device question for O. Henry.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -2862,15 +3025,48 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on an EI concept — e.g., definition of high EQ, a factor of EI, or a quality of modern leaders.",
-          "rationale": "Blueprint MCQ 1(1); every year 2022-2025 carried an EI MCQ or short question.",
+          "question": "What is meant by 'High EQ' according to Olanike Busari's lesson 'Self Measure in the Making of Brilliant Leaders'?",
+          "answer": "Option (b) — Skills and abilities that help a person process, understand, and regulate their own emotions as well as those of others.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Mirrors 2025 Q1(d) definition MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Possible 5-mark question on the four factors of Emotional Intelligence (the chapter's most-repeated long question).",
-          "rationale": "Blueprint entry 1(5)*; asked verbatim in 2022 and 2025.",
-          "confidence": "medium — note the blueprint's printed row total (1 mark) conflicts with its 1(5)* entry; flagged in REPORT.md",
+          "question": "What does the term 'neuro-leadership' refer to?",
+          "answer": "Option (a) — The application of neuroscience (knowledge of how the brain functions) to leadership, stress management, and building trust within teams.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Mirrors 2023 Q1(e) MCQ concept.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Define Emotional Intelligence (EI). Explain the four factors of Emotional Intelligence in detail.",
+          "answer": "Emotional Intelligence (EI or EQ) is the ability to recognise, understand, manage, and effectively use one's own emotions and those of others — enabling a person to persevere, control impulses, delay gratification, motivate oneself, and build empathy. Unlike IQ, EI can be consciously developed at any age.\n\nThe four core factors of Emotional Intelligence are:\n1. Self-awareness: Recognising and accurately understanding one's own moods, emotions, strengths, weaknesses, and values, and knowing how they affect others.\n2. Self-management (Managing Emotions): Regulating disruptive impulses, staying calm under pressure, thinking before acting, adapting to change, and maintaining integrity.\n3. Social awareness (Empathy): Sensing other people's feelings, perspectives, and unspoken needs, especially within diverse teams and organisations.\n4. Relationship management: Using emotional understanding to communicate clearly, inspire others, resolve conflicts constructively, collaborate effectively, and lead teams toward shared goals.\n\nTogether, these four faculties make self-measure the true foundation of brilliant leadership.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Verbatim repeat in 2022 and 2025 — the single most important long answer in Ch 7.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What are the promises of EQ development? Why does modern society value EQ alongside — or even above — IQ?",
+          "answer": "Developing Emotional Intelligence promises wide-ranging personal and professional benefits:\n1. Better self-understanding and emotional regulation under stress.\n2. Greater resilience in facing setbacks and uncertainty.\n3. Healthier, more trusting interpersonal relationships.\n4. Stronger communication, collaboration, conflict resolution, and teamwork.\n5. Sounder decision-making and higher overall achievement and well-being.\n\nWhile IQ measures analytical reasoning and remains largely fixed, EQ is learnable throughout life. In a complex, interconnected world, technical intelligence alone cannot unite diverse teams or navigate rapid change. Leaders with high EQ inspire trust, reduce workplace fear, and bring out the best in others — making EQ indispensable for lasting brilliance.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Synthesises the 2022 Q1(f) EQ-promises angle with the learnability thesis.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What qualities does our modern complex society call for in a leader? Explain how neuro-leadership strengthens these qualities.",
+          "answer": "Today's rapidly changing, complex society no longer rewards authoritarian, dominating, or purely competitive bosses. Instead, it calls for leaders who:\n1. Collaborate willingly and empower team members.\n2. Accept constructive feedback with humility.\n3. Remain decisive in action while staying analytical and thoughtful.\n4. Build psychological safety so people feel valued and heard.\n\nNeuro-leadership strengthens these traits by applying insights from neuroscience — understanding how the social brain reacts to perceived threat versus trust. Leaders trained in neuro-leadership manage their own stress responses, minimise unnecessary fear in the workplace, trigger positive social engagement, and foster clearer thinking and creative problem-solving across the organisation.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Combines 2023 Q1(e)/Q1(f) and 2024 Q1(d) into a complete 5-mark answer.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3227,14 +3423,47 @@
       ],
       "expected": [
         {
-          "question": "Expect a 1-mark MCQ on device or meaning — most likely on 'jaws of Death/mouth of Hell' (metaphor) or repetition.",
-          "rationale": "Blueprint MCQ 1(1); 2024 used the device MCQ.",
+          "question": "In Tennyson's 'The Charge of the Light Brigade', what poetic device is used in 'Into the jaws of Death, / Into the mouth of Hell'?",
+          "answer": "Option (b) — Metaphor (and personification), portraying Death and Hell as fierce, ravening beasts ready to swallow the soldiers.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Device identification is the staple MCQ for Tennyson's poem.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Expect a 3-mark SA question on the soldiers as portrayed (duty, obedience, courage) — the 'blundered commander' angle asked verbatim in 2022 and 2024.",
-          "rationale": "Blueprint SA-II 1(3)*; the verbatim repeat in 2022/2024 makes this the chapter's signature question.",
+          "question": "The historical charge celebrated in the poem took place during which war and battle?",
+          "answer": "Option (c) — The Battle of Balaclava (25 October 1854) during the Crimean War.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027: MCQ 1(1). Key historical context fact verified in notes.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Tennyson glorify the soldiers' blind obedience despite acknowledging that 'Someone had blunder'd'?",
+          "answer": "Tennyson deliberately avoids naming or attacking specific commanders, noting simply that 'Someone had blunder'd'. Instead, he focuses entirely on the soldiers' heroic discipline. Even after realising the order was a fatal mistake, not a single man hesitated or turned back: 'Theirs not to make reply, / Theirs not to reason why, / Theirs but to do and die.'\n\nBy contrasting human error at the top with selfless courage in the ranks, Tennyson transforms a disastrous military defeat into an enduring monument of duty, loyalty, and sacrifice.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Core thematic question on duty vs. blunder.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain how rhythm, repetition, and sound effects recreate the atmosphere of the battlefield in 'The Charge of the Light Brigade'.",
+          "answer": "Tennyson uses a driving dactylic rhythm ('HALF a league, HALF a league') that mimics the thunderous galloping of horses charging into battle. Heavy repetition — such as 'Cannon to the right of them, / Cannon to the left of them, / Cannon in front of them' — visually and aurally surrounds the reader with enemy fire.\n\nDynamic verbs and internal/half-rhymes like 'volley'd and thunder'd' and 'shatter'd and sunder'd' echo the roar of artillery and clashing sabres, plunging the reader directly into the chaos and momentum of the charge.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Classic poetic-technique 3-mark angle.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why does Tennyson ask 'When can their glory fade?' at the end of the poem? What tribute does he urge the world to pay?",
+          "answer": "Tennyson's rhetorical question 'When can their glory fade?' asserts that true courage and selfless sacrifice are immortal — the world will always marvel at the 'wild charge they made'.\n\nIn the final couplets, the poet shifts from narration to a public call of remembrance, commanding posterity to 'Honour the charge they made! / Honour the Light Brigade, / Noble six hundred!' Thus, the poem itself becomes a lasting monument ensuring that the bravery of the fallen outlives the tragedy of the blunder.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027: SA-II 1(3)*. Covers the concluding stanza and lasting legacy.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -3630,8 +3859,38 @@
       ],
       "expected": [
         {
-          "question": "Expect a 5-mark LA-I question with internal choice — most likely on the will incident, mob mentality, or Antony's character (all three asked within the last three years).",
-          "rationale": "Blueprint LA-I 1(5)*; the chapter has carried a 5-mark question every year since 2021.",
+          "question": "How does Mark Antony use rhetorical devices — especially repetition and verbal irony — to demolish Brutus's claim that Caesar was ambitious?",
+          "answer": "Mark Antony's funeral oration in Shakespeare's 'Julius Caesar' (Act III, Scene 2) is a masterclass in persuasion. Forced to speak without openly attacking the conspirators, Antony begins humbly: 'I come to bury Caesar, not to praise him.' He then systematically dismantles Brutus's defence using subtle verbal irony.\n\nHis deadliest weapon is the refrain 'For Brutus is an honourable man / So are they all, all honourable men.' At first, it sounds sincere and respectful. After each proof of Caesar's generosity, however, the repetition grows heavier with sarcasm until the crowd itself flips the meaning to 'traitors'.\n\nCombined with feigned modesty ('I am no orator, as Brutus is; / But, as you know me all, a plain blunt man'), rhetorical questions ('Was this ambition?'), and dramatic pauses, Antony turns the crowd's loyalty entirely against Brutus without violating a single condition imposed on him.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Rhetoric and irony of 'honourable man' are perennial 5-mark anchors.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Describe the three proofs Mark Antony offers to prove that Caesar was NOT ambitious. How does he conclude this argument?",
+          "answer": "Antony directly refutes Brutus's accusation of ambition with three concrete examples familiar to every Roman citizen:\n1. Wealth for the state: Caesar brought many captives home to Rome whose ransoms filled the public treasury ('the general coffers') rather than his own private pockets.\n2. Empathy for the poor: Whenever the poor cried, Caesar wept — demonstrating tenderness, whereas 'Ambition should be made of sterner stuff.'\n3. Refusal of the crown: On the feast of Lupercal, Antony himself thrice presented Caesar a kingly crown, and Caesar thrice refused it.\n\nAntony caps each proof with the ironic echo 'Yet Brutus says he was ambitious, / And Brutus is an honourable man.' Finally, he pauses dramatically, pretending to be overcome by grief ('My heart is in the coffin there with Caesar'), giving the mob time to absorb the contradiction and erupt into sympathy.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Integrates key extract lines asked in 2021–2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the role of Caesar's mantle and his will in transforming the Roman citizens from calm listeners into a furious mob.",
+          "answer": "Antony understands that intellect cools a crowd, while visual shock and self-interest ignite it. He uses two theatrical props with devastating precision:\n1. Caesar's torn, bloodstained mantle: Descending from the pulpit into the crowd, Antony points out each dagger wound — especially the rent made by Brutus, Caesar's beloved friend ('This was the most unkindest cut of all'). He appeals to pathos, making the citizens grieve a betrayed father figure.\n2. Caesar's will: Antony teases the crowd by holding up the parchment with Caesar's seal, claiming he must not read it lest they turn wild. Once the mob begs him, he reveals Caesar's staggering generosity: seventy-five drachmas to every citizen, plus all his private walks, arbours, and new-planted orchards as public parks.\n\nShocked by the conspirators' ingratitude and dazzled by Caesar's love for them, the citizens transform into a vengeful mob determined to burn the traitors' houses.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Will incident and mob psychology are the most likely 2027 rotation angles.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Write a character sketch of Mark Antony as revealed through his funeral speech in Act III, Scene 2 of 'Julius Caesar'.",
+          "answer": "In his funeral oration, Mark Antony emerges as shrewd, deeply loyal, theatrical, and brilliant at reading human nature:\n1. Devoted friend: Underneath his calculated strategy lies genuine sorrow and fierce loyalty to the murdered Caesar.\n2. Master psychologist: Unlike Brutus, who appeals to dry logic and honour, Antony appeals to emotion, gratitude, visual pity, and material self-interest.\n3. Patient and tactful: He opens politely, honours his agreement not to blame Brutus outright, and lets the crowd reach the conclusion of treason themselves.\n4. Ruthlessly clever orator: Through irony, feigned humility, tears, and dramatic timing, he hijacks a hostile assembly and single-handedly reverses the political fate of Rome.\n\nMark Antony proves that words, carefully aimed at the heart, can be deadlier than daggers.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Character of Antony is a staple 5-mark option.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -4016,24 +4275,56 @@
       ],
       "expected": [
         {
-          "question": "Expect two 5-mark LA questions (Blueprint 2027: 2(5)*). Highest-probability angles: (a) a character sketch not asked in 2025 — the twins, Mrs Otis/Washington, or Lord Canterville are all due; (b) a thematic note on humour/satire, love & death, or the supernatural.",
-          "rationale": "Character sketches rotate almost yearly and the twins (2021) are now the longest-unasked; thematic notes rotate on a 2-3 year cycle; the chapter carries 10 marks every year without fail.",
+          "question": "Give a detailed character sketch of the Otis twins, 'The Star and Stripes'. How do they drive the humour of 'The Canterville Ghost'?",
+          "answer": "The Otis twins — nicknamed 'The Star and Stripes' because they are constantly being swished — are the energetic, fearless, and irrepressibly mischievous youngest members of the American family in Oscar Wilde's 'The Canterville Ghost'. Delightfully irreverent toward ancient British traditions, they view the centuries-old phantom not as a figure of terror, but as an amusing plaything.\n\nTheir relentless pranks systematically dismantle Sir Simon's ghostly pride:\n1. They hurl pillows at him on the staircase during his first appearance.\n2. They ambush him with a pea-shooter and construct a fake 'Ye Otis Ghoste' out of a curtain, broomstick, and hollow turnip — actually terrifying the real ghost.\n3. They stretch strings across corridors to trip him and pour butter-slides down the stairs.\n\nThrough the twins, Wilde delivers much of the novella's broad slapstick humour and satire. Their fearless youthful mischief reverses the classic Gothic dynamic, turning the mighty haunter of Canterville Chase into a miserable, nerve-wracked victim who longs only for peace and sleep.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. The twins are the longest-unasked character sketch (last asked 2021).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Possible plot-scene question: the 17th-of-August plan (2024), the ghost-friend hoax (2025), or the funeral (2021) may rotate; also the jewels interview (2021).",
-          "rationale": "Plot scenes have appeared in 3 of the last 5 years; the funeral and jewels angles are due for a return.",
-          "confidence": "medium",
+          "question": "Write a detailed character sketch of Virginia E. Otis. Why is she the only member of the family able to redeem Sir Simon?",
+          "answer": "Virginia E. Otis, the fifteen-year-old daughter of the American Minister, is described as 'lithe and lovely as a fawn', spirited enough to race Lord Bilton, yet possessing a quiet tenderness that sets her apart from her pragmatic family. While her father offers oil, Washington applies stain remover, and the twins launch pranks, Virginia alone is distressed by the persistent bloodstain and refuses to mock the ghost.\n\nHer defining virtues are empathy, moral purity, and quiet courage:\n1. She scolds Sir Simon gently for murdering his wife and stealing her paints, yet listens patiently when he confesses his terrible loneliness and longing for death.\n2. She bravely crosses into the Garden of Death with him, praying and weeping for a sinner's soul to fulfil the ancient prophecy.\n3. She keeps the solemn secret of what transpired beyond the tapestry, treating Sir Simon's redemption as sacred.\n\nThrough Virginia, Wilde lifts the story from comic satire into a touching romance of love, mercy, and forgiveness — proving that genuine compassion is stronger than both cynicism and death.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. Virginia's spiritual role anchors the novella's thematic core.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "eng-exp-ch11-3",
-          "question": "How does Oscar Wilde use humour and supernatural elements in The Canterville Ghost to critique both Victorian society and the American pragmatic mindset?",
-          "answer": "Wilde uses the ghosts futile attempts to terrify the American Otis family, who remain unmoved by supernatural manifestations due their pragmatic materialistic outlook. Humour arises from the ghosts increasingly absurd attempts (staining with blood, rattling chains) versus the Otises practical responses (cleaning bloodstain, lubricating chains). Wilde critiques Victorias society superstition through the ghosts tragedy, while mocking American pragmatism through Mr Otis literalism The Canterville Ghost = just a story, not real. The ghosts final departure without even a sigh symbolises the victory of practical materialism over romantic superstition, while revealing the ghosts pathetic loneliness.",
+          "question": "Give a character sketch of Mr. Hiram B. Otis. How does he embody American pragmatism in contrast to British tradition?",
+          "answer": "Mr. Hiram B. Otis, the American Minister to the Court of St. James, is the quintessential practical, unflappable modern American. When Lord Canterville warns him that Canterville Chase is haunted by a ghost seen since 1584, Otis cheerfully replies that he will 'take the furniture and the ghost at a valuation', joking that if such a thing existed in Europe it would quickly be shipped to an American museum or roadshow.\n\nThroughout the novella, Otis confronts Gothic horror with commercial common sense:\n1. When Mrs. Umney faints over the lightning and bloodstain, he calmly says, 'Charge it to her like breakages.'\n2. When Sir Simon rattles his rusty chains at midnight, Otis politely hands him a bottle of Tammany Rising Sun Lubricator.\n3. When Virginia receives Sir Simon's priceless jewels, Otis insists on returning them to Lord Canterville out of democratic integrity and dislike of aristocratic ostentation.\n\nThough occasionally rigid and overly rational, Otis is affectionate, principled, and fair — serving as Wilde's witty vehicle for poking gentle fun at both British aristocratic snobbery and American materialism.",
           "marks": 5,
           "type": "LA-I",
-          "rationale": "Canterville Ghost appears every year (two 5-mark questions each year). 2025 has one 3-alt question. Humour supernatural crossover is a clean 5-mark question format testing comprehension of Wildes dual critique. Blueprint Unit B (Reading, 6 marks) has overlap.",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. Major character representing the Anglo-American theme.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Describe the key episodes of Sir Simon's humiliation at Canterville Chase — including the bloodstain, the lubricator, and the 'Ye Otis Ghoste' prank.",
+          "answer": "Sir Simon de Canterville, who once terrified aristocrats for three centuries, suffers hilarious defeats at the hands of the Otis family:\n1. The Bloodstain: Washington Otis calmly scrubs away Lady Eleanore's ancient 1575 bloodstain using Pinkerton's Champion Stain Remover and Paragon Detergent. When it reappears every morning in shifting hues (dull red, vermilion, purple, even emerald-green), the family merely lays wagers on its next colour.\n2. The Lubricator: Appearing in full terror with burning red eyes and clanking manacles, Sir Simon is greeted not by screams but by Mr. Otis offering Tammany Rising Sun Lubricator to oil his noisy chains.\n3. The 'Ye Otis Ghoste': Strolling down a corridor, Sir Simon is frightened out of his wits by a monstrous apparition draped in a white curtain with a glowing grin — only to discover later that it is a dummy built by the twins with a kitchen broomstick, a hollow turnip, and a note mocking 'Ye Otis Ghoste'.\n\nThese escalating episodes brilliantly parody Gothic conventions and break the ghost's proud spirit until he retreats into silent misery.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. High-probability plot-scene synthesis question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Oscar Wilde blend sharp Anglo-American satire with gentle parody of the traditional ghost story in 'The Canterville Ghost'?",
+          "answer": "Oscar Wilde opens 'The Canterville Ghost' with the subtitle 'An Amusing Chronicle of the Tribulations of the Ghost of Canterville Chase...' — signalling immediately that the haunted-house genre is being turned upside down.\n\nHe parodies classic Gothic tropes at every turn: terrifying ancestral curses are countered with patent stain removers; clanking chains meet lubricating oil; a dramatic thunderstorm merely prompts Mrs. Otis to worry about the weather. The ghost himself becomes a frustrated theatrical artist whose finest costumes — 'Reckless Rupert' and 'The Vampire Monk' — fail completely against modern indifference.\n\nSimultaneously, Wilde satirises both nations with affectionate wit. The British are mocked for their reverence for gloomy pedigrees, decaying mansions, and theatrical gloom, while the Americans are teased for treating ancient heritage as consumer merchandise and measuring life with advertising slogans. Yet Wilde balances laughter with tenderness, ensuring the satire softens into genuine warmth and redemption by the closing chapters.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. Covers thematic note on humour, satire, and parody.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Describe Sir Simon's redemption, the funeral service arranged for him, and why Mr. Otis initially refuses to let Virginia keep the jewels.",
+          "answer": "Trapped between life and death for three centuries, Sir Simon can only find rest in the Garden of Death if a pure golden girl weeps and prays for his sins — fulfilling the prophecy carved on the library window. Virginia's brave compassion achieves this miracle. After her return, the family discovers Sir Simon's chained skeleton inside a secret chamber.\n\nA dignified midnight funeral service is arranged with deep black horses, plumes, and solemn ceremony. Lord Canterville attends as chief mourner, Mr. Otis and family walk respectfully, and Virginia lays a cross of white and pink almond-blossoms on the coffin — honouring the fallen nobleman with peace at last.\n\nRegarding the box of priceless jewels Sir Simon gave Virginia, Mr. Otis politely refuses to let her keep them, insisting they are family heirlooms belonging to the Canterville estate and that he does not wish his daughter to accept aristocratic splendour. Lord Canterville wins him over by insisting that the jewels were freely gifted by his dead ancestor as a token of gratitude for saving his soul — and that Virginia truly earned them through love and mercy.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 2(5)*. Combines the climax, funeral, and jewels scenes.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -4320,8 +4611,20 @@
       ],
       "expected": [
         {
-          "question": "Expect an unseen informative passage (environment/technology/health/society) with 3 MCQs, 3 VSAs and one 2-mark SA, total 8 marks.",
-          "rationale": "Blueprint 2027 identical to 2026 pattern; every year 2021-2025 followed this structure.",
+          "question": "Read the following passage carefully and answer the questions that follow (8 marks):\n\n[1] In the twenty-first century, digital connectivity has transformed how students learn, communicate, and view the world. Online libraries, interactive simulations, and recorded lectures have broken geographical barriers, enabling a learner in a remote hillside town to access the same academic material as a student in a metropolitan city. Yet alongside these remarkable benefits, educators and psychologists are raising quiet alarms about the unintended cost of constant screen exposure: the steady erosion of deep attention.\n\n[2] Deep attention — the capacity to stay absorbed in a single demanding task such as reading a complex chapter, solving a multi-step problem, or reflecting quietly on an idea — requires patience and uninterrupted mental space. Digital platforms, however, are deliberately engineered to capture and monetise fleeting clicks. Rapid notifications, auto-playing short videos, and endless scrolling feeds train the brain to expect novelty every few seconds. Over time, students who spend hours switching between apps find silence uncomfortable and sustained reading unusually tiring.\n\n[3] Researchers note that multitasking on screens is largely a myth. What feels like doing three things at once is actually rapid task-switching, and each switch leaves behind 'attention residue' — a lingering fragment of the previous task that reduces comprehension and memory retention. As a result, learners may spend longer hours at their desks while remembering significantly less.\n\n[4] The solution, experts agree, does not lie in rejecting technology altogether. Rather, it lies in cultivating digital discipline. Simple habits — keeping phones in another room during study blocks, silencing non-essential alerts, reading printed texts for core subjects, and scheduling device-free breaks outdoors — can gradually restore focus. Technology is a magnificent servant when steered by intention, but a poor master when allowed to hijack curiosity.\n\nQuestions:\nA. Choose the correct option (3 × 1 = 3 marks):\n(i) According to Paragraph 1, what major benefit has digital connectivity brought to learners?\n    (a) It has eliminated the need for teachers  (b) It has broken geographical barriers to academic resources\n    (c) It has stopped students from travelling  (d) It has made printed books illegal\n(ii) What does the term 'attention residue' in Paragraph 3 refer to?\n    (a) Dust collected on computer screens  (b) Extra marks given for neat handwriting\n    (c) Lingering mental distraction from a previous task  (d) Fatigue caused by outdoor sports\n(iii) Which word in Paragraph 2 means 'carefully designed or constructed for a purpose'?\n    (a) Absorbed  (b) Engineered  (c) Fleeting  (d) Uncomfortable\n\nB. Answer the following questions briefly (3 × 1 = 3 marks):\n(iv) Why do digital platforms make sustained reading feel tiring for students?\n(v) Name any two habits recommended by experts to restore focus.\n(vi) Find a word in Paragraph 4 that means 'slowly, step by step over time'.\n\nC. Answer in 2–3 sentences (1 × 2 = 2 marks):\n(vii) According to the writer, what is the balanced approach students should adopt toward technology, and why?",
+          "answer": "Answer Key (8 marks):\n\nA. MCQs (3 × 1 = 3 marks):\n(i) (b) It has broken geographical barriers to academic resources.\n(ii) (c) Lingering mental distraction from a previous task.\n(iii) (b) Engineered.\n\nB. VSAs (3 × 1 = 3 marks):\n(iv) Rapid notifications, auto-playing short videos, and endless scrolling feeds train the brain to expect constant novelty every few seconds, making uninterrupted reading feel unusually tiring.\n(v) Any two of: keeping phones in another room during study blocks; silencing non-essential alerts; reading printed texts for core subjects; scheduling device-free outdoor breaks.\n(vi) Gradually.\n\nC. SA-I (1 × 2 = 2 marks):\n(vii) The writer advises cultivating digital discipline rather than rejecting technology completely. Because technology is useful when guided intentionally, setting smart boundaries (like device-free study blocks) lets students enjoy its academic benefits without losing deep focus.",
+          "marks": 8,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: Reading Comprehension = MCQ 3(1) + VSA 3(1) + SA-I 1(2) = 8 marks. Fresh unseen passage set #1 on digital learning & attention.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Read the following passage carefully and answer the questions that follow (8 marks):\n\n[1] Across the hills of Northeast India, traditional water-harvesting systems have sustained communities for centuries without expensive concrete dams. In Nagaland, the famous Zabo system — meaning 'impounding water' — integrates forest conservation, rainwater collection, agriculture, and animal husbandry on a single hillside. Forested hilltops trap monsoon rain, which flows down through channels into earthen storage ponds before gently irrigating terraced paddy fields below.\n\n[2] What makes such indigenous systems remarkable is their ecological balance. Because water slows down naturally through forested slopes and mud bunds, soil erosion is minimised and local springs stay recharged even during dry winter months. Farmers also keep ducks or fish inside the holding ponds, enriching the water with natural nutrients that nourish the crops downstream without chemical fertilisers.\n\n[3] In recent decades, rapid urbanisation and over-reliance on piped water supplies have caused many younger citizens to forget these time-tested techniques. Yet mounting climate uncertainty — marked by erratic rainfall, sudden cloudbursts, and prolonged dry spells — is prompting engineers and policymakers to take a fresh look at ancestral wisdom.\n\n[4] Blending traditional knowledge with modern hydrology offers a resilient path forward. When local communities maintain catchments alongside scientific rainwater storage, towns not only secure drinking water but also protect fragile mountain biodiversity. True sustainability rarely comes from discarding the past; more often, it grows by renewing what already works in harmony with nature.\n\nQuestions:\nA. Choose the correct option (3 × 1 = 3 marks):\n(i) What does the word 'Zabo' mean according to the passage?\n    (a) Terraced farming  (b) Impounding water  (c) Forest clearing  (d) Mountain spring\n(ii) Why do farmers keep ducks or fish inside the holding ponds?\n    (a) To scare away wild birds  (b) To replace monsoon rain\n    (c) To enrich the water with natural nutrients  (d) To prevent pond water from freezing\n(iii) Which word in Paragraph 3 is similar in meaning to 'unpredictable or irregular'?\n    (a) Resilient  (b) Prolonged  (c) Erratic  (d) Ancestral\n\nB. Answer the following questions briefly (3 × 1 = 3 marks):\n(iv) How do forested slopes and mud bunds help during dry winter months?\n(v) Why did many younger citizens begin to forget traditional water-harvesting methods?\n(vi) Find a word in Paragraph 4 that means 'easily broken or delicate'.\n\nC. Answer in 2–3 sentences (1 × 2 = 2 marks):\n(vii) How can blending traditional knowledge with modern science create a sustainable future for mountain towns?",
+          "answer": "Answer Key (8 marks):\n\nA. MCQs (3 × 1 = 3 marks):\n(i) (b) Impounding water.\n(ii) (c) To enrich the water with natural nutrients.\n(iii) (c) Erratic.\n\nB. VSAs (3 × 1 = 3 marks):\n(iv) Because rainwater slows down naturally through forested slopes and mud bunds, soil erosion is reduced and local springs stay recharged even in dry winters.\n(v) Rapid urbanisation and over-reliance on piped water supplies led many younger citizens to forget these time-tested methods.\n(vi) Fragile.\n\nC. SA-I (1 × 2 = 2 marks):\n(vii) By combining community-maintained catchments with modern scientific storage and hydrology, towns can secure reliable drinking water even amid erratic rainfall. This partnership simultaneously protects mountain biodiversity and honours eco-friendly practices rooted in harmony with nature.",
+          "marks": 8,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: Reading Comprehension = MCQ 3(1) + VSA 3(1) + SA-I 1(2) = 8 marks. Fresh unseen passage set #2 (regional/environmental theme).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -4560,8 +4863,20 @@
       ],
       "expected": [
         {
-          "question": "Expect a 7-mark note-making question: title + numbered headings/notation notes on an unseen informative passage + summary in about 80 words.",
-          "rationale": "Blueprint 1(7) every year 2021-2027; passages are always general-interest expository texts.",
+          "question": "Read the following passage carefully, prepare notes using suitable headings, sub-headings, and abbreviations, and write a summary in about 80 words (7 marks):\n\nSleep is often treated as a luxury in an achievement-driven society, yet medical science confirms it is a biological necessity as vital as food and water. During sleep, the brain performs essential maintenance: it consolidates short-term memories into long-term knowledge, clears metabolic waste products linked to ageing, and recalibrates emotional circuits. Teenagers and young adults, whose brains are actively maturing, require roughly eight to ten hours of quality rest each night.\n\nChronic sleep deprivation extracts a heavy price. Students who sacrifice sleep for late-night cramming experience slower reaction times, poorer concentration, irritability, and weakened immunity. Over longer periods, inadequate sleep increases the risk of anxiety, depression, hypertension, and metabolic disorders. Even one sleepless night impairs judgement nearly as severely as mild intoxication.\n\nFortunately, healthier sleep is achievable through consistent habits known as 'sleep hygiene'. Maintaining fixed bed and wake times trains the body's internal clock. Keeping bedrooms cool, dark, and quiet signals readiness for rest. Avoiding caffeine after late afternoon and switching off bright blue-light screens an hour before bed allows the hormone melatonin to rise naturally. Prioritising sleep is not laziness; it is the smartest investment in academic clarity, emotional steadiness, and lifelong health.",
+          "answer": "Model Answer (7 marks — Notes 4 + Summary 3):\n\nTITLE: Importance of Sleep and Sleep Hygiene\n\nNOTES:\n1. Biological Necessity of Sleep\n   1.1 Vital as food & water — not a luxury\n   1.2 Brain maint. functions:\n       (a) Consolidates short-term mem. -> long-term\n       (b) Clears metabolic waste linked to ageing\n       (c) Recalibrates emotional circuits\n   1.3 Teenagers / young adults need ~8–10 hrs/night\n\n2. Harmful Effects of Sleep Deprivation\n   2.1 Short-term academic impact:\n       (a) Slower reaction & poor conc.\n       (b) Irritability & weak immunity\n       (c) 1 sleepless night impairs judgement\n   2.2 Long-term health risks:\n       (a) Anxiety & depression\n       (b) Hypertension & metabolic disorders\n\n3. Achieving Better Rest (Sleep Hygiene)\n   3.1 Fixed bed & wake times -> trains internal clock\n   3.2 Cool, dark, quiet bedroom environment\n   3.3 Avoid caffeine after late aftn.\n   3.4 Switch off blue-light screens 1 hr before bed -> natural melatonin rise\n\nKEY TO ABBREVIATIONS:\nmaint. = maintenance | mem. = memory | hrs = hours | conc. = concentration | aftn. = afternoon | hr = hour | -> = leads to / turns into\n\nSUMMARY (~80 words):\nSleep is a vital biological need, not a luxury. During rest, the brain strengthens memory, removes waste, and balances emotions; teenagers require eight to ten hours nightly. Chronic sleep loss harms concentration, immunity, judgement, and mood, while increasing long-term risks like anxiety, depression, and hypertension. Better rest comes from consistent sleep hygiene: keeping fixed schedules, maintaining a cool, dark bedroom, avoiding late caffeine, and turning off screens an hour before bed. Quality sleep powers sharper learning and lasting health.",
+          "marks": 7,
+          "type": "LA-III",
+          "rationale": "Blueprint 2027: LA-III 1(7). Fresh expository passage #1 (health/science — mirrors 2025 cholesterol topic).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Read the following passage carefully, prepare notes using suitable headings, sub-headings, and abbreviations, and write a summary in about 80 words (7 marks):\n\nAs cities expand rapidly to accommodate growing populations, concrete roads and high-rise buildings often replace parks, trees, and open meadows. Urban planners increasingly warn that losing greenery creates 'heat islands' — dense city zones that trap warmth and stay several degrees hotter than surrounding rural areas. This rising heat increases energy demand for cooling, worsens air quality, and places vulnerable citizens such as children and the elderly at risk.\n\nRestoring urban green spaces offers a powerful natural remedy. Parks, roadside shade trees, rooftop gardens, and community orchards cool air through evaporation and shade while absorbing harmful dust and carbon dioxide. Their soil acts like a sponge during heavy monsoon downpours, reducing flash floods and helping replenish underground water tables.\n\nBeyond climate benefits, greenery profoundly nurtures human well-being. Regular access to trees and open lawns lowers stress hormones, encourages outdoor exercise, and fosters stronger neighbourhood bonds as families gather to walk and play. Investing in living cities is therefore not an aesthetic extravagance, but an urgent necessity for public health and climate resilience.",
+          "answer": "Model Answer (7 marks — Notes 4 + Summary 3):\n\nTITLE: Urban Green Spaces and Climate Resilience\n\nNOTES:\n1. Problem of Expanding Cities\n   1.1 Concrete replaces parks, trees & meadows\n   1.2 Creates 'heat islands':\n       (a) Trap warmth -> hotter than rural areas\n       (b) Higher cooling energy demand\n       (c) Worsens air quality; harms children & elderly\n\n2. Envtl. Benefits of Urban Greenery\n   2.1 Types: parks, shade trees, rooftop gardens, orchards\n   2.2 Cooling via shade & evaporation\n   2.3 Absorbs dust & CO₂\n   2.4 Soil sponges monsoon rain -> cuts flash floods & recharges groundwater\n\n3. Human & Social Well-Being\n   3.1 Lowers stress hormones\n   3.2 Encourages outdoor exercise\n   3.3 Strengthens neighbourhood bonds (shared walking/play spaces)\n\nKEY TO ABBREVIATIONS:\nenvtl. = environmental | CO₂ = carbon dioxide | -> = leads to / causes | & = and\n\nSUMMARY (~80 words):\nRapidly expanding cities replace greenery with concrete, creating hotter 'heat islands' that raise cooling demands, worsen air pollution, and endanger children and the elderly. Urban green spaces — including parks, roadside trees, rooftop gardens, and orchards — naturally cool the air, filter dust and carbon dioxide, prevent flash floods, and recharge groundwater. Equally important, greenery reduces stress, promotes outdoor fitness, and strengthens community ties. Protecting nature within cities is therefore essential for public health and long-term climate resilience.",
+          "marks": 7,
+          "type": "LA-III",
+          "rationale": "Blueprint 2027: LA-III 1(7). Fresh expository passage #2 (environment/urbanisation — mirrors 2024 sustainable development topic).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -4837,8 +5152,38 @@
       ],
       "expected": [
         {
-          "question": "Expect a 4-mark question with internal choice pairing two of: message, advertisement, opinion, form-filling.",
-          "rationale": "Blueprint 1(4)*; all four sub-topics have appeared since 2021, so any pair is possible — practise all four formats.",
+          "question": "MESSAGE: You are Priya. You received a phone call from Rohan asking to inform your brother, Amit, that the inter-school quiz practice scheduled for 4:00 p.m. today has been postponed to Friday at 3:30 p.m. in the auditorium, and Amit must bring the revised question bank. Write the message in about 50 words.",
+          "answer": "+-------------------------------------------------------+\n|                       MESSAGE                         |\n|                                                       |\n| 14 October 2026                                       |\n| 2:15 p.m.                                             |\n|                                                       |\n| Amit,                                                 |\n|                                                       |\n| Rohan called to inform you that today's inter-school  |\n| quiz practice at 4:00 p.m. has been postponed to      |\n| Friday at 3:30 p.m. in the school auditorium. Please  |\n| remember to bring the revised question bank with you. |\n|                                                       |\n| Priya                                                 |\n+-------------------------------------------------------+",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Message sub-format (tested 2022, 2024).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "CLASSIFIED ADVERTISEMENT: You have lost your black leather wallet containing your Class XII admit card, Aadhaar copy, and a little cash while travelling by bus from Kohima Town to High School Junction. Draft a suitable 'Lost & Found' classified advertisement for a local newspaper in not more than 50 words.",
+          "answer": "+-------------------------------------------------------+\n|                    LOST & FOUND                       |\n|                                                       |\n| Lost a black leather wallet on 12 October 2026 while  |\n| travelling by city bus from Kohima Town to High       |\n| School Junction. Contains Class XII admit card,       |\n| Aadhaar copy, and some cash. Finder is requested to   |\n| contact immediately. Suitable reward assured.         |\n| Contact: Arjun Mehta, Ph: 98XXX-XXXXX.                |\n+-------------------------------------------------------+",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Classified Advertisement sub-format (tested 2021, 2023, 2025).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "EXPRESSING OPINIONS: \"Social media encourages self-expression among teenagers but often undermines real-world friendships and mental peace.\" State whether you agree or disagree with this view in not more than 60 words.",
+          "answer": "I strongly agree with this view. While social media lets teenagers share creativity and connect quickly, constant comparison with curated online lives fuels anxiety and insecurity. Real-world friendships suffer when screen chats replace genuine face-to-face conversations. Used mindfully, platforms can support self-expression — but true belonging and peace of mind still grow offline.",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Expressing Opinion sub-format (tested 2021, 2023, 2025).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "FORM FILLING: You are Ananya Sharma, daughter of Mr. Rajesh Sharma, resident of Sector-4, Dimapur, Nagaland (PIN 797112). Fill in the following Library Membership Application Form neatly using all relevant particulars.",
+          "answer": "+-------------------------------------------------------+\n|        STATE CENTRAL LIBRARY — MEMBERSHIP FORM        |\n+-------------------------------------------------------+\n| 1. Full Name (Block Letters) : ANANYA SHARMA          |\n| 2. Father's / Guardian's Name: Mr. Rajesh Sharma      |\n| 3. Date of Birth             : 18/05/2008             |\n| 4. Gender                    : Female                 |\n| 5. Occupation / Class        : Student (Class XII)    |\n| 6. Residential Address       : Sector-4, Dimapur,     |\n|                                Nagaland - 797112      |\n| 7. Contact Number            : 94XXX-XXXXX            |\n| 8. Email ID                  : ananya.s@example.com   |\n| 9. ID Proof Attached         : School ID Card (Copy)  |\n|                                                       |\n| Declaration: I agree to abide by all library rules.   |\n| Date: 15/10/2026        Signature: Ananya Sharma      |\n+-------------------------------------------------------+",
+          "marks": 4,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(4)*. Form Filling sub-format (tested 2022) — completes all 4 sub-formats of Ch 13.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -5101,8 +5446,29 @@
       ],
       "expected": [
         {
-          "question": "Expect a 5-mark question with internal choice pairing a speech/article with an article/report; the repeated 'Impact of Advertisement' topic and a fresh speech topic are both likely.",
-          "rationale": "Blueprint 1(5)*; the advertisement topic has now been asked twice (2021, 2025) and speeches appear every cycle.",
+          "question": "ARTICLE WRITING: Write an article in about 150 words for your school magazine on the topic 'Balancing Ambition and Mental Well-being among Students'.",
+          "answer": "Balancing Ambition and Mental Well-being among Students\n— By Kavita Rao, Class XII\n\nBoard examinations and competitive entrances often push students to treat rest as a sign of weakness. Yet true ambition cannot flourish inside an exhausted mind. While setting high academic goals builds discipline and resilience, relentless pressure without emotional balance leads to burnout, anxiety, and declining concentration.\n\nStudents need practical routines rather than impossible schedules. Breaking vast syllabi into manageable daily targets, sleeping seven to eight hours nightly, and enjoying brief physical exercise refresh memory far better than midnight cramming. Equally vital is open conversation: sharing fears with parents, teachers, or trusted friends lifts invisible burdens before they turn overwhelming.\n\nMarks open doors, but steady mental health carries us through the rooms beyond. Real success lies in striving warmly, staying curious, and measuring progress not merely by grades, but by kindness toward ourselves along the journey.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Article Writing sub-format.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "NEWSPAPER REPORT: You are Rahul Nair, Student Correspondent. Your school recently organised an Inter-School Eco-Awareness Drive and Tree Plantation Campaign. Write a newspaper report in about 150 words covering all essential details.",
+          "answer": "Green Steps: Inter-School Eco-Awareness Drive Sees Enthusiastic Turnout\n— By Rahul Nair, Student Correspondent\n\nKohima, 14 October 2026: Over 350 students from eight local schools united on Saturday for an energetic Inter-School Eco-Awareness Drive and Tree Plantation Campaign hosted by Mount View Higher Secondary School. The initiative aimed to promote plastic-free campuses and strengthen hillside greenery before the onset of winter.\n\nThe programme began at 8:30 a.m. with a keynote address by the District Forest Officer, who urged youth to protect native biodiversity. Students then marched peacefully along the main avenue carrying hand-painted banners on waste segregation and water conservation. Following the rally, teams planted more than 400 indigenous saplings along the school boundary and nearby community park.\n\nParticipants also pledged to carry reusable bottles and eliminate single-use plastics. Praising the students' spirit, Principal Mrs. L. Angami announced that eco-clubs will monitor every sapling's growth throughout the year.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Newspaper Report sub-format.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "SPEECH WRITING: Write a speech in about 150 words to be delivered in the morning assembly on 'The Power of Reading in the Age of Short Videos'.",
+          "answer": "Good morning respected Principal, dear teachers, and my fellow students.\n\nToday I wish to speak briefly on 'The Power of Reading in the Age of Short Videos'. Every day, glowing sixty-second reels compete for our attention. They entertain quickly, yet rarely invite us to pause, question, or imagine deeply.\n\nReading a good book offers something irreplaceable. It strengthens our vocabulary, sharpens focus, and builds empathy by letting us live inside another person's mind. Unlike rapid clips that pass in seconds, a novel or thoughtful essay stays with us for years, shaping judgement and quiet confidence.\n\nI am not asking anyone to abandon technology. Simply give books twenty uninterrupted minutes each night before sleep. Slowly, you will discover that deep reading does not slow you down — it equips you to think clearly, speak bravely, and stand tall in a noisy world.\n\nThank you, and have a wonderful day ahead.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027: LA-I 1(5)*. Speech Writing sub-format — completes all 3 sub-formats of Ch 14.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -5346,8 +5712,29 @@
       ],
       "expected": [
         {
-          "question": "Expect a 6-mark letter question — most likely a job application with CV (asked 2022, 2024, i.e., every other year) or an official request/complaint letter.",
-          "rationale": "Blueprint 1(6); job applications recur on a 2-year cycle, so 2027 is due after 2024; the 2025 complaint letter makes an official letter equally possible.",
+          "question": "BUSINESS LETTER (Placing an Order): You are the Head Librarian of Greenfield Higher Secondary School, Dimapur. Write a formal letter to M/s Academic Books & Suppliers, Guwahati, placing an order for reference books and dictionaries for the senior school library.",
+          "answer": "Greenfield Higher Secondary School\nDimapur, Nagaland – 797112\n\n15 October 2026\n\nThe Sales Manager\nM/s Academic Books & Suppliers\nPan Bazaar, Guwahati – 781001\n\nSubject: Order for Reference Books and Dictionaries\n\nSir/Madam,\n\nWith reference to your quotation dated 5 October 2026, I am pleased to place an order for the following books for our senior school library:\n\n1. Oxford Advanced Learner's Dictionary (Latest Ed.) — 10 copies\n2. Roget's International Thesaurus — 5 copies\n3. NCERT Class XII Physics & Chemistry Exemplars — 15 sets\n4. High School English Grammar & Composition (Wren & Martin) — 20 copies\n\nPlease ensure that all books are latest editions, properly bound, and packed securely to prevent transit damage. As agreed, a 15% institutional discount is expected. Delivery should reach us within two weeks on working days. Payment will be made via NEFT/cheque immediately after inspection of the consignment and receipt of the invoice.\n\nWe look forward to your prompt dispatch.\n\nYours faithfully,\n(Signature)\nS. K. Verma\nHead Librarian",
+          "marks": 6,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027: LA-II 1(6). Business Order Letter format.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "BUSINESS LETTER (Complaint): You purchased a new laptop from TechZone Electronics, Kohima, last month, but the battery drains rapidly and the screen flickers intermittently. Write a formal complaint letter seeking free repair or replacement under warranty.",
+          "answer": "12, Hill View Colony\nKohima, Nagaland – 797001\n\n15 October 2026\n\nThe Customer Care Manager\nTechZone Electronics\nMain Market, Kohima – 797001\n\nSubject: Complaint Regarding Defective Laptop (Invoice No. TZ/2026/418)\n\nSir/Madam,\n\nI purchased a NovaBook Pro 14 laptop (Serial No. NB14-8829) from your showroom on 18 September 2026 vide Invoice No. TZ/2026/418. The product carries a one-year comprehensive manufacturer warranty.\n\nRegrettably, within three weeks of normal academic use, the laptop has developed serious defects. The battery drains completely in less than forty minutes, and the display flickers intermittently while typing. These issues have severely disrupted my exam preparation.\n\nAs the device is well within the warranty period, I request you to arrange a thorough technical inspection and either rectify the defects free of charge or replace the unit immediately. A photocopy of the purchase invoice and warranty card is enclosed for your ready reference.\n\nI hope for a prompt and positive resolution within seven working days.\n\nYours faithfully,\n(Signature)\nMeera Joshi\nPh: 98XXX-XXXXX\n\nEncl.: Copy of Invoice & Warranty Card",
+          "marks": 6,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027: LA-II 1(6). Formal Complaint Letter format.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "JOB APPLICATION WITH BIO-DATA: You are Neha Verma, a graduate in English with a B.Ed. degree and two years of teaching experience. Write a job application with a neat bio-data in response to an advertisement for the post of English Teacher at St. Thomas Academy, Dimapur.",
+          "answer": "45, Park Lane\nDimapur, Nagaland – 797112\n\n15 October 2026\n\nThe Principal\nSt. Thomas Academy\nDimapur, Nagaland – 797112\n\nSubject: Application for the Post of English Teacher\n\nSir/Madam,\n\nWith reference to your advertisement published in The Morung Express dated 12 October 2026, I wish to apply for the post of English Teacher (Classes IX–XII) in your esteemed institution.\n\nI hold a Master's degree in English Literature along with a B.Ed., and possess two years of rewarding teaching experience at the secondary level. I am passionate about helping students build strong writing, reading, and critical-thinking skills, and actively guide debate and literary clubs.\n\nPlease find my detailed bio-data enclosed for your consideration. I assure you of my dedication and sincerity if given an opportunity to serve your school. I look forward to an interview at your convenience.\n\nYours faithfully,\n(Signature)\nNeha Verma\n\n---------------- BIO-DATA ----------------\nName               : Neha Verma\nFather's Name      : Mr. R. K. Verma\nDate of Birth      : 10 March 1998\nAddress            : 45, Park Lane, Dimapur – 797112\nContact / Email    : 94XXX-XXXXX | neha.verma@example.com\nEducational Qual.  :\n  • M.A. (English) — Nagaland University (2022), 74%\n  • B.Ed. — State College of Teacher Education (2024), 78%\n  • B.A. (Hons. English) — Dimapur Govt. College (2020), 71%\nExperience         : 2 years as TGT English, Pinewood School, Dimapur\nSkills             : Lesson planning, grammar coaching, public speaking\nLanguages Known    : English, Hindi\nReferences         : 1. Mrs. R. Ao, Principal, Pinewood School\n                     2. Dr. A. Sen, Dept. of English, NU\n\nDate: 15/10/2026                     Signature: Neha Verma",
+          "marks": 6,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027: LA-II 1(6). Complete Job Application + CV/Bio-Data format.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -5571,8 +5958,38 @@
       ],
       "expected": [
         {
-          "question": "Expect 3 one-mark transformations: likely one 'combine using Past Perfect Continuous', one 'fill in Future/Past Perfect', one 'rewrite into a named tense'.",
-          "rationale": "Blueprint VSA 3#(1) = one question of 3 marks; the combine-type has appeared 3 years running and the perfect-tense fill-ins every year.",
+          "question": "Practice Set 1 — Rewrite as directed (3 × 1 = 3 marks):\n(a) By the end of this year, Ritu ________ (complete) her internship. (Use Future Perfect Tense)\n(b) I was revising my notes. The power went out. (Combine using Past Perfect Continuous Tense)\n(c) The train arrives at dawn. (Rewrite in Present Continuous Tense)",
+          "answer": "(a) By the end of this year, Ritu will have completed her internship.\n(b) I had been revising my notes when the power went out.\n(c) The train is arriving at dawn.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Mirrors the exact combine + fill-in + rewrite pattern across 2021–2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 2 — Rewrite as directed (3 × 1 = 3 marks):\n(a) They ________ (live) in this house for ten years before they moved to Shillong. (Use Past Perfect Continuous Tense)\n(b) The gardener waters the roses every morning. (Rewrite in Simple Past Tense)\n(c) By 6:00 p.m., the team ________ (finish) the project report. (Use Future Perfect Tense)",
+          "answer": "(a) They had been living in this house for ten years before they moved to Shillong.\n(b) The gardener watered the roses every morning.\n(c) By 6:00 p.m., the team will have finished the project report.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Core perfect-tense and tense-conversion practice.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 3 — Rewrite as directed (3 × 1 = 3 marks):\n(a) He was painting the gate. It started to rain heavily. (Combine using Past Perfect Continuous Tense)\n(b) We ________ (wait) at the station since morning. (Use Present Perfect Continuous Tense)\n(c) She wrote a heartfelt letter to her grandmother. (Rewrite in Present Perfect Tense)",
+          "answer": "(a) He had been painting the gate when it started to rain heavily.\n(b) We have been waiting at the station since morning.\n(c) She has written a heartfelt letter to her grandmother.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Covers 'since' + continuous and interrupted past action.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 4 — Rewrite as directed (3 × 1 = 3 marks):\n(a) Before the doctor arrived, the patient ________ (faint). (Use Past Perfect Tense)\n(b) The children play cricket in the park. (Rewrite in Past Continuous Tense)\n(c) By next Monday, the workers ________ (repair) the bridge. (Use Future Perfect Tense)",
+          "answer": "(a) Before the doctor arrived, the patient had fainted.\n(b) The children were playing cricket in the park.\n(c) By next Monday, the workers will have repaired the bridge.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). High-frequency sequence-of-tenses drill.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -5788,8 +6205,38 @@
       ],
       "expected": [
         {
-          "question": "Expect 3 idioms (1 mark each) — meaning and/or sentence — drawn from the common school idiom bank (the 12 above plus similar: 'a blessing in disguise', 'once in a blue moon', 'call it a day', 'burn the midnight oil', 'piece of cake', 'spill the beans').",
-          "rationale": "Blueprint VSA 3#(1); the same format ran 2022-2025 with fresh idioms each year.",
+          "question": "Practice Set 1 — Write the meaning of the following idioms and phrases and make sentences of your own (3 × 1 = 3 marks):\n(a) A blessing in disguise\n(b) Burn the midnight oil\n(c) Once in a blue moon",
+          "answer": "(a) A blessing in disguise — Something that seems bad at first but turns out good later.\n    Sentence: Missing that early train proved to be a blessing in disguise when I met my future mentor at the station.\n(b) Burn the midnight oil — Study or work late into the night.\n    Sentence: Maya burned the midnight oil all week to prepare for her final biology exam.\n(c) Once in a blue moon — Very rarely.\n    Sentence: My cousin lives abroad, so we get to meet him only once in a blue moon.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Standard school idiom bank matching 2022–2025 format.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 2 — Write the meaning of the following idioms and phrases and make sentences of your own (3 × 1 = 3 marks):\n(a) Spill the beans\n(b) A piece of cake\n(c) Call it a day",
+          "answer": "(a) Spill the beans — Accidentally or deliberately reveal a secret.\n    Sentence: We planned a surprise party for Rohan, but his little sister spilled the beans.\n(b) A piece of cake — Something very easy to do.\n    Sentence: After weeks of practice, solving the grammar section felt like a piece of cake.\n(c) Call it a day — Stop working on something for the rest of the day.\n    Sentence: We have finished painting two rooms; let us call it a day and rest now.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Everyday high-yield board idioms.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 3 — Write the meaning of the following idioms and phrases and make sentences of your own (3 × 1 = 3 marks):\n(a) Break the ice\n(b) Bite off more than one can chew\n(c) Beat around the bush",
+          "answer": "(a) Break the ice — Do or say something to relieve tension and start friendly conversation.\n    Sentence: The teacher told a light joke to break the ice on the first day of class.\n(b) Bite off more than one can chew — Take on a task too big or difficult to manage.\n    Sentence: By joining three clubs during board-exam year, he bit off more than he could chew.\n(c) Beat around the bush — Avoid getting to the main point directly.\n    Sentence: Please stop beating around the bush and tell me honestly what happened.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Fresh idiom rotation complementing PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 4 — Write the meaning of the following idioms and phrases and make sentences of your own (3 × 1 = 3 marks):\n(a) Under the weather\n(b) Cost an arm and a leg\n(c) Hit the nail on the head",
+          "answer": "(a) Under the weather — Feeling slightly unwell or tired.\n    Sentence: I stayed home from practice yesterday because I was feeling under the weather.\n(b) Cost an arm and a leg — Be extremely expensive.\n    Sentence: Repairing the imported car's engine cost him an arm and a leg.\n(c) Hit the nail on the head — Describe a situation or problem with exact accuracy.\n    Sentence: When Priya blamed poor time management for our delay, she hit the nail on the head.",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 3#(1). Completes 12 high-probability fresh idioms across 4 sets.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -6052,8 +6499,38 @@
       ],
       "expected": [
         {
-          "question": "Expect 4 one-mark modal fill-ins covering ability, obligation, advice/permission, deduction/request, and possibly a past modal (should have / could have) or 'have to/need to' question form.",
-          "rationale": "Blueprint VSA 4#(1); the same five-use spread ran 2021-2025.",
+          "question": "Practice Set 1 — Fill in the blanks with appropriate modal auxiliaries (4 × 1 = 4 marks):\n(a) ________ I borrow your dictionary for a minute? (formal permission)\n(b) Students ________ submit their assignments before Friday. (strong obligation)\n(c) She ________ play the violin beautifully when she was eight. (past ability)\n(d) Take a raincoat; it ________ rain later in the evening. (possibility)",
+          "answer": "(a) May\n(b) must\n(c) could\n(d) might (or may)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 4#(1). Covers permission, obligation, past ability, and possibility.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 2 — Fill in the blanks with appropriate modal auxiliaries (4 × 1 = 4 marks):\n(a) You ________ have informed us earlier; we waited for an hour. (past regret/criticism)\n(b) ________ you please pass me the salt? (polite request)\n(c) One ________ respect one's elders and teachers. (moral duty)\n(d) That ________ be Ravi's brother — they look completely different. (negative deduction)",
+          "answer": "(a) should\n(b) Could (or Would)\n(c) ought to (or should)\n(d) can't (cannot)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 4#(1). Includes past modal ('should have'), polite request, moral duty, and deduction.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 3 — Fill in the blanks with appropriate modal auxiliaries (4 × 1 = 4 marks):\n(a) You ________ worry about the tickets; I have already booked them. (absence of necessity)\n(b) I ________ rather walk than wait in this traffic. (preference)\n(c) He ________ speak four languages fluently. (present ability)\n(d) Everyone ________ wear a seat belt while driving. (rule/obligation)",
+          "answer": "(a) need not (or don't need to)\n(b) would\n(c) can\n(d) must (or has to)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 4#(1). Mirrors PYQ patterns ('need not', 'would rather', 'can', 'must').",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Practice Set 4 — Fill in the blanks with appropriate modal auxiliaries (4 × 1 = 4 marks):\n(a) The lights are on; they ________ be at home. (strong logical deduction)\n(b) We ________ save water if we want to avoid a summer crisis. (advice)\n(c) He ________ have forgotten the address, otherwise he would be here by now. (past possibility/deduction)\n(d) ________ you mind closing the window? (polite request)",
+          "answer": "(a) must\n(b) should\n(c) must (or might / may)\n(d) Would",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027: VSA 4#(1). Covers logical deduction, advice, past modal, and polite 'Would you mind'.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }

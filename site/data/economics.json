@@ -775,20 +775,74 @@
       ],
       "expected": [
         {
-          "topic": "MCQ on basic concepts (final vs intermediate goods, two-sector economy, stock vs flow)",
-          "rationale": "Blueprint 2027 allocates 1 MCQ(1) to this unit; goods-classification/two-sector MCQs appeared in 2024 (Q1, Q2) and 2025 (Q1) — the most reliable 1-mark slot.",
+          "question": "Which of the following is a stock variable?\n(a) National income\n(b) Capital formation\n(c) Wealth\n(d) Exports",
+          "answer": "(c) Wealth.\n\nExplanation: A stock variable is measured at a particular point in time (e.g., wealth, capital stock, money supply, population). National income, capital formation (investment), and exports are flow variables because they are measured over a period of time (usually a year).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ(1) to Introduction; stock vs flow classification is one of the highest-probability basic-concept MCQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-II(4): Importance of macroeconomics OR circular flow of income in a two-sector economy",
-          "rationale": "Blueprint gives this unit 1 SA-II(4); importance of macro (2021, 2024) and circular flow (2023, 6-mark) are the unit's two highest-frequency descriptive topics, and circular flow was last asked descriptively in 2023.",
+          "question": "In a two-sector economy, which of the following statements correctly defines the money flow?\n(a) Flow of goods and services from firms to households\n(b) Flow of factor services from households to firms\n(c) Flow of factor payments from firms to households and consumption expenditure from households to firms\n(d) Flow of raw materials between industries",
+          "answer": "(c) Flow of factor payments from firms to households and consumption expenditure from households to firms.\n\nExplanation: Real flow (physical flow) refers to the movement of factor services and goods/services. Money flow (nominal flow) refers to the movement of money in the opposite direction — factor payments (wages, rent, interest, profit) and spending on consumption.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; two-sector circular flow (real vs money flow) is repeatedly tested in 1-mark questions.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which of the following is classified as an intermediate good?\n(a) A tractor purchased by a farmer for ploughing\n(b) Milk purchased by a household for daily consumption\n(c) Flour purchased by a bakery to make bread\n(d) A washing machine purchased by a family",
+          "answer": "(c) Flour purchased by a bakery to make bread.\n\nExplanation: Intermediate goods are used as raw materials for further production or for resale during the same accounting year and are not included separately in national income. The tractor is a final capital good; milk and the washing machine bought by households are final consumption goods.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; final vs intermediate goods distinction appears almost every year in NBSE objective items.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Who authored 'The General Theory of Employment, Interest and Money' (1936), which marked the emergence of modern macroeconomics?",
+          "answer": "John Maynard Keynes.\n\nPublished in 1936 following the Great Depression (1929–33), Keynes's General Theory challenged classical laissez-faire theory and established macroeconomics as a separate branch of economics.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; Great Depression and Keynes's General Theory remain foundational objective-type favourites.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the circular flow of income in a two-sector economy with the help of a neat flow diagram description. Distinguish between real flow and money flow.",
+          "answer": "A two-sector economy consists of only Households and Firms (no government and no foreign sector), assuming households spend their entire income and firms sell all output (no savings initially).\n\nCircular Flow:\n1. Households → Firms (Real Flow): Supply of factor services — land, labour, capital, and entrepreneurship.\n2. Firms → Households (Money Flow): Payment of factor incomes — rent, wages, interest, and profit.\n3. Households → Firms (Money Flow): Consumption expenditure on goods and services.\n4. Firms → Households (Real Flow): Supply of final goods and services.\n\nDiagram description:\nDraw two boxes — 'Households' (left) and 'Firms' (right). Outer loop (clockwise): top arrow Households→Firms labelled 'Factor Services (Real Flow)'; bottom arrow Firms→Households labelled 'Goods & Services (Real Flow)'. Inner loop (anti-clockwise): top arrow Firms→Households labelled 'Factor Payments (Money Flow)'; bottom arrow Households→Firms labelled 'Consumption Expenditure (Money Flow)'.\n\nKey Principle: Total production = Total factor income = Total consumption expenditure. Thus, Real Flow moves opposite to Money Flow and both are equal in value.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II(4) to Introduction; the two-sector circular flow model is the core 4-mark question of this unit.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State and explain any four points highlighting the importance of macroeconomics.",
+          "answer": "Macroeconomics studies the economy as a whole using aggregates such as national income, employment, and general price level. Its four major points of importance are:\n\n1. Formulation of Economic Policy: It provides the analytical base for governments and central banks to design fiscal, monetary, and trade policies to achieve stability, growth, and full employment.\n2. Measurement of National Income: It develops accounting frameworks (GDP, GNP, NNP) to measure economic performance, guide planning, and enable international comparisons.\n3. Understanding Income and Employment: It explains how aggregate demand and aggregate supply determine equilibrium output and employment, helping diagnose unemployment and inflation.\n4. Analysis and Control of Business Cycles: It helps understand recurring phases of prosperity, recession, depression, and recovery so corrective measures can moderate fluctuations.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot; importance of macroeconomics directly alternates with circular flow in 4-mark board papers.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Briefly explain the four phases of a business cycle.",
+          "answer": "A business cycle refers to recurring upward and downward fluctuations in aggregate economic activity (output, income, employment, and prices) over time. Its four phases are:\n\n1. Prosperity (Expansion / Boom): Output, employment, investment, profits, and demand rise steadily, approaching full employment. Prices tend to rise due to high demand.\n2. Recession (Downturn): Economic activity starts slowing after reaching a peak. Investment falls, business confidence weakens, sales decline, and unemployment begins to rise.\n3. Depression (Trough): Output, income, employment, and prices fall to their lowest levels. There is widespread unemployment, excess capacity, bank failures, and pessimism (e.g., Great Depression of 1929–33).\n4. Recovery (Revival): Gradual revival begins as replacement investment, low interest rates, or government stimulus restore demand, leading to rising output, employment, and confidence.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) alternative covering an under-tested syllabus topic (business cycle phases).",
           "confidence": "medium-high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Business cycle phases / basic problems of an economy",
-          "rationale": "Recently unasked as descriptive questions (business cycle: 2023 only; basic problems: 2024 visually-impaired alternate only); plausible 2-4 mark items.",
+          "question": "Explain the four major sectors of an open macroeconomy and distinguish briefly between microeconomics and macroeconomics.",
+          "answer": "Four Sectors of an Open Economy:\n1. Household Sector: Owners of factors of production; supply factor services and consume goods and services.\n2. Firm (Business) Sector: Hires factors of production to produce goods and services for sale.\n3. Government Sector: Collects taxes, provides public goods, regulates markets, and uses fiscal policy.\n4. Foreign (External) Sector: Engages in exports and imports of goods, services, and capital flows.\n\nMicroeconomics vs Macroeconomics:\n- Scope: Microeconomics studies individual units (a household, firm, market); macroeconomics studies aggregates (national income, inflation, employment).\n- Central Problem: Micro focuses on price determination and resource allocation; macro focuses on income, output, and employment determination.\n- Tools: Micro uses demand and supply; macro uses aggregate demand (AD) and aggregate supply (AS).",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) syllabus coverage pairing the four sectors with the micro vs macro distinction.",
           "confidence": "medium",
           "source": "composed-blueprint-based"
         }
@@ -1427,27 +1481,93 @@
       ],
       "expected": [
         {
-          "topic": "LA-I(6)*: steps + precautions of a measurement method — most likely value added/product method or income method (recently unasked as the 6-mark item), or the expenditure method",
-          "rationale": "Blueprint gives this unit 1 LA-I(6)*; measurement-method questions appeared in all five papers (2021 Q30b, 2022 Q23, 2023 Q24, 2024 Q24b, 2025 Q24a). Value-added steps (2023) and income-method precautions (2023-VI) were last asked in 2023; expenditure method appeared 2022/2025. A measurement question in any of the three methods is near-certain.",
+          "question": "Distinguish between factor payments and transfer payments with one example of each.",
+          "answer": "Factor Payments: Payments made to the owners of factors of production in return for productive services rendered (e.g., wages, rent, interest, profit). They are included in national income.\n\nTransfer Payments: One-sided payments made without any corresponding productive service rendered in return (e.g., old-age pensions, scholarships, unemployment allowance). They are excluded from national income.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 2 SA-I(2) questions to this unit; factor vs transfer payments is a classic 2-mark staple.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-II(4): related aggregates — GNDI vs NNDI, or sources of NFIA, or GDP limitations as welfare indicator",
-          "rationale": "Blueprint gives 1 SA-II(4); related-aggregate questions rotated (GNDI/NNDI 2021, PDI 2022, NFIA 2024, GDP-welfare 2024). GNDI/NNDI (2021) and NFIA (2024) are due for recurrence.",
+          "question": "Distinguish between National Income at current prices and National Income at constant prices. Which one is a better indicator of economic growth?",
+          "answer": "National Income at Current Prices (Nominal NI): Value of final goods and services measured using prices prevailing in the current accounting year. It can rise due to inflation even without higher output.\n\nNational Income at Constant Prices (Real NI): Value of final goods and services measured using prices of a chosen base year. It changes only when physical output changes.\n\nBetter indicator: National Income at constant prices (Real NI) is the better indicator of economic growth because it eliminates the distorting effect of price changes.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; current vs constant prices / nominal vs real GDP is frequently asked for 2 marks.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-I(2) ×2: current vs constant prices / real NI; depreciation terminology; transfer vs factor payments; value of output",
-          "rationale": "Blueprint gives 2 SA-I(2); these 2-mark staples rotate every year (2021 Q11/Q12, 2022 Q3/Q16, 2023 Q2/Q3/Q13, 2025 Q20).",
+          "question": "What is meant by depreciation (consumption of fixed capital)? State how it links Gross Domestic Product and Net Domestic Product.",
+          "answer": "Depreciation (Consumption of Fixed Capital) is the fall in the value of fixed capital assets (machinery, buildings, equipment) due to normal wear and tear, passage of time, and expected obsolescence during production.\n\nLink: NDP = GDP − Depreciation. Subtracting depreciation from Gross Domestic Product gives Net Domestic Product.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; depreciation terminology and Gross-to-Net identity are high-frequency short items.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Numerical on national income aggregates (GDP→NNPfc conversion; value added; APC from given data)",
-          "rationale": "Blueprint weightage (14 marks, 4 questions) plus the single explicit numerical in 2025 (Q13, APC) suggests aggregate-conversion numerals are likely in the SA-I slots; NCERT-style conversions (market price ↔ factor cost, gross ↔ net) are classic NBSE material.",
-          "confidence": "medium",
+          "question": "What is the problem of double counting in national income accounting? State any two ways to avoid it.",
+          "answer": "Double counting refers to counting the value of the same good or service more than once while estimating national income (e.g., counting both the value of wheat/flour and the full value of bread). This overstates national income.\n\nWays to avoid it:\n1. Final Output Method: Include only the market value of final goods and services, excluding intermediate goods.\n2. Value Added Method: Sum only the net value added (Value of Output − Intermediate Consumption) at each stage of production.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; double counting is central to value-added and product-method questions.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Calculate Net Value Added at Factor Cost (NVA_FC) from the following data (in ₹ crore): Sales = 500, Closing stock = 40, Opening stock = 20, Purchase of intermediate products = 220, Depreciation = 30, Indirect taxes = 50, Subsidies = 10.",
+          "answer": "Formulae:\n• Change in Stock = Closing Stock − Opening Stock\n• Value of Output = Sales + Change in Stock\n• GVA_MP = Value of Output − Intermediate Consumption\n• NVA_FC = GVA_MP − Depreciation − Net Indirect Taxes (Indirect Taxes − Subsidies)\n\nStep-by-step calculation:\n1. Change in Stock = 40 − 20 = ₹20 crore\n2. Value of Output = 500 + 20 = ₹520 crore\n3. GVA_MP = 520 − 220 = ₹300 crore\n4. Net Indirect Taxes (NIT) = 50 − 10 = ₹40 crore\n5. NVA_FC = 300 − 30 − 40 = ₹230 crore\n\nAnswer: NVA_FC = ₹230 crore.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot; concise NCERT-style Value Added numericals are a reliable 4-mark test of aggregates.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four limitations of GDP as an indicator of economic welfare.",
+          "answer": "Although GDP measures aggregate output, it does not fully reflect economic welfare for four key reasons:\n\n1. Distribution of Income: GDP does not show how income is distributed. If GDP grows but wealth concentrates among a few rich people, overall welfare may not rise.\n2. Non-Monetary Exchanges: Services performed within households (e.g., cooking, caregiving by family members) and barter exchanges are excluded from GDP even though they contribute significantly to welfare.\n3. Externalities: GDP ignores negative externalities (pollution, deforestation, traffic congestion) and positive externalities (public parks, vaccination benefits) caused by economic activity.\n4. Composition of Output: Higher production of war goods, tobacco, or luxury items raises GDP just as much as schools, hospitals, or food grains, yet their contributions to welfare differ sharply.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II(4) to National Income; GDP and welfare limitations is one of the most repeated 4-mark questions.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the concepts of Gross National Disposable Income (GNDI) and Net National Disposable Income (NNDI). Also state the three components of Net Factor Income from Abroad (NFIA).",
+          "answer": "Gross National Disposable Income (GNDI): Total income available to the residents of a country from all sources (both earned factor income and net current transfers from the rest of the world) for consumption and gross saving.\nFormula: GNDI = GNP_MP + Net Current Transfers from Rest of the World (NCTRW).\n\nNet National Disposable Income (NNDI): The maximum amount residents can consume or save without reducing the existing stock of fixed capital.\nFormula: NNDI = NNP_MP + Net Current Transfers from Rest of the World = GNDI − Depreciation.\n\nThree Components (Sources) of NFIA:\n1. Net compensation of employees (income earned by residents working abroad less non-residents working domestically).\n2. Net income from property and entrepreneurship (rent, interest, dividends, profits from abroad less paid abroad).\n3. Net retained earnings of resident companies abroad (less retained earnings of foreign companies in the domestic territory).",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot; related aggregates (GNDI/NNDI) and NFIA components are explicitly listed in syllabusTopics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the steps and precautions involved in estimating National Income by the Value Added (Product) Method.",
+          "answer": "The Value Added Method estimates national income by measuring the net contribution of each producing enterprise in the domestic economy during an accounting year.\n\nSteps:\n1. Identify and classify all producing enterprises into primary, secondary, and tertiary sectors.\n2. Estimate Value of Output of each enterprise: Value of Output = Sales + Change in Stock (Closing Stock − Opening Stock).\n3. Calculate Gross Value Added at Market Price (GVA_MP) = Value of Output − Intermediate Consumption. Summing GVA_MP across all sectors gives GDP_MP.\n4. Convert GDP_MP to National Income (NNP_FC):\n   NNP_FC = GDP_MP − Depreciation − Net Indirect Taxes + Net Factor Income from Abroad (NFIA).\n\nPrecautions (any four):\n1. Exclude the value of intermediate goods to avoid double counting.\n2. Exclude sale and purchase of second-hand goods (already counted when originally produced); include only brokerage/commission earned.\n3. Include the imputed value of goods produced for self-consumption (e.g., farm output retained by farmers) and imputed rent of owner-occupied houses.\n4. Exclude non-market domestic services (e.g., household work by family members) and illegal activities.\n5. Include change in stock of finished/semi-finished goods and own-account production of fixed assets.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I(6)* (with internal choice) to National Income; Product/Value Added method steps and precautions is a prime 6-mark candidate.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the Income Method of measuring National Income, describing its main components, steps, and key precautions.",
+          "answer": "The Income Method measures national income as the sum of all factor incomes generated within the domestic territory during an accounting year.\n\nMain Components (Sum = NDP_FC / Domestic Income):\n1. Compensation of Employees (CoE): Wages and salaries in cash, payments in kind, and employers' contributions to social security schemes.\n2. Operating Surplus: Income from property and entrepreneurship — Rent, Royalty, Interest, and Profit (dividends + corporate tax + undistributed/retained profits).\n3. Mixed Income of Self-Employed: Combined income of unincorporated enterprises (farmers, shopkeepers, professionals) where labour and capital incomes cannot be separated.\n\nSteps:\n1. Identify and classify producing enterprises employing factors of production.\n2. Classify factor payments into CoE, Operating Surplus, and Mixed Income.\n3. Sum these three components to obtain Domestic Income (NDP_FC).\n4. Add Net Factor Income from Abroad (NFIA) to obtain National Income (NNP_FC = NDP_FC + NFIA).\n\nPrecautions:\n1. Exclude transfer incomes (pensions, scholarships, gifts, unemployment allowance).\n2. Exclude income from sale of second-hand goods and financial assets (shares, bonds); include only commission/brokerage earned.\n3. Exclude windfall gains (lotteries, capital gains).\n4. Include imputed rent of owner-occupied houses and imputed value of own-account production.\n5. Exclude direct taxes (already part of factor income) and death duties/wealth taxes.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* OR-choice angle; Income Method complements Value Added Method as a top 6-mark essay.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Calculate National Income (NNP_FC) using BOTH (a) the Income Method and (b) the Expenditure Method from the following data (in ₹ crore):\n• Wages and salaries = 800\n• Employers' contribution to social security = 100\n• Rent = 150\n• Interest = 120\n• Profit = 250\n• Mixed income of self-employed = 300\n• Private final consumption expenditure = 1,200\n• Government final consumption expenditure = 400\n• Gross domestic fixed capital formation = 350\n• Change in stock = 50\n• Net exports = −30\n• Depreciation = 100\n• Net indirect taxes = 150\n• Net factor income from abroad (NFIA) = −20",
+          "answer": "(a) Income Method:\n• Compensation of Employees (CoE) = Wages & Salaries + Employers' Social Security\n  = 800 + 100 = ₹900 crore\n• Operating Surplus = Rent + Interest + Profit\n  = 150 + 120 + 250 = ₹520 crore\n• Mixed Income = ₹300 crore\n• NDP_FC = CoE + Operating Surplus + Mixed Income\n  = 900 + 520 + 300 = ₹1,720 crore\n• NNP_FC (National Income) = NDP_FC + NFIA\n  = 1,720 + (−20) = ₹1,700 crore\n\n(b) Expenditure Method:\n• Gross Domestic Capital Formation = Gross Fixed Capital Formation + Change in Stock\n  = 350 + 50 = ₹400 crore\n• GDP_MP = PFCE + GFCE + Gross Domestic Capital Formation + Net Exports\n  = 1,200 + 400 + 400 + (−30) = ₹1,970 crore\n• NNP_FC (National Income) = GDP_MP − Depreciation − Net Indirect Taxes + NFIA\n  = 1,970 − 100 − 150 + (−20) = ₹1,700 crore\n\nBoth methods reconcile accurately: National Income (NNP_FC) = ₹1,700 crore.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* numerical OR-choice angle; verified dual-method reconciliation numerical mirroring NCERT/NBSE 6-mark problems.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2073,27 +2193,75 @@
       ],
       "expected": [
         {
-          "topic": "LA-II(8)*: equilibrium determination — AD=AS or S=I approach with diagram; or full-employment/under-employment equilibrium; or investment multiplier",
-          "rationale": "Blueprint gives 1 LA-II(8)* to this unit; equilibrium questions appeared in ALL five papers (2021 AD=AS, 2022 S=I, 2023 AD=AS, 2024 S=I + full equilibrium, 2025 under-employment equilibrium). The multiplier appeared 2022 and 2025. All variants are due; any of these as the 8-mark question is near-certain.",
+          "question": "If the Marginal Propensity to Consume (MPC) is 0.75, calculate: (a) Marginal Propensity to Save (MPS), and (b) the value of the Investment Multiplier (k).",
+          "answer": "(a) MPS = 1 − MPC = 1 − 0.75 = 0.25.\n(b) Investment Multiplier (k) = 1 / (1 − MPC) = 1 / MPS = 1 / 0.25 = 4.\n\nInterpretation: An increase in autonomous investment of ₹1 crore will raise equilibrium income by ₹4 crore.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 2 SA-I(2) questions to this unit; MPC/MPS/multiplier micro-numericals are classic 2-mark items.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-I(2) ×2: propensity concepts (APC/MPC/APS/MPS) — possibly a numerical; or leakage/injection; or break-even point",
-          "rationale": "Blueprint gives 2 SA-I(2); propensities appeared every year (2021 Q5/Q18, 2022 Q17, 2024 Q20, 2025 Q11/Q13). A small numerical (APC/MPC/multiplier from given data) is likely given 2025 precedent.",
+          "question": "Distinguish between Average Propensity to Consume (APC) and Marginal Propensity to Consume (MPC). Can APC be greater than 1?",
+          "answer": "APC is the ratio of total consumption to total income (APC = C / Y). It shows the proportion of total income spent on consumption.\n\nMPC is the ratio of change in consumption to change in income (MPC = ΔC / ΔY). It shows the proportion of additional income spent on consumption.\n\nYes, APC can be greater than 1 at very low levels of income when consumption exceeds income (dissaving, funded by past savings or borrowing). In contrast, MPC normally lies between 0 and 1 (0 ≤ MPC ≤ 1).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; APC vs MPC conceptual distinction is frequently examined.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Saving function / break-even point (diagram)",
-          "rationale": "Saving function asked 2023 and 2025 (8-mark); break-even asked 2025 (VI alternate). Could reappear as a 2-4 mark item or within the LA-II.",
-          "confidence": "medium-high",
+          "question": "What is the break-even point in the consumption/saving function? State the values of APC and APS at this point.",
+          "answer": "The break-even point is the level of income at which total consumption equals total income (C = Y), so saving is zero (S = 0).\n\nAt the break-even point:\n• APC = C / Y = 1\n• APS = S / Y = 0\n\nOn a diagram, it is the point where the consumption curve intersects the 45° income line (and where the saving curve crosses the X-axis).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; break-even point and propensity values are high-yield short answers.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Assumptions of short-run equilibrium / aggregate demand-supply concepts",
-          "rationale": "2023 Q17 (assumptions, 4 marks) and 2021 Q4/Q22 (AS, AD components) — moderate-frequency conceptual items; plausible SA/short-LA material.",
+          "question": "State any two assumptions of short-run Keynesian equilibrium determination of income and employment.",
+          "answer": "1. Fixed Price Level and Wage Rate: Prices, money wages, and interest rates are assumed to remain constant in the short run, so output adjusts to changes in aggregate demand.\n2. Closed Two-Sector Economy (basic model) and Autonomous Investment: Often modelled with no government or foreign trade initially, and investment is treated as autonomous (independent of income). Excess productive capacity is also assumed to exist.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) alternative covering the assumptions syllabus topic.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the determination of equilibrium level of income and output using the Aggregate Demand = Aggregate Supply (AD = AS) approach with a suitable diagram description. What happens when AD > AS or AD < AS?",
+          "answer": "In a short-run two-sector economy, Aggregate Demand is AD = C + I (consumption + autonomous investment) and Aggregate Supply equals national income (AS = Y = C + S). Equilibrium is attained where planned expenditure equals planned output: AD = AS.\n\nDiagram description (Keynesian Cross):\n• Plot Income/Output (Y) on the X-axis and AD/AS on the Y-axis.\n• Draw a 45° line from the origin representing AS = Y (every point satisfies Y = C + S).\n• Draw the upward-sloping AD curve (C + I) starting from positive vertical intercept (a + I), flatter than the 45° line (slope = MPC < 1).\n• The point E where AD intersects the 45° line determines equilibrium income OY* and equilibrium expenditure.\n\nAdjustment Mechanism when Economy is out of Equilibrium:\n1. When AD > AS (left of E): Planned spending exceeds current output. Firms experience an unplanned decline in inventories. To replenish stocks, firms expand production and employment until output rises to OY* and AD = AS.\n2. When AD < AS (right of E): Planned spending falls short of output. Firms face an unplanned accumulation of unsold inventories. They cut back production and employment until output falls to OY* and AD = AS.\n\nThus, equilibrium is stable at E where unplanned inventory change is zero.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 allocates 1 LA-II(8)* (with internal choice) to this chapter; AD=AS Keynesian cross with inventory adjustment is the #1 8-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the determination of equilibrium income using the Saving = Investment (S = I) approach with a diagram description. Also explain the concepts of full-employment equilibrium, under-employment equilibrium, deflationary gap, and inflationary gap.",
+          "answer": "Equilibrium Condition (S = I Approach):\nSince AD = C + I and AS = C + S, equilibrium (AD = AS) implies C + I = C + S, i.e., planned Saving (S) equals planned Investment (I). Saving is a leakage from the circular flow; investment is an injection.\n\nDiagram description:\n• X-axis: Income (Y); Y-axis: Saving and Investment (S, I).\n• Draw a horizontal investment line (I) parallel to the X-axis (autonomous investment).\n• Draw an upward-sloping saving line (S = −a + (1−b)Y) starting below the origin (−a), crossing the X-axis at the break-even point, and intersecting line I at point E (equilibrium income OY*).\n\nAdjustment Mechanism:\n• If S > I (right of E): Leakage exceeds injection; households spend less than firms expected, unsold stock accumulates, and firms reduce output until S = I at OY*.\n• If S < I (left of E): Injection exceeds leakage; demand exceeds output, inventories fall, and firms expand output until S = I at OY*.\n\nEquilibrium Situations:\n1. Full-Employment Equilibrium: AD equals AS at the full-employment level of output (all willing resources at prevailing wages are employed).\n2. Under-Employment Equilibrium: AD equals AS at an output level below full employment, leaving involuntary unemployment.\n3. Deflationary Gap (Deficient Demand): Shortfall of actual AD below the AD required to maintain full employment. It causes recessionary pressure, falling prices, and involuntary unemployment.\n4. Inflationary Gap (Excess Demand): Excess of actual AD over the AD required to maintain full employment. Since output cannot rise beyond full employment, it creates upward pressure on prices (demand-pull inflation).",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* OR-choice angle; S=I approach paired with deflationary/inflationary gaps covers the major alternative essay.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is meant by the Investment Multiplier? Derive its formula and illustrate its working with a step-by-step numerical example assuming MPC = 0.8 and an initial increase in investment of ₹100 crore. Also find the equilibrium income if C = 100 + 0.8Y and I = 200.",
+          "answer": "Meaning: The Investment Multiplier (k) measures the ratio of change in equilibrium national income (ΔY) to the initial change in autonomous investment (ΔI) that caused it.\n\nDerivation:\nAt equilibrium: Y = C + I ⇒ ΔY = ΔC + ΔI\nSince ΔC = MPC · ΔY:\nΔY = MPC · ΔY + ΔI\nΔY(1 − MPC) = ΔI\nk = ΔY / ΔI = 1 / (1 − MPC) = 1 / MPS\n\nWorking (MPC = 0.8, ΔI = ₹100 crore):\nk = 1 / (1 − 0.8) = 1 / 0.2 = 5\n• Round 1: ΔI = ₹100 cr → ΔY = ₹100 cr → ΔC = 0.8 × 100 = ₹80 cr → ΔS = ₹20 cr\n• Round 2: ΔY = ₹80 cr → ΔC = 0.8 × 80 = ₹64 cr → ΔS = ₹16 cr\n• Round 3: ΔY = ₹64 cr → ΔC = 0.8 × 64 = ₹51.2 cr → ΔS = ₹12.8 cr\n• Round 4: ΔY = ₹51.2 cr → ΔC = 0.8 × 51.2 = ₹40.96 cr → ΔS = ₹10.24 cr\nContinuing geometrically:\nTotal ΔY = 100 + 80 + 64 + ... = 100 × 5 = ₹500 crore\nTotal ΔC = 80 × 5 = ₹400 crore\nTotal ΔS = 20 × 5 = ₹100 crore (= initial ΔI)\n\nEquilibrium Income for C = 100 + 0.8Y and I = 200:\nAt equilibrium: Y = C + I\nY = 100 + 0.8Y + 200\nY − 0.8Y = 300\n0.2Y = 300\nY = 300 / 0.2 = ₹1,500 crore\n(Check: C = 100 + 0.8(1,500) = 1,300; C + I = 1,300 + 200 = 1,500 = Y; S = 1,500 − 1,300 = 200 = I.)",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* numerical/derivation OR-choice angle; verified multiplier working table + equilibrium income calculation.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the consumption function (C = a + bY) and derive the saving function (S = −a + (1−b)Y) from it. Using a schedule for Y = 0, 100, 200, 300, 400 with a = 40 and b = 0.8, calculate C, S, APC, APS, MPC, and MPS, and identify the break-even income.",
+          "answer": "Consumption Function: C = a + bY, where 'a' is autonomous consumption (consumption at zero income), 'b' is MPC (0 < b < 1), and Y is income.\n\nDerivation of Saving Function:\nSince Y = C + S ⇒ S = Y − C = Y − (a + bY) = −a + (1 − b)Y, where (1 − b) = MPS.\n\nSchedule (a = 40, b = 0.8, so C = 40 + 0.8Y and S = −40 + 0.2Y):\n• Y = 0:   C = 40,  S = −40, APC = —,    APS = —,     MPC = —,   MPS = —\n• Y = 100: C = 120, S = −20, APC = 1.20, APS = −0.20, MPC = 0.8, MPS = 0.2\n• Y = 200: C = 200, S = 0,   APC = 1.00, APS = 0.00,  MPC = 0.8, MPS = 0.2  [Break-even]\n• Y = 300: C = 280, S = 20,  APC = 0.93, APS = 0.07,  MPC = 0.8, MPS = 0.2\n• Y = 400: C = 360, S = 40,  APC = 0.90, APS = 0.10,  MPC = 0.8, MPS = 0.2\n\nBreak-even point: Y = 200, where C = Y = 200, S = 0, APC = 1, and APS = 0. Notice that APC + APS = 1 and MPC + MPS = 1 at every income level.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* syllabus coverage combining consumption/saving function derivation with complete numerical schedule.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2542,20 +2710,74 @@
       ],
       "expected": [
         {
-          "topic": "MCQs ×2: RBI establishment year; credit creation; demand deposit; functions of money; CRR/SLR identification",
-          "rationale": "Blueprint gives 2 MCQ(1) to this unit; 1-mark money/banking MCQs appeared in 2023 (define money, liquidity trap), 2025 (RBI year, credit creation). These are the reliable 1-mark slots.",
+          "question": "When was the Reserve Bank of India (RBI) established and nationalised?\n(a) Established 1935, Nationalised 1949\n(b) Established 1947, Nationalised 1955\n(c) Established 1935, Nationalised 1969\n(d) Established 1949, Nationalised 1969",
+          "answer": "(a) Established 1935, Nationalised 1949.\n\nExplanation: RBI was set up on 1 April 1935 under the RBI Act, 1934 (Hilton Young Commission recommendation) and was nationalised on 1 January 1949.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQ(1) to Money and Banking; RBI establishment/nationalisation years are classic 1-mark questions.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-II(4): functions of central bank OR commercial banks; or credit creation mechanism; or store of value application",
-          "rationale": "Blueprint gives 1 SA-II(4); functions questions appeared 2022 (money), 2023 (commercial banks), 2024 (central bank), 2025 (store of value). Credit creation (2025 MCQ) is due for a descriptive treatment; functions of central bank last asked 2024.",
+          "question": "If the Cash Reserve Ratio (CRR) is 20% (with no other leakages), what is the value of the money (deposit) multiplier?\n(a) 2\n(b) 4\n(c) 5\n(d) 20",
+          "answer": "(c) 5.\n\nExplanation: Money Multiplier = 1 / LRR (here CRR) = 1 / 0.20 = 5. An initial primary deposit of ₹100 can create total deposits of ₹500.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; credit/money multiplier formula check is a staple objective item.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Liquidity trap / intrinsic vs face value / deposits (short items)",
-          "rationale": "Recently asked (2023 Q5, 2024 Q14, 2022 Q5); could recur as MCQ/short items if the 2027 paper rotates.",
+          "question": "Which measure of money supply is known as 'Narrow Money'?\n(a) M1 = Currency with public + Demand deposits + Other deposits with RBI\n(b) M3 = M1 + Time deposits with banks\n(c) M1 + Post office savings\n(d) Time deposits only",
+          "answer": "(a) M1 = Currency with public + Demand deposits + Other deposits with RBI.\n\nExplanation: M1 is the most liquid measure of money supply and is called narrow money. M3 is called broad money.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; M1 vs M3 definitions and demand deposit recognition are high-yield MCQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which of the following statements correctly distinguishes between fiat money and commodity money?",
+          "answer": "Fiat money has little or no intrinsic value but derives value from government decree/legal tender authority (e.g., currency notes and coins). Commodity money is made of a commodity whose intrinsic value equals its face value (e.g., gold or silver coins in the past).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; intrinsic vs face value and types of money appear frequently in short items.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four functions of a Central Bank (Reserve Bank of India).",
+          "answer": "The Central Bank (RBI in India) is the apex monetary authority. Its four major functions are:\n\n1. Monopoly of Note Issue: It has the sole legal authority to issue currency notes (in India, all notes except ₹1 note and coins, which are issued by the Ministry of Finance). This ensures uniformity and public confidence.\n2. Banker, Agent, and Advisor to the Government: It maintains government accounts, collects taxes, makes payments, manages public debt, and advises on monetary and fiscal matters.\n3. Banker's Bank and Supervisor: It holds commercial banks' statutory reserves (CRR), facilitates inter-bank clearing, regulates licensing, and inspects banks to keep the financial system sound.\n4. Lender of Last Resort: When solvent commercial banks face a temporary liquidity crisis and cannot raise funds elsewhere, the central bank provides emergency loans to prevent bank runs and systemic panic.\n(Also mentionable: Controller of Credit and Custodian of Foreign Exchange Reserves.)",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II(4) to Money and Banking; functions of the central bank is the #1 4-mark question in this unit.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the process of credit (money) creation by commercial banks with a simple numerical example. State any two limitations of credit creation.",
+          "answer": "Commercial banks create credit (derivative/secondary deposits) by keeping only a fraction of primary deposits as reserves (Legal Reserve Ratio, LRR = CRR + SLR) and lending out the remainder.\n\nNumerical Example (Initial Primary Deposit = ₹1,000; LRR = 20% = 0.20):\n• Round 1: Bank receives ₹1,000 primary deposit → keeps ₹200 reserve → lends ₹800.\n• Round 2: Borrower deposits ₹800 → bank keeps ₹160 reserve → lends ₹640.\n• Round 3: Next borrower deposits ₹640 → bank keeps ₹128 reserve → lends ₹512.\nContinuing across rounds:\nMoney Multiplier = 1 / LRR = 1 / 0.20 = 5.\nTotal Deposits Created = ₹1,000 × 5 = ₹5,000.\nTotal Reserves = ₹1,000; Total Credit (Loans) Created = ₹4,000.\n\nLimitations (any two):\n1. High CRR/SLR: Higher reserve ratios reduce the lending capacity of banks and lower the multiplier.\n2. Cash Leakage: If the public prefers holding cash instead of depositing cheques back into banks, deposit creation slows down.\n3. Low Borrowing Demand / Lack of Collateral: During a slowdown or without creditworthy borrowers, banks cannot lend out excess reserves.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot; credit creation mechanism with a numerical example is a prime 4-mark alternate.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the four primary and secondary functions of money, and briefly state what is meant by a liquidity trap.",
+          "answer": "Functions of Money:\n1. Medium of Exchange (Primary): Eliminates the double coincidence of wants required under barter; everyone accepts money in payment for goods and services.\n2. Measure of Value / Unit of Account (Primary): Serves as a common denominator in which prices of all goods and services are expressed, simplifying comparison and accounting.\n3. Store of Value (Secondary): Allows wealth/purchasing power to be stored in liquid form for future use without spoilage.\n4. Standard of Deferred Payment (Secondary): Enables lending, borrowing, and contractual future payments in fixed monetary terms.\n\nLiquidity Trap: A Keynesian situation where interest rates fall so low that people expect them to rise in the future (bond prices to fall). Consequently, people prefer holding extra money as idle cash rather than buying bonds, making monetary policy ineffective in stimulating investment.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) alternative uniting functions of money with the syllabus concept of liquidity trap.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the primary and secondary functions of commercial banks.",
+          "answer": "Primary Functions:\n1. Accepting Deposits: Mobilising public savings through Demand Deposits (current and savings accounts, withdrawable on demand) and Time/Term Deposits (fixed and recurring deposits for a specified tenure earning higher interest).\n2. Advancing Loans: Extending credit through term loans, cash credit, overdrafts, and discounting bills of exchange to earn interest.\n\nSecondary / Utility Functions:\n1. Agency Functions: Collecting cheques, dividends, and interest; paying utility bills and insurance premiums on standing instructions; buying/selling securities for clients.\n2. General Utility Functions: Providing safe-deposit lockers, issuing letters of credit, travellers' cheques, ATMs/digital banking, and foreign exchange services.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) syllabus coverage for commercial bank functions.",
           "confidence": "medium",
           "source": "composed-blueprint-based"
         }
@@ -3075,27 +3297,75 @@
       ],
       "expected": [
         {
-          "topic": "LA-I(6)*: fiscal or monetary policy tools (expansionary/contractionary) OR implications of fiscal deficit",
-          "rationale": "Blueprint gives 1 LA-I(6)* to this unit; policy-tools questions appeared in 2021 (monetary contractionary), 2022 (fiscal expansionary), 2023 (monetary expansionary quantitative), 2024 (fiscal contractionary), 2025 (fiscal expansionary). Fiscal deficit implications (2022, 2025) also compete for this slot. Alternation suggests fiscal or monetary tools in 2027.",
+          "question": "Which deficit indicates the total borrowing requirement of the government during a financial year?\n(a) Revenue deficit\n(b) Fiscal deficit\n(c) Primary deficit\n(d) Trade deficit",
+          "answer": "(b) Fiscal deficit.\n\nExplanation: Fiscal Deficit = Total Expenditure − Total Receipts (excluding borrowings). Thus, it equals the government's total borrowing requirement from domestic and external sources.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ(1) to this unit; identifying the deficit representing total borrowing requirement is a perennial favourite.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "MCQ(1): which deficit indicates borrowing requirement / fiscal policy measure for excess demand / identification of a tool",
-          "rationale": "Blueprint gives 1 MCQ(1); 2024 Q4 (fiscal deficit) and 2025 Q4 (fiscal measure for excess demand) show the MCQ slot is a deficit/policy-direction identification.",
+          "question": "Which of the following is a qualitative (selective) instrument of monetary policy?\n(a) Bank Rate\n(b) Cash Reserve Ratio (CRR)\n(c) Margin Requirements\n(d) Open Market Operations (OMO)",
+          "answer": "(c) Margin Requirements.\n\nExplanation: Qualitative tools (margin requirements, moral suasion, credit rationing, direct action) regulate the direction/flow of credit to specific sectors. Bank rate, CRR, SLR, repo rate, and OMO are quantitative (general) tools.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; distinguishing quantitative vs qualitative RBI tools is frequently asked.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Budget components or types (revenue/capital receipts; surplus/deficit/balanced) — SA/short item",
-          "rationale": "Components asked 2021 (tax/non-tax revenue) and 2023 (capital receipts, 6 marks); types asked 2021 (three types) and 2023 (deficit budget merits/demerits). With the unit's 7 marks across MCQ + LA-I, a components/types item may appear if the LA-I goes to policy tools.",
-          "confidence": "medium",
+          "question": "What is Primary Deficit equal to?\n(a) Revenue deficit − Interest payments\n(b) Fiscal deficit − Interest payments\n(c) Total expenditure − Revenue receipts\n(d) Capital expenditure − Capital receipts",
+          "answer": "(b) Fiscal deficit − Interest payments.\n\nExplanation: Primary deficit shows the government's current-year borrowing requirement excluding interest obligations on past debt.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; deficit formulas are among the highest-probability objective items.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Objectives of the government budget",
-          "rationale": "Asked 2022 and 2024 (identical 6-mark); could recur if not taken by the tools/deficit question.",
-          "confidence": "medium",
+          "question": "Which fiscal policy measure is appropriate to control excess demand (inflation)?\n(a) Decrease taxes and increase government spending\n(b) Increase taxes and reduce government spending\n(c) Increase deficit financing\n(d) Raise subsidies and transfer payments",
+          "answer": "(b) Increase taxes and reduce government spending.\n\nExplanation: Contractionary fiscal policy withdraws purchasing power from the economy, lowering aggregate demand and curbing inflationary pressure.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; applying fiscal policy direction to inflation vs recession.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the quantitative and qualitative instruments of Monetary Policy used by the Reserve Bank of India to control credit and inflation.",
+          "answer": "Monetary policy refers to RBI's management of money supply and credit to achieve price stability, growth, and financial stability.\n\nQuantitative (General) Instruments — control the total volume of credit:\n1. Bank Rate / Repo Rate: Rate at which RBI lends to commercial banks (repo is short-term against government securities). Raising it makes borrowing costlier, contracting credit (tight money policy); lowering it expands credit (cheap money policy).\n2. Cash Reserve Ratio (CRR): Minimum percentage of net demand and time liabilities (NDTL) banks must hold as cash with RBI. Higher CRR reduces lendable funds.\n3. Statutory Liquidity Ratio (SLR): Minimum percentage of NDTL banks must keep in liquid assets (cash, gold, approved securities). Higher SLR curtails credit creation.\n4. Open Market Operations (OMO): Buying and selling of government securities by RBI. Selling securities absorbs liquidity (curbs inflation); buying injects liquidity (combats recession).\n\nQualitative (Selective) Instruments — regulate the direction/allocation of credit:\n1. Margin Requirements: Minimum difference between collateral value and loan amount. Raising margins discourages speculative borrowing.\n2. Moral Suasion: Persuasion, advice, and directives from RBI asking banks to restrain or redirect lending.\n3. Credit Rationing & Direct Action: Fixing sector-wise credit quotas and penalising non-compliant banks.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I(6)* (with internal choice) to this unit; RBI monetary policy tools is a top 6-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the meaning of Fiscal Policy and its main tools. How are expansionary and contractionary fiscal policies used to correct deficient demand (recession) and excess demand (inflation)?",
+          "answer": "Meaning: Fiscal policy is the use of government expenditure, taxation, and public borrowing/deficit financing to influence aggregate demand, employment, price stability, and economic growth.\n\nMain Tools:\n1. Government Expenditure: Spending on infrastructure, public goods, education, health, and subsidies.\n2. Taxation: Direct taxes (income, corporate tax) and indirect taxes (GST, excise).\n3. Transfer Payments & Public Borrowing: Pensions, welfare transfers, and debt management.\n\nExpansionary Fiscal Policy (to correct Deficient Demand / Recession):\n• Action: Increase government spending and transfer payments; reduce direct/indirect taxes.\n• Impact: Disposable income and aggregate demand rise, stimulating output, investment, and employment through the multiplier effect.\n\nContractionary Fiscal Policy (to correct Excess Demand / Inflation):\n• Action: Reduce non-essential government spending and subsidies; increase tax rates.\n• Impact: Disposable income and aggregate demand fall, easing demand-pull inflation and cooling an overheated economy.\n\nConclusion: Fiscal policy works alongside monetary policy to keep the economy close to full-employment equilibrium with stable prices.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* OR-choice angle; fiscal policy tools for stabilisation directly pairs with monetary policy.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Define Revenue Deficit, Fiscal Deficit, and Primary Deficit. Explain the implications of a high Fiscal Deficit for an economy.",
+          "answer": "Definitions:\n1. Revenue Deficit = Revenue Expenditure − Revenue Receipts. It shows the shortfall of current income to cover routine running expenses (dissaving by the government).\n2. Fiscal Deficit = Total Expenditure − Total Receipts (excluding borrowings). It indicates the government's total borrowing requirement.\n3. Primary Deficit = Fiscal Deficit − Interest Payments. It reflects current-year borrowing excluding interest burden of past debt.\n\nImplications of a High Fiscal Deficit (any four):\n1. Debt Trap: Continuous borrowing raises public debt and future interest payments, forcing further borrowing just to service old debt.\n2. Inflationary Pressure: If financed by printing new money (monetisation/deficit financing), money supply rises faster than output, fueling inflation.\n3. Crowding Out of Private Investment: Heavy government borrowing raises interest rates and absorbs limited savings, squeezing funds available to private investors.\n4. Erosion of Creditworthiness & External Vulnerability: Persistent deficits worsen sovereign ratings, weaken investor confidence, and may widen the current account deficit.\n(Note: The FRBM Act, 2003 was enacted to promote fiscal discipline and limit deficits.)",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* OR-choice angle; budget deficits and implications of fiscal deficit are heavily repeated in NBSE.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the main components of a Government Budget (Revenue vs Capital Receipts and Expenditure) and state four key objectives of the government budget.",
+          "answer": "Components of the Government Budget:\n1. Revenue Receipts: Neither create a liability nor reduce an asset — Tax revenue (direct: income/corporate tax; indirect: GST) and Non-tax revenue (fees, fines, PSU dividends, interest).\n2. Capital Receipts: Either create a liability or reduce an asset — Borrowings, recovery of loans, and disinvestment proceeds.\n3. Revenue Expenditure: Neither creates a physical/financial asset nor reduces a liability — salaries, pensions, interest payments, subsidies, defence maintenance.\n4. Capital Expenditure: Creates an asset or reduces a liability — construction of roads/railways/schools, loans to states, repayment of loans.\n\nFour Objectives of the Government Budget:\n1. Reallocation of Resources: Directing resources toward socially desirable goods (education, health, public infrastructure) via subsidies/tax incentives and discouraging harmful goods.\n2. Redistribution of Income & Wealth: Using progressive taxation and welfare transfers to narrow inequality.\n3. Economic Stability: Controlling business cycles (inflation and deflation) through counter-cyclical spending and taxation.\n4. Economic Growth: Raising capital formation and infrastructure investment to boost long-term productive capacity.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* syllabus coverage combining budget structure and objectives.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3505,21 +3775,75 @@
       ],
       "expected": [
         {
-          "topic": "MCQ(1): eve-of-independence indicator / Zamindari / primary sector / export good / tariff",
-          "rationale": "Blueprint gives 1 MCQ(1) to this unit; 1-mark eve-of-independence MCQs appeared in 2024 (Q5) and 2025 (Q5, Q7-type). The MCQ slot is reliably an eve-of-independence/sector item.",
+          "question": "Which land revenue system introduced by the British in Bengal created a class of absentee landlords and caused severe agrarian stagnation?\n(a) Ryotwari system\n(b) Mahalwari system\n(c) Zamindari system (Permanent Settlement)\n(d) Cooperative farming",
+          "answer": "(c) Zamindari system (Permanent Settlement).\n\nExplanation: Introduced by Lord Cornwallis in 1793, the Zamindari system transferred land ownership rights to landlords who collected fixed high rents from tillers without investing in agricultural improvement.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ(1) to Part II Introduction; colonial agrarian institutions (Zamindari) are classic 1-mark items.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-I(2) ×2: condition of education/health at Independence; features of Indian agriculture; agricultural policies; features of foreign trade",
-          "rationale": "Blueprint gives 2 SA-I(2); 2-mark items from this unit appeared 2025 (Q15 education, Q16 agricultural policies) and rotate with agriculture/foreign-trade features.",
+          "question": "At the time of Independence in 1947, which sector employed the largest share of India's working population?\n(a) Manufacturing\n(b) Primary (Agriculture) sector\n(c) Services (Tertiary) sector\n(d) Construction",
+          "answer": "(b) Primary (Agriculture) sector.\n\nExplanation: Around 70–75% of India's workforce depended on agriculture and allied activities at Independence, reflecting structural backwardness.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; occupational structure on the eve of Independence is a reliable objective question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Parameters of development (per capita income / HDI) — as background or via comparison unit",
-          "rationale": "Officially deleted from Unit 1 (2022-23), but HDI/indicator questions appeared 2021 (HDI) and 2023 (life expectancy/IMR) via the comparison content; low probability as a standalone item in 2027.",
-          "confidence": "low",
+          "question": "During British rule, India's foreign trade was characterised mainly by:\n(a) Exporting finished industrial goods and importing raw materials\n(b) Exporting raw materials/primary products and importing finished manufactured goods\n(c) Balanced trade with diversified partners\n(d) Zero trade with Britain",
+          "answer": "(b) Exporting raw materials/primary products and importing finished manufactured goods.\n\nExplanation: India exported raw cotton, silk, jute, indigo, wool, and sugar while importing British textiles and capital goods. Over half of India's foreign trade was restricted to Britain.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; colonial foreign-trade pattern is explicitly tested in NBSE board papers.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two features of Indian agriculture on the eve of Independence.",
+          "answer": "1. Low Productivity and Stagnation: Traditional tools, minimal irrigation, lack of fertilisers, and outdated techniques resulted in extremely low crop yields.\n2. Exploitative Land Revenue Systems: The Zamindari, Ryotwari, and Mahalwari systems extracted heavy rents from peasants, leaving them impoverished and with no incentive or surplus to invest in land.\n(Other valid points: High dependence on monsoons; commercialisation of agriculture favouring cash crops; fragmentation of holdings.)",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 2 SA-I(2) questions to this unit; condition of Indian agriculture at Independence is a top 2-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two indicators showing the poor state of education and health in India at the time of Independence.",
+          "answer": "1. Very Low Literacy: Overall literacy rate was below 16%, and female literacy was around 7%.\n2. High Mortality and Poor Health: Public health facilities were grossly inadequate; Infant Mortality Rate (IMR) was about 218 per thousand live births, and life expectancy at birth was only about 32 years.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; demographic/social indicators on the eve of Independence are frequently asked for 2 marks.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What was the two-fold motive behind British deindustrialisation of India's handicraft sector?",
+          "answer": "1. Turn India into a mere supplier of cheap raw materials for rapidly expanding modern industries in Britain.\n2. Turn India into a captive, sprawling market for finished manufactured goods produced in British factories.\n\nThis was achieved through discriminatory tariff policies (heavy duties on Indian handicrafts, duty-free entry of British goods).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; deindustrialisation and decline of handicrafts is a core colonial-legacy topic.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two features of India's foreign trade policy or composition after Independence.",
+          "answer": "1. Changing Commodity Composition: Share of primary raw material exports declined while manufactured goods, engineering products, chemicals, and services (especially IT/software) expanded.\n2. Persistent Merchandise Trade Deficit: Rapid industrialisation required large imports of petroleum, capital goods, and technology, often keeping imports higher than exports.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; features of India's foreign trade is explicitly listed in syllabusTopics.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Mention any two major government policies adopted to develop Indian agriculture after Independence.",
+          "answer": "1. Land Reforms: Abolition of intermediaries (Zamindars), tenancy reforms, and land ceiling acts aimed to give ownership security to actual tillers.\n2. Green Revolution & Price Support: Introduction of HYV seeds, chemical fertilisers, irrigation, agricultural credit, and Minimum Support Price (MSP) procurement to raise output and achieve food self-sufficiency.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) syllabus coverage on agricultural policies.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3919,21 +4243,75 @@
       ],
       "expected": [
         {
-          "topic": "LA-I(6)*: 1991 NEP/LPG — e.g., financial sector reforms, trade & capital account reforms, role of state, or merits/demerits of liberalisation/globalisation/privatisation",
-          "rationale": "Blueprint gives 1 LA-I(6)*; a 1991-reform/LPG question appeared in EVERY paper 2021-2025 (trade/capital 2021, role of state 2022, financial sector 2023, fiscal 2024, globalisation demerits 2025). The unasked facets (trade/capital-account reforms as a 6-mark; market-system improvements) are due; any LPG facet is near-certain.",
+          "question": "In which year was the New Economic Policy (LPG reforms) launched in India?\n(a) 1985\n(b) 1991\n(c) 1995\n(d) 2001",
+          "answer": "(b) 1991.\n\nExplanation: Facing a severe Balance of Payments crisis, depleted foreign exchange reserves, and high fiscal deficits, India launched the LPG (Liberalisation, Privatisation, Globalisation) reforms in July 1991.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ(1) to this chapter; the year and context of NEP 1991 are staple 1-mark items.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "MCQ(1): TRAI/sectoral regulator; year of NEP; FDI route; GST; convertibility year",
-          "rationale": "Blueprint gives 1 MCQ(1); 2025 Q6 (TRAI) shows the MCQ slot can be a reform-era institution/concept. Recently unasked angles: NEP year, current-account convertibility (1994).",
+          "question": "Which sectoral regulator was established in 1997 to regulate the telecom sector in India?\n(a) SEBI\n(b) IRDAI\n(c) TRAI\n(d) RBI",
+          "answer": "(c) TRAI (Telecom Regulatory Authority of India).\n\nExplanation: TRAI was established in 1997 to oversee competition, tariffs, and service quality in India's liberalised telecom market.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; sectoral regulators of the reform era (TRAI/SEBI) are explicitly flagged in syllabusTopics.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Impacts of reforms / market system improvements (if not taken by the LA-I)",
-          "rationale": "2023 Q32a (market system, 8 marks) and the impacts debate are plausible alternative LA material; moderate probability.",
-          "confidence": "medium",
+          "question": "In which year did the Indian rupee become fully convertible on the current account?",
+          "answer": "1994.\n\nUnder trade and external-sector liberalisation, India moved to a market-determined exchange rate and achieved full current-account convertibility of the rupee in 1994.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; rupee current-account convertibility year is a high-yield factual MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What does GST stand for, and what major reform did it introduce in India's indirect tax system?",
+          "answer": "GST stands for Goods and Services Tax (implemented on 1 July 2017).\n\nIt replaced a cascading web of central and state indirect taxes (excise duty, VAT, service tax, octroi) with a unified 'One Nation, One Tax' destination-based indirect tax.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; market-system reforms like GST frequently appear in objective items.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the major Financial Sector Reforms introduced under the New Economic Policy of 1991.",
+          "answer": "The 1991 financial sector reforms (guided by the Narasimham Committee) aimed to shift RBI's role from a strict regulator to a facilitator and make the banking and capital markets more competitive and resilient.\n\nKey Reforms:\n1. Reduction in Statutory Ratios: CRR and SLR were gradually lowered to free more funds for lending to productive private sectors.\n2. Interest Rate Deregulation: Banks were granted greater freedom to determine deposit and lending interest rates based on market conditions.\n3. Entry of Private and Foreign Banks: Licensing was opened to new private-sector banks (e.g., HDFC, ICICI) and foreign banks to boost competition, efficiency, and technology adoption.\n4. Prudential Norms & Capital Adequacy: Introduction of international (Basel) norms for income recognition, asset classification, provisioning for non-performing assets (NPAs), and minimum capital adequacy ratio (CAR).\n5. Strengthening Capital Markets: SEBI was given statutory status (1992) to protect investors, ensure transparency, and regulate stock exchanges.\n6. Foreign Portfolio Investment: Foreign Institutional Investors (FIIs) were permitted to invest in Indian equity and debt markets.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I(6)* (with internal choice) to this unit; financial sector reforms is a prime 6-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the Trade and Capital Account Reforms introduced under NEP 1991. How did the role of the state change after liberalisation?",
+          "answer": "Trade Liberalisation Reforms:\n1. Tariff Reduction: Peak customs duties were sharply reduced to make imports cheaper and encourage global competitiveness.\n2. Removal of Quantitative Restrictions (QRs): Import licensing and quotas were dismantled on most capital, intermediate, and consumer goods.\n3. Exchange Rate Reform & Convertibility: The rupee was devalued in 1991, moved to a market-determined exchange rate, and made fully convertible on the current account in 1994.\n\nCapital Account Reforms:\n1. Foreign Direct Investment (FDI): Opened widely under the automatic route with higher equity caps in infrastructure, telecom, manufacturing, and services.\n2. Foreign Institutional Investment (FII): Allowed portfolio inflows into Indian stock markets.\n3. External Commercial Borrowings (ECBs): Indian corporates gained easier access to overseas debt capital.\n\nChanging Role of the State:\nBefore 1991, the state acted as a direct producer, controller, and licensing authority ('License-Permit Raj'). After 1991, through de-licensing, privatisation, and disinvestment, the state shifted from a dominant regulator/promoter to a **facilitator** — focusing on infrastructure, social sectors, macroeconomic stability, and independent sectoral regulation (e.g., SEBI, TRAI).",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* OR-choice angle; trade/capital account reforms and role of the state are explicitly named in syllabusTopics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Evaluate the merits and demerits (positive and negative impacts) of the LPG (Liberalisation, Privatisation, Globalisation) reforms in India.",
+          "answer": "Positive Impacts (Merits):\n1. Higher Economic Growth: GDP growth accelerated significantly compared to the pre-1991 era, driven largely by rapid expansion in services (IT, telecom, banking).\n2. Foreign Exchange & Investment Boom: Forex reserves surged from near-crisis levels in 1991 to comfortable cushions, backed by strong FDI/FII inflows.\n3. Consumer Choice & Efficiency: Increased competition lowered prices, improved quality, and expanded consumer choice (telecom, automobiles, electronics).\n4. Fiscal & Market Modernisation: Modern institutional frameworks emerged (GST, Competition Act 2002, IBC 2016, digital public infrastructure).\n\nNegative Impacts (Demerits / Concerns):\n1. Neglect of Agriculture & Rural Distress: Public investment in irrigation, extension, and rural infrastructure lagged; small farmers struggled with input costs and volatile prices.\n2. Jobless Growth & Informalisation: Growth concentrated in capital- and skill-intensive services, generating insufficient formal manufacturing jobs.\n3. Widening Inequality: Income and regional disparities widened between urban/skilled sections and rural/unskilled workers.\n4. Threat to Small Domestic Industries: Sudden exposure to cheap imports and MNC competition forced many small-scale enterprises to shut down.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* OR-choice angle; assessing merits and demerits of LPG reforms is a classic balanced 6-mark essay.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the concepts of Privatisation and Globalisation. Discuss any two merits and two demerits of privatisation in the Indian context.",
+          "answer": "Privatisation: Transfer of ownership, management, or control of public-sector enterprises (PSUs) to the private sector, including disinvestment (selling part of government equity) and shrinking the list of industries reserved for the state.\n\nGlobalisation: Growing integration of the domestic economy with the world economy through free flow of goods, services, capital (FDI/FII), technology, and labour.\n\nMerits of Privatisation:\n1. Improved Efficiency & Innovation: Profit incentives encourage cost discipline, faster decisions, and technological upgrades.\n2. Relief to Government Finances: Disinvestment raises non-debt capital receipts and reduces budgetary losses from sick PSUs.\n\nDemerits of Privatisation:\n1. Neglect of Social Welfare: Private firms prioritise profits over social objectives such as serving remote rural areas or affordable pricing.\n2. Risk of Monopolies & Job Losses: Without strong regulation, private ownership can lead to concentrated market power, retrenchment, and reduced job security.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I(6)* syllabus coverage detailing privatisation and globalisation.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -4472,21 +4850,75 @@
       ],
       "expected": [
         {
-          "topic": "LA-II(8)*: human capital formation (sources OR challenges) OR environment (protection measures / degradation factors / sustainable development)",
-          "rationale": "Blueprint gives 1 LA-II(8)* to this unit; the 8-mark slot alternated human capital (2022 Q32a sources; 2024 Q28a sources; 2023 Q32b challenges) and environment (2025 Q28b degradation factors; 2022 Q32b environment + measures). Both themes are due; human capital sources were asked identically in 2022 and 2024 — a variant (challenges, or environment measures) is likely in 2027.",
+          "question": "Which apex institution was established in 1982 to coordinate and refinance rural credit in India?\n(a) RBI\n(b) NABARD\n(c) SEBI\n(d) SIDBI",
+          "answer": "(b) NABARD (National Bank for Agriculture and Rural Development).\n\nExplanation: Set up in July 1982 (on the recommendation of the Sivaraman Committee), NABARD is the apex institution supervising and refinancing rural credit cooperatives, RRBs, and agricultural development schemes.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQ(1) to this chapter; NABARD establishment year/role is a perennial 1-mark question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "MCQs ×2: rural credit (NABARD/cooperatives), unemployment type, PDS, dependency ratio, organic farming",
-          "rationale": "Blueprint gives 2 MCQ(1); 1-mark items from this unit appeared 2022 (seasonal unemployment, PDS), 2023 (deforestation), 2024 (NABARD, credit duration, workforce statements), 2025 (seasonal unemployment MCQ). Rural credit/unemployment/environment MCQs are the reliable slots.",
+          "question": "A situation where more workers are engaged in a job (commonly agriculture) than are actually required, so the marginal productivity of extra workers is zero, is called:\n(a) Frictional unemployment\n(b) Seasonal unemployment\n(c) Disguised unemployment\n(d) Educated unemployment",
+          "answer": "(c) Disguised unemployment.\n\nExplanation: Removing the surplus workers in disguised unemployment does not reduce total output. It is widespread in rural Indian agriculture.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; unemployment types (especially disguised vs seasonal) are frequently examined.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Poverty / poverty-alleviation programmes",
-          "rationale": "Officially DELETED from the syllabus (rationalised syllabus 2022-23); pre-rationalisation papers (2021 Q31a, 2022 Q14) tested it, but 2023-2025 did not. Low probability in 2027 — BPL comparison survives only in eco-p2c5.",
-          "confidence": "low",
+          "question": "Which system of farming avoids synthetic chemical fertilisers and pesticides, relying instead on natural inputs to promote sustainable agriculture?\n(a) Commercial mono-cropping\n(b) Organic farming\n(c) Slash-and-burn farming\n(d) Intensive chemical farming",
+          "answer": "(b) Organic farming.\n\nExplanation: Organic farming uses eco-friendly organic inputs (compost, bio-fertilisers, natural pest control) to protect soil health, biodiversity, and long-term sustainability.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; organic farming and sustainable development appear directly in syllabusTopics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "In India's workforce structure, which category of workers accounts for the largest share of total employment?\n(a) Regular salaried employees\n(b) Self-employed workers\n(c) Casual wage labourers\n(d) Corporate executives",
+          "answer": "(b) Self-employed workers.\n\nExplanation: Self-employed workers form the largest share of India's workforce, followed by casual/regular salaried categories (varying between rural and urban areas).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; workforce structure and PDS/dependency ratio are high-yield factual MCQs.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Human Capital Formation? Explain the major sources of human capital formation and the key challenges facing human capital formation in India.",
+          "answer": "Meaning: Human capital formation is the process of adding to the stock of skilled, educated, healthy, and productive human resources in a country over time. It transforms raw population into productive economic assets.\n\nSources of Human Capital Formation (5 key sources):\n1. Investment in Education: Enhances knowledge, technical skills, innovation, and lifetime earning capacity.\n2. Investment in Health / Medical Care: Preventive, curative, and social medicine plus clean water and nutrition improve worker stamina, attendance, and productivity.\n3. On-the-Job Training: Practical training inside firms reduces learning time, upgrades skills, and raises efficiency.\n4. Expenditure on Migration: Workers move from low-productivity/low-wage areas to regions with better job opportunities, yielding higher net returns.\n5. Expenditure on Information: Accessing data on job markets, wages, education options, and health services helps efficient decision-making.\n\nMajor Challenges Facing Human Capital Formation in India:\n1. Rapid Population Growth: Dilutes per-capita public resources available for schooling, healthcare, and housing.\n2. Quality Deficits in Education & Health: High enrolment exists alongside weak learning outcomes, inadequate teachers, poor rural clinics, and high out-of-pocket medical expenses.\n3. Gender and Social Inequity: Lower female literacy and workforce participation restrict full utilisation of talent.\n4. Brain Drain: Emigration of highly trained doctors, engineers, and scientists reduces domestic returns on public education spending.\n5. Low Public Expenditure & Skill Mismatch: Government spending on education and health remains below recommended benchmarks, and curricula often lag industry needs.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 allocates 1 LA-II(8)* (with internal choice) to this unit; Human Capital Formation sources + challenges is a top 8-mark essay.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the major factors responsible for environmental degradation in India. Suggest concrete measures for environmental protection and sustainable development.",
+          "answer": "Environmental degradation is the deterioration of the environment through depletion of natural resources (air, water, soil, forests) and pollution of ecosystems.\n\nFactors Responsible for Environmental Degradation:\n1. Population Pressure & Poverty: Rising population pushes marginal farming, overgrazing, and fuelwood collection beyond nature's carrying capacity.\n2. Deforestation: Clearing forests for agriculture, mining, roads, and urban settlements causes soil erosion, floods, and biodiversity loss.\n3. Rapid Industrialisation & Air/Water Pollution: Untreated industrial effluents contaminate rivers; thermal power plants and factories emit particulate matter and greenhouse gases.\n4. Vehicular Growth & Urbanisation: Rising fossil-fuel vehicles and unplanned waste disposal severely degrade urban air and groundwater.\n5. Unsustainable Agriculture: Excessive chemical fertilisers, pesticides, and groundwater extraction cause salinity, waterlogging, and declining soil fertility.\n\nMeasures for Environmental Protection & Sustainable Development:\n1. Shift to Clean & Renewable Energy: Expand solar, wind, hydro, LPG/clean cooking fuels, and CNG/electric mobility.\n2. Legislation & Strict Enforcement: Strengthen laws such as the Environment Protection Act, Air/Water Acts, and enforce pollution-control standards through CPCB/SPCBs.\n3. Afforestation & Conservation: Community forestry, watershed management, and protection of wildlife corridors.\n4. Organic & Sustainable Farming: Replace heavy chemical inputs with compost, bio-fertilisers, drip irrigation, and crop rotation.\n5. Public Awareness & Circular Economy: Recycling, waste segregation, eco-friendly products, and balancing economic growth with ecological preservation for future generations (Brundtland definition of sustainable development).",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* OR-choice angle; environment degradation + sustainable development directly pairs with human capital formation.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the meaning and significance of Rural Development in India. Discuss the sources of rural credit — informal vs formal — highlighting the role of Cooperative Societies and NABARD.",
+          "answer": "Meaning & Significance of Rural Development:\nRural development is a comprehensive action plan for the socio-economic upliftment of lagging rural areas — covering agriculture, credit, marketing, education, health, sanitation, and infrastructure. It is vital because a large majority of India's poor live in villages; raising rural productivity narrows the urban-rural divide, ensures food security, and strengthens overall demand.\n\nTypes of Rural Credit by Duration:\n• Short-term (up to 15 months): seeds, fertilisers, seasonal expenses.\n• Medium-term (15 months to 5 years): livestock, implements, small irrigation.\n• Long-term (over 5 years): buying land, heavy machinery, permanent improvements.\n\nSources of Rural Credit:\n1. Informal (Non-Institutional) Sources: Moneylenders, traders, landlords, and relatives. Easy to access without formal paperwork, but charge exploitative interest rates, manipulate accounts, and trap farmers in debt.\n2. Formal (Institutional) Sources:\n   • Cooperative Societies (Three-tier structure with PACS at the village level): Provide timely, low-interest credit, supply inputs, reduce dependence on moneylenders, and promote democratic self-help.\n   • Regional Rural Banks (RRBs): Cater specifically to small and marginal farmers, artisans, and landless labourers.\n   • Commercial Banks & Self Help Groups (SHGs): Provide formal banking access, micro-credit, and thrift habits (especially empowering rural women).\n   • NABARD (1982): Apex coordinating and refinancing body that supervises rural credit institutions, strengthens cooperative banks, and funds rural infrastructure.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* OR-choice angle covering rural development, formal vs informal credit, cooperatives, and NABARD.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Discuss the problem of unemployment in India, explaining its major types (seasonal, disguised, structural, frictional, educated). Suggest effective measures to generate employment.",
+          "answer": "Types of Unemployment:\n1. Disguised Unemployment: More people work than necessary; marginal productivity of surplus labour is zero (prevalent in Indian agriculture).\n2. Seasonal Unemployment: Workers lack jobs during off-season months between sowing and harvesting.\n3. Structural Unemployment: Mismatch between workers' skills and the skills demanded by modernising industries.\n4. Frictional Unemployment: Temporary joblessness when workers switch between jobs or search for their first position.\n5. Educated Unemployment: Graduates and technically qualified youth remain unable to find jobs matching their qualifications.\n\nMeasures to Generate Employment:\n1. Expand Labour-Intensive Manufacturing & MSMEs: Boost textiles, food processing, handicrafts, and small enterprises.\n2. Rural Diversification & Infrastructure: Promote allied activities (dairy, horticulture, fisheries) and build rural roads, storage, and irrigation.\n3. Skill Development & Education Reform: Align vocational training and curricula with market demand.\n4. Public Works & Entrepreneurship Support: Targeted employment guarantees, affordable credit, and startup facilitation.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II(8)* syllabus coverage of unemployment types and remedies.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -4950,21 +5382,66 @@
       ],
       "expected": [
         {
-          "topic": "SA-I(2) + SA-II(4): features / objectives / drawbacks of economic planning; or planning institutions (NITI Aayog vs Planning Commission; NDC; PC set-up year)",
-          "rationale": "Blueprint gives 1 SA-I(2) + 1 SA-II(4); planning features/objectives/drawbacks appeared in EVERY paper 2021-2025, and institution questions in four of five. The 2027 paper will almost certainly carry one of each.",
+          "question": "When was the Planning Commission of India established, and who was its ex-officio chairman?",
+          "answer": "The Planning Commission of India was established in March 1950 (by an executive resolution of the Government of India). The Prime Minister of India served as its ex-officio Chairman (the first Chairman was Pandit Jawaharlal Nehru).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I(2) to this chapter; Planning Commission setup year and ex-officio chairman are high-frequency facts.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "MCQ: planning objective (self-sufficiency etc.) / ex-officio chairman / NITI Aayog year / plan target",
-          "rationale": "In Blueprint 2027 this unit gets NO MCQ (Part II MCQs: Unit 1 = 1, Unit 2 = 1, Unit 3 = 2, Unit 4 = 0, Unit 5 = 2); its 6 marks are SA-I(2) + SA-II(4). Institution/planning-feature questions are the reliable SA content.",
+          "question": "State any two key differences between the Planning Commission and NITI Aayog.",
+          "answer": "1. Fund Allocation Power: The Planning Commission allocated central funds and approved state plans; NITI Aayog (set up 1 January 2015) has no fund-allocation power and functions purely as a policy think-tank.\n2. Approach to Federalism: Planning Commission followed a centralised 'top-down' model with uniform Five-Year Plans; NITI Aayog promotes 'bottom-up' cooperative federalism with states actively participating in policymaking.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; NITI Aayog vs Planning Commission is a prime modern board question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "Social sector development / role of government; central vs state plans; plan achievements-constraints",
-          "rationale": "2025 Q17 (social sector development) and 2022 Q15 (central/state plans) — these 2-mark items could recur in the SA-I slot if features/objectives go to SA-II.",
-          "confidence": "medium",
+          "question": "State any two major objectives of economic planning in India.",
+          "answer": "1. Economic Growth: Achieving a sustained increase in GDP and per capita income by mobilising domestic savings and expanding productive capacity.\n2. Self-Reliance & Modernisation: Reducing dependence on foreign imports/aid (especially food grains and critical technology) while adopting modern science, technology, and progressive social attitudes.\n(Also valid: Full employment and Equity/reduction of poverty and inequality.)",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; core objectives of Indian Five-Year Plans are routinely tested.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish briefly between Central Plans and State Plans, and state the role of the National Development Council (NDC).",
+          "answer": "Central Plans are formulated and financed by the Union Government for sectors of national importance (defence, railways, telecom, atomic energy). State Plans are formulated and executed by State Governments for regional priorities (agriculture, irrigation, local roads, health, primary education).\n\nNational Development Council (NDC, set up 1952, chaired by the Prime Minister) was the apex body that reviewed and gave final approval to Five-Year Plans, ensuring coordination between Centre and States.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot covering central vs state plans and NDC.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four major drawbacks (limitations) of economic planning in India during the Five-Year Plan era.",
+          "answer": "Despite important achievements, India's planning era faced four major drawbacks:\n\n1. Lack of Flexibility & Bureaucratic Delays: Rigid, centralised plans could not adapt quickly to shocks (wars, droughts, oil crises). Excessive paperwork and 'License-Permit Raj' slowed implementation and bred inefficiency.\n2. Gap Between Targets and Achievements: Frequent shortfalls occurred between projected growth/output targets and actual outcomes due to unreliable data, weak monitoring, and resource constraints.\n3. Slow Growth & Persistent Poverty/Unemployment: GDP grew slowly (roughly 3.5% annually for decades — 'Hindu rate of growth'), leaving substantial poverty, illiteracy, and unemployment unresolved.\n4. Population Growth & Inequality: Rapid population growth eroded per-capita gains, while benefits of growth concentrated in select regions and richer groups.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II(4) to this unit; drawbacks/limitations of Indian planning is a top 4-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four key features of economic planning in India.",
+          "answer": "1. Democratic Planning: Unlike authoritarian command economies, Indian planning operated within a democratic parliamentary framework involving consultation with states through the NDC.\n2. Mixed Economy Framework: Both the public sector (commanding heights like steel, power, banking) and the private sector (agriculture, consumer goods, small industries) coexisted.\n3. Comprehensive Long-Term & Five-Year Plans: Plans combined long-term perspective goals with medium-term five-year targets covering agriculture, industry, infrastructure, and social welfare.\n4. Shift from Directive to Indicative Planning: After the 1991 reforms, planning shifted from strict physical controls toward market-friendly, indicative guidance — culminating in NITI Aayog (2015).",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot; features of planning directly alternates with drawbacks and achievements.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Evaluate the major achievements of India's Five-Year Plans (from the First Plan 1951–56 to the Twelfth Plan 2012–17), mentioning the role of the government in social sector development.",
+          "answer": "Major Achievements of Five-Year Plans:\n1. Food Self-Sufficiency: Starting from severe shortages (First Plan focused on agriculture), the Green Revolution transformed India into a net food-grain exporter.\n2. Industrial & Infrastructure Base: Heavy industries (steel, coal, power, heavy engineering), railways, dams, and telecom built a strong domestic productive base.\n3. Rise in Savings & National Income: Domestic savings and investment rates increased steadily, lifting GDP growth from stagnant colonial levels.\n4. Social Sector Development (Role of Government): Public investment expanded literacy, primary/higher education (IITs, IIMs), immunisation, healthcare, safe drinking water, and sanitation, steadily raising life expectancy and human development.\n(Note: Specific plans also set major employment targets, such as the Tenth Plan target of 50 million employment opportunities.)",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) slot covering plan achievements and government's social-sector role.",
+          "confidence": "medium-high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -5385,21 +5862,84 @@
       ],
       "expected": [
         {
-          "topic": "SA-II(4): an India-China comparative study — GDP/growth rate, FDI, PPP per capita income, or poverty/BPL",
-          "rationale": "Blueprint gives 1 SA-II(4); comparison questions appeared in all five papers, rotating facets. In 2025 the 6-mark comparison (Q26) covered PPP + FDI; with only 4 marks available in 2027, a comparison as SA-II(4) (or MCQ) is near-certain. Unasked-recently facets: occupational structure (2021), GDP level (2022).",
+          "question": "Which economist famously distinguished economic growth as a gradual, steady quantitative change from economic development as a discontinuous, spontaneous qualitative change?\n(a) Adam Smith\n(b) Joseph Schumpeter\n(c) J. M. Keynes\n(d) Milton Friedman",
+          "answer": "(b) Joseph Schumpeter.\n\nExplanation: Schumpeter viewed economic growth as gradual quantitative expansion (e.g., more population/savings), whereas economic development arises from innovation and structural transformation.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQ(1) to this unit; Schumpeter's distinction is a textbook 1-mark item.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "MCQs ×2: growth/development definition or indicator item; India-China fact item",
-          "rationale": "Blueprint gives 2 MCQ(1); definition MCQs (economic growth, Schumpeter-type) and comparison facts (FDI, PPP, HDI) are the reliable slots — 2024/2025 papers show definition MCQs and comparison MCQs both appear.",
+          "question": "Which of the following is NOT one of the three dimensions used to calculate the Human Development Index (HDI)?\n(a) Life expectancy at birth (Health)\n(b) Expected and mean years of schooling (Education)\n(c) Per capita income in PPP terms (Standard of living)\n(d) Military expenditure",
+          "answer": "(d) Military expenditure.\n\nExplanation: UNDP's HDI combines three dimensions: a long and healthy life (health), access to knowledge (education), and a decent standard of living (GNI per capita, PPP).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; HDI dimensions are among the highest-probability objective questions.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "topic": "SA-I(2): growth vs development distinction; Schumpeter; HDI indicators; PPP meaning",
-          "rationale": "Blueprint gives 1 SA-I(2); 2024 Q18 (growth vs development) and 2025 Q18 (Schumpeter) are recent; HDI/PPP items rotate (2021 Q7, 2023 Q15).",
+          "question": "Comparing India and China on development indicators, which country has historically attracted higher Foreign Direct Investment (FDI) and achieved a lower share of population below the poverty line?",
+          "answer": "China.\n\nChina's early reforms (1978), strong export-oriented manufacturing base, and massive infrastructure investment attracted much larger FDI inflows and drove faster poverty reduction than India.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ(1) slot; India-China comparative fact item is explicitly called out in the blueprint pattern.",
           "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why is Purchasing Power Parity (PPP) used instead of market exchange rates when comparing per capita incomes across countries?",
+          "answer": "PPP adjusts currencies for differences in local price levels and cost of living, measuring what a currency can actually buy inside each country. This gives a fairer comparison of real living standards across countries like India, China, and the USA.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I(2) to this chapter; PPP meaning and use in international comparison is a high-yield 2-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Economic Growth and Economic Development on any two grounds.",
+          "answer": "1. Scope (Quantitative vs Qualitative): Economic growth is a narrow, quantitative concept measuring the rise in real GDP or per capita income. Economic development is a broader, qualitative concept covering growth plus structural change, poverty reduction, literacy, health, and overall human welfare.\n2. Measurement: Growth is measured by GDP/GNP growth rate or real per capita income. Development is measured by composite indicators such as the Human Development Index (HDI), life expectancy, literacy rate, and infant mortality rate.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) slot; growth vs development distinction is the core short conceptual question of this unit.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two indicators of economic development other than per capita income.",
+          "answer": "1. Life Expectancy at Birth: Indicates average expected lifespan, reflecting nutrition, sanitation, and healthcare quality.\n2. Literacy Rate / Infant Mortality Rate (IMR): Literacy reflects educational attainment and human capital; IMR (deaths under age 1 per 1,000 live births) reflects maternal and child health conditions.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I(2) syllabus coverage on development indicators.",
+          "confidence": "medium-high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Compare the development experiences of India and China with respect to: (a) GDP size and growth rate, (b) Per capita income (PPP), (c) Foreign Direct Investment (FDI), and (d) Population below the poverty line (BPL).",
+          "answer": "India and China started at comparable levels in the mid-20th century, but China began market reforms earlier (1978) than India (1991), creating notable differences:\n\n1. GDP Size and Growth Rate: China achieved double-digit average growth for several decades, building an economy several times larger than India's in total GDP. India achieved steady, respectable growth (especially post-1991) and has become one of the fastest-growing major economies recently.\n2. Per Capita Income (PPP): China's per capita income (PPP) is significantly higher than India's due to faster GDP growth combined with strict population control (one-child policy enacted earlier).\n3. Foreign Direct Investment (FDI): China attracted substantially higher FDI inflows into manufacturing and export zones, driven by superior infrastructure and earlier openness. India's FDI has grown strongly post-1991, concentrated more in services, IT, and digital sectors.\n4. Population Below Poverty Line (BPL): Rapid industrial employment and targeted state investments enabled China to lift a much larger share of its population out of extreme poverty faster than India, though India too has made significant long-term progress in reducing poverty rates.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II(4) to this unit; India-China comparative study is the #1 4-mark question of Chapter 9.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the concept of the Human Development Index (HDI) and its three indicators. Also compare India and China on occupational structure and human development indicators.",
+          "answer": "Human Development Index (HDI):\nDeveloped by UNDP (inspired by Amartya Sen and Mahbub ul Haq), HDI measures a country's average achievement in three basic dimensions of human development:\n1. Health: Measured by life expectancy at birth.\n2. Education: Measured by mean years of schooling and expected years of schooling.\n3. Standard of Living: Measured by Gross National Income (GNI) per capita in PPP dollars.\n\nIndia vs China — Occupational Structure & Human Development:\n• Occupational Structure: China transitioned workforce more decisively from agriculture into manufacturing/industry and then services, while India still has a larger share of workers dependent on agriculture and skipped heavy manufacturing straight toward services-led growth.\n• Human Development Indicators: China generally outperforms India in HDI ranking, life expectancy, adult literacy, and lower infant mortality rate because of heavier early investments in universal basic education, primary healthcare, and sanitation.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) OR/alternative angle combining HDI with India-China occupational and human-development comparison.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why is economic growth alone insufficient for true economic development? Explain the concepts of inclusive growth and sustainable growth.",
+          "answer": "Why Growth Alone Is Insufficient:\nHigher GDP does not automatically guarantee better living standards for all. A country can experience rapid growth alongside wide income inequality, persistent poverty, poor healthcare/education, high unemployment, and severe environmental damage.\n\nInclusive Growth:\nGrowth that creates productive employment opportunities and distributes the benefits of economic progress broadly across all sections of society — reducing poverty, gender gaps, and regional disparities.\n\nSustainable Growth:\nGrowth that meets the needs of the present generation without compromising the ability of future generations to meet their own needs — balancing economic expansion with environmental conservation, renewable energy, and responsible resource use.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II(4) syllabus coverage on inclusive growth and sustainability.",
+          "confidence": "medium",
           "source": "composed-blueprint-based"
         }
       ],

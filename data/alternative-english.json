@@ -365,6 +365,42 @@
           "rationale": "Matches the 1 SA-I (2m) slot in Blueprint 2027 and revisits the high-frequency skeleton metaphor.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From which prison did Jawaharlal Nehru write 'Letter to My Daughter', and why did he prefer it to Bareilly prison?\n(a) Naini Central Prison; it was closer to Allahabad.\n(b) Dehradun Gaol; it had cooler air and a view of the distant Himalayas.\n(c) Yerwada Jail; it had a large library.\n(d) Alipore Jail; it was quieter during the summer.",
+          "answer": "(b) Dehradun Gaol; it had cooler air and a view of the distant Himalayas.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 0; the Dehradun Gaol vs. Bareilly comparison is a recurring factual detail from the letter.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What does the book 'Glimpses of World History' consist of, and to whom were these letters addressed?\n(a) Political speeches addressed to the Indian Parliament.\n(b) Letters written from prison to Indira Priyadarshini.\n(c) Travel essays addressed to Mahatma Gandhi.\n(d) Scientific lectures addressed to university students.",
+          "answer": "(b) Letters written from prison to Indira Priyadarshini.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; tests core author/source context noted in the syllabus.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why was Nehru not taken to Bareilly railway station during his transfer?",
+          "answer": "Nehru was not taken to Bareilly railway station to avoid crowds and public demonstrations that would have gathered to see him during the independence movement.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 gives 1 SA-I (2m) to this chapter; directly tests the prison-transfer background detail alongside the existing skeleton-metaphor SA-I.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Nehru warn humanity about the misuse of scientific power, and what contrast does he draw with Nature?",
+          "answer": "Nehru praises the human mind for taking humanity on a great voyage of discovery, harnessing Nature, and acquiring tremendous power. Yet he warns that humanity has often misused this power—diverting science into making terrible weapons to kill fellow human beings and destroy the very civilisation built with centuries of labour. Against this reckless pride, Nehru juxtaposes the enduring majesty of Nature—the mountains, clouds, and changing seasons visible outside his Dehradun prison walls—urging humility, empathy, and wisdom in how human knowledge is used.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 includes 1 SA-III (4m); pairs with the existing religion vs. science SA-III to cover the second major thematic essay area.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -673,6 +709,42 @@
           "type": "LA-I",
           "rationale": "Matches the 1*(5m) internal choice slot in Blueprint 2027.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which historical philosopher does Bertrand Russell cite as having a comprehensive view of history without sufficient human feeling?\n(a) Aristotle\n(b) Hegel\n(c) Plato\n(d) Socrates",
+          "answer": "(b) Hegel",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 1; Hegel illustrates why comprehensiveness alone is not enough for wisdom.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "In what year did Bertrand Russell win the Nobel Prize in Literature?\n(a) 1945\n(b) 1950\n(c) 1955\n(d) 1962",
+          "answer": "(b) 1950",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; author-context factual MCQ frequently tested in NBSE Alt English.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What does Russell mean by 'a sense of proportion' as a factor of wisdom? Give the example he uses.",
+          "answer": "A sense of proportion means weighing all relevant factors in a problem fairly so that no single interest blots out the rest. Russell illustrates this with medical research that lowers death rates without simultaneously considering the problem of food supply.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m); directly tests one of Russell's core factors of wisdom.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between knowledge and wisdom according to Bertrand Russell, and explain the five factors that contribute to wisdom.",
+          "answer": "According to Russell, knowledge is the accumulation of facts, information, and technical skill; it increases our capacity to achieve our purposes. Wisdom, however, is the right use of knowledge—the ability to choose noble ends and weigh competing values fairly. Russell warns that every increase in knowledge and skill without wisdom only augments our capacity for evil if our purposes are unwise. He identifies five factors contributing to wisdom: (1) a sense of proportion—weighing all relevant factors fairly; (2) comprehensiveness—seeing the whole picture with wide vision; (3) awareness of the ends of human life—knowing what truly matters; (4) emancipation from personal prejudice and the tyranny of the here-and-now—rising above selfish bias and short-term passion; and (5) feeling or impartial love—because wisdom belongs to both the intellect and the emotions, freeing us from hatred and narrow-mindedness.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 gives 1*(5m) internal choice to Ch 1; this is the central thesis of the essay and complements the existing 'can wisdom be taught?' LA-I.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -985,6 +1057,42 @@
           "type": "SA-I",
           "rationale": "Core aphorism tested indirectly in 2024 MCQ.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Who is celebrated as the 'Father of the English Essay'?\n(a) Bertrand Russell\n(b) Francis Bacon\n(c) Charles Lamb\n(d) William Hazlitt",
+          "answer": "(b) Francis Bacon",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 2; high-frequency author-identification MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which type of follower does Bacon warn against because they pry into secrets of the house and carry tales to rivals?\n(a) Costly followers\n(b) Ordinary followers\n(c) Glorious followers\n(d) Dangerous followers / Espials (spies)",
+          "answer": "(d) Dangerous followers / Espials (spies)",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; directly tests Bacon's classification of followers.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Describe the different kinds of followers Francis Bacon warns against in 'Of Followers and Friends' and explain why each is harmful.",
+          "answer": "In 'Of Followers and Friends', Bacon classifies followers with shrewd, aphoristic precision and warns leaders against several harmful types: (1) Costly followers, who drain wealth and weaken a man's independence—'lest while a man maketh his train longer, he make his wings shorter'; (2) Factious followers, who stir up quarrels, take sides, and divide households or states; (3) Glorious (boastful/vainglorious) followers, who taint business through want of secrecy, brag about favours, and seek credit for themselves; and (4) Dangerous followers or espials (spies), who pry into household secrets and carry tales to rivals, even though they are often favoured because they seem officious and eager to exchange gossip. Only ordinary followers who render honest service or genuine affection should be kept, and always with careful discretion.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I (5m) to Ch 2; classifying followers is the most direct and likely 5-mark question alongside discretion/friendship.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why does Bacon advise a leader not to be governed by a single follower, and how does this connect to his view of friendship?",
+          "answer": "Bacon warns that allowing oneself to be governed by a single follower displays weakness ('softness') and invites scandal and disreputation. Critics who fear attacking a powerful leader directly will instead attack the favourite, damaging the leader's authority and judgement. Moreover, elevating one follower too quickly ('making too much of any man at the first') makes it impossible to sustain that level of favour indefinitely. This caution reflects Bacon's realistic, unsentimental view of human nature: true friendship is rare in the world, especially between equals who are prone to rivalry and envy. Therefore, a wise leader balances advice from trustworthy men of different strengths rather than surrendering judgement to one favourite.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 1 LA-I (5m) slot; directly targets Bacon's aphoristic advice on governance and rivalry among equals.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1303,6 +1411,42 @@
           "rationale": "Strong fit for the 1*(4m) internal choice slot.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "For how many years had M. Hamel served faithfully as the French teacher before the order from Berlin?\n(a) Twenty years\n(b) Thirty years\n(c) Forty years\n(d) Fifty years",
+          "answer": "(c) Forty years",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 gives 1 MCQ (1m) to Ch 3; exact service duration is a staple objective question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What words did M. Hamel write on the blackboard at the end of the last lesson?\n(a) Merci beaucoup\n(b) Vive La France!\n(c) Au revoir, Alsace\n(d) Bonjour mes amis",
+          "answer": "(b) Vive La France!",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; tests the iconic closing moment of Alphonse Daudet's story.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What was unusual about M. Hamel's dress and behaviour on the day of the last lesson?",
+          "answer": "On the day of the last lesson, M. Hamel wore his finest ceremonial clothes—his green coat, frilled shirt, and embroidered little black silk cap—normally reserved for inspection and prize days. Unlike his usual strictness, he spoke gently and patiently, did not scold Franz for being late or failing to recite participles, and poured his whole heart into teaching French with dignity and emotion.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (3m) to Ch 3; M. Hamel's ceremonial dress and changed demeanour is a classic 3-mark portrait question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain M. Hamel's statement that when a people are enslaved, holding fast to their language is like having 'the key to their prison'. How does the story illustrate linguistic chauvinism?",
+          "answer": "Set during the Franco-Prussian War (1870–71), 'The Last Lesson' portrays Prussia's annexation of Alsace and Lorraine and the order from Berlin mandating that only German be taught in schools. This act of linguistic chauvinism aims to erase the conquered people's cultural identity. M. Hamel tells the class that their mother tongue is the foundation of their heritage, memory, and unity; as long as an enslaved people hold fast to their language, it is as if they possess 'the key to their prison'—the spiritual means to preserve their dignity and eventually reclaim freedom. His final chalked words, 'Vive La France!', and the solemn presence of the village elders turn the classroom into a quiet act of patriotic resistance.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 includes 1*(4m) internal choice for Ch 3; directly targets the central thematic quotation of the story.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -1568,6 +1712,42 @@
           "type": "SA-III",
           "rationale": "Matches the 4m slot; these two stages haven't had a standalone 4m question yet.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Who speaks the monologue 'All the World's a Stage', and from which play by Shakespeare is it taken?",
+          "answer": "The monologue is spoken by the melancholy nobleman Jaques in Act II, Scene VII of William Shakespeare's comedy 'As You Like It'.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 4; speaker and play identification is an evergreen 2-mark exam item.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Shakespeare describe the first two stages of human life—the Infant and the Schoolboy?",
+          "answer": "The first stage is the Infant, helplessly 'mewling and puking in the nurse's arms'. The second is the Schoolboy, whining with his satchel and shining morning face, 'creeping like snail unwillingly to school'.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 1 SA-I (2m) slot; balances the existing literary-devices SA-I with textual imagery from stages 1–2.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Describe the final three stages of man—Justice, Pantaloon, and Second Childishness—as portrayed by Shakespeare.",
+          "answer": "In the fifth stage, the Justice has a 'fair round belly' lined with good capon, severe eyes, and a beard of formal cut; he is full of wise saws (proverbs) and modern instances, representing worldly authority. In the sixth stage, man becomes the lean and slippered Pantaloon, with spectacles on his nose, a pouch on his side, and shrunk shanks; his big manly voice turns again toward childish treble. Finally, the seventh stage is 'second childishness and mere oblivion', ending 'this strange eventful history' in complete helplessness—'sans teeth, sans eyes, sans taste, sans everything'.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 gives 1 SA-III (4m) to Ch 4; complements the existing stages 3–4 SA-III by covering stages 5–7.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Discuss the overall tone and central theme of 'All the World's a Stage'. How does the extended stage metaphor shape the poem's message?",
+          "answer": "Through the extended metaphor of 'theatrum mundi'—the world as a stage where men and women are merely players with 'exits' (deaths) and 'entrances' (births)—Shakespeare suggests that human life is scripted, transient, and performative. Each individual plays seven predetermined roles from helpless infancy to decrepit old age before leaving the stage forever. The speaker Jaques adopts a detached, cynical, and gently satirical tone, stripping away human vanity—whether the lover's sighs, the soldier's 'bubble reputation', or the justice's solemn wisdom. By ending the circle in 'second childishness', the poem emphasises the fragility and fleeting nature of mortal existence.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 1 SA-III (4m) slot; prepares students for analytical/thematic 4-mark prompts.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1837,6 +2017,42 @@
           "rationale": "Helps consolidate background knowledge for 1m/5m questions.",
           "confidence": "medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What poetic form is John Donne's 'Death be not Proud' (Holy Sonnet X)?\n(a) Dramatic monologue\n(b) Petrarchan sonnet\n(c) Pastoral elegy\n(d) Ballad",
+          "answer": "(b) Petrarchan sonnet",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 5; form identification (14-line Petrarchan sonnet: octave + sestet) is a core syllabus point.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "According to Donne, what is Death a 'slave' to?\n(a) Time, Nature, angels, and kings\n(b) Fate, Chance, kings, and desperate men\n(c) Love, pride, wealth, and envy\n(d) Poison, sleep, poppy, and night",
+          "answer": "(b) Fate, Chance, kings, and desperate men",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; tests exact textual recall from Donne's sonnet.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does John Donne systematically undermine Death's pride and power in 'Death be not Proud'?",
+          "answer": "Addressing Death directly through apostrophe and personification, Donne scolds it like an arrogant bully ('poor Death') and strips away its terrifying reputation using four logical arguments. First, Death cannot truly kill: the people it thinks it overthrows 'die not', for the soul lives on eternally. Second, Death is merely an imitation of rest and sleep; if sleep (Death's 'picture') brings pleasure, Death itself must bring even greater rest and the 'soul's delivery'. Third, Death has no real independence—it is a 'slave to Fate, Chance, kings, and desperate men', keeping ugly company with 'poison, war, and sickness'. Fourth, poppy (opium) and charms can induce sleep as well as or better than Death's stroke. Donne concludes triumphantly with the paradox that after 'one short sleep', humanity wakes eternally, and Death itself shall die.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I (5m) to Ch 5; full walkthrough of Donne's arguments is the flagship 5-mark question for this sonnet.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Discuss the poetic devices used by John Donne in 'Death be not Proud' and explain how they express the Christian triumph over mortality.",
+          "answer": "John Donne uses a tightly argued blend of poetic devices to mock Death and celebrate eternal life. Apostrophe and personification turn Death into a boastful yet powerless rival whom the speaker addresses directly and dismisses as 'poor Death'. Metaphor casts rest and sleep as mere 'pictures' (images) of Death, reframing dying as gentle relief and the 'soul's delivery'. Irony and deflation expose Death's dependence on 'Fate, Chance, kings, and desperate men' and its lowly companions—'poison, war, and sickness'. Finally, the closing paradox—'Death, thou shalt die'—delivers the sonnet's Christian triumph: physical death is only a 'short sleep' before the soul wakes eternally, rendering mortality permanently powerless.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 1 LA-I (5m) slot; equips students for literary-device / critical-appreciation 5-mark questions.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -2091,6 +2307,33 @@
           "marks": 4,
           "type": "SA-III",
           "rationale": "Ideal for the 1*(4m) internal choice slot.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Who painted the portrait of the Duchess, and who cast the bronze statue of Neptune mentioned at the end of the poem?",
+          "answer": "The portrait of the last Duchess was painted by Fra Pandolf (an imaginary friar-painter), and the bronze statue of Neptune taming a sea-horse was cast by Claus of Innsbruck.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 6; exact artist names are frequently tested in 2-mark questions.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What does the bronze statue of Neptune taming a sea-horse symbolise in 'My Last Duchess'?",
+          "answer": "The bronze statue symbolises the Duke's pride in total domination and control. Just as Neptune subdues a wild sea-horse into a prized bronze object, the Duke wishes to tame and possess women as artworks to be displayed for his prestige.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 1 SA-I (2m) slot; targets the key closing symbol alongside the curtain motif.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What character traits of the Duke of Ferrara are revealed in Browning's dramatic monologue 'My Last Duchess'?",
+          "answer": "Through his one-sided conversation with the Count's envoy, the Duke unconsciously exposes himself as arrogant, jealous, possessive, and ruthlessly cruel. Obsessed with his 'nine-hundred-years-old name', he resented his warm-hearted Duchess for being 'too soon made glad, too easily impressed' and valuing a cherry bough or sunset as much as his noble title. Too proud to 'stoop' to explain his displeasure, he chose instead to silence her permanently—chillingly remarking, 'I gave commands; Then all smiles stopped together.' Even the curtain over Fra Pandolf's portrait and the bronze statue of Neptune taming a sea-horse reveal a man who treats human beings as trophies to dominate and display.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 includes 1*(4m) internal choice for Ch 6; character sketch of the Duke is the primary 4-mark question for this monologue.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -2367,6 +2610,33 @@
           "type": "LA-I",
           "rationale": "Matches the 1*(5m) internal choice slot.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What are the Indian weavers weaving at the fall of night (dusk)?\n(a) Robes of a newborn child\n(b) Marriage-veils of a queen\n(c) A dead man's funeral shroud\n(d) Banners for a festival",
+          "answer": "(b) Marriage-veils of a queen",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 7; stanza-to-garment matching is the highest-frequency question on this poem.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which colours and simile describe the garment woven in the 'moonlight chill'?\n(a) Blue as the wing of a halcyon wild\n(b) Purple and green like the plumes of a peacock\n(c) White as a feather and white as a cloud\n(d) Crimson and gold like the rising sun",
+          "answer": "(c) White as a feather and white as a cloud",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 1 MCQ (1m) slot; verifies exact colour-and-simile recall for the third stanza.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does 'Indian Weavers' connect the three times of day to the three stages of human life? Describe the colour, garment, and mood of each stanza.",
+          "answer": "Sarojini Naidu structures 'Indian Weavers' as three rhyming quatrains (AABB) in a crisp question-and-answer dialogue between the poet and the weavers, linking times of day to the cycle of human life. In the first stanza, at 'break of day' (morning), the weavers make the blue robes of a newborn child—blue 'as the wing of a halcyon wild'—symbolising birth, freshness, hope, and joy. In the second stanza, at 'fall of night' (dusk), they weave the bright marriage-veils of a queen in 'purple and green' like 'the plumes of a peacock', reflecting youth, love, celebration, and vitality. In the final stanza, under the 'moonlight chill' of night, they solemnly weave a dead man's funeral shroud, 'white as a feather and white as a cloud', evoking stillness, peace, and the solemn finality of death.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 includes 1*(5m) internal choice for Ch 7; complements the imagery/rhythm LA-I with a clear stanza-by-stanza structural answer.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2748,6 +3018,42 @@
           "marks": 5,
           "type": "LA-I",
           "rationale": "Strong candidate for the 1*(5m) choice question in Blueprint 2027.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why does Philip say that four years in the war have made him 'twenty-five' even though he is twenty-three?",
+          "answer": "Philip means that four years of harsh frontline experience in World War I forced him to grow up rapidly, giving him the maturity, judgement, and independence of an older man. He refuses to be treated like a schoolboy by Uncle James.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Drama; pairs with the Mrs. Higgins dismissal SA-I to cover Philip's post-war maturity.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Aunt Emily act as a peacemaker between Philip and Uncle James?",
+          "answer": "Aunt Emily provides the gentle, tactful voice of reason in the household. She observes that Philip's four years in the war 'have made him more of a man', tries to soften Uncle James's rigid insistence on Victorian obedience, and urges her husband to speak sensibly to Philip instead of provoking a bitter quarrel over his future.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (3m) to Ch 8; Aunt Emily's mediating role is a compact, exam-ready 3-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the central conflict of 'The Boy Comes Home' and how A. A. Milne uses humour to highlight the generation gap.",
+          "answer": "The central conflict pits Uncle James—a pompous, self-made Victorian jam manufacturer clinging to punctuality, obedience, and 'the power of the purse'—against his nephew Philip, a witty, confident 23-year-old returning war veteran who wants to become an architect rather than join the jam business. Milne uses both situational and verbal humour to expose the absurdity of the generation gap: Philip effortlessly defuses the formidable cook Mrs. Higgins by calmly firing her with a month's wages, Mary enjoys the bent household rules, and James's lofty speeches are punctured by the comic contrast between a jam factory and a Mills bomb. Ultimately, humour softens the clash and lets Philip win his independence without bitterness.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 1 SA-II (3m) slot; covers both theme (generation gap) and dramatic technique (humour).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Give a character sketch of Philip in 'The Boy Comes Home'. How does he represent the post-World War I generation?",
+          "answer": "Philip is a twenty-three-year-old officer returning from four years of World War I—an experience that, as he remarks, has made him 'twenty-five' in maturity. Unlike the timid boy Uncle James remembers, Philip is poised, witty, self-reliant, and politely resolute. When Mrs. Higgins threatens to quit over his 10 a.m. breakfast, he stays completely calm, pays her a month's wages, and takes charge without raising his voice. He refuses to be intimidated by Uncle James's Victorian authority or 'the power of the purse', firmly choosing architecture over the family jam business. In A. A. Milne's play, Philip embodies the post-war generation: men who faced real danger in the trenches and returned unwilling to surrender their independence to stay-at-home elders.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1*(5m) internal choice to Drama; pairs with the existing Uncle James before/after dream LA-I.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -3273,6 +3579,78 @@
           "rationale": "Strong candidate for the 1*(4m) choice slot.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "At what exact time did Miss Havisham stop all the clocks in Satis House?",
+          "answer": "Twenty minutes to nine (8:40 a.m.), the moment she received the letter from Compeyson jilting her on her wedding day.",
+          "marks": 1,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 allocates 1 VSA (1m) to Great Expectations; 8:40 / twenty minutes to nine is a signature factual detail.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why does Herbert Pocket nickname Pip 'Handel'?",
+          "answer": "Because Pip is a blacksmith by trade and Herbert connects his name playfully with Handel's famous musical composition 'The Harmonious Blacksmith'.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Fiction; concise character-detail question drawn directly from Phase 2.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "How does Miss Havisham die, and how does Pip show compassion in her final moments?",
+          "answer": "Miss Havisham's tattered wedding dress catches fire near the hearth, and Pip rushes in to extinguish the flames, suffering burns himself. Before she later dies of shock and burns, she bitterly regrets teaching Estella to break hearts and begs Pip's forgiveness, which Pip sincerely grants.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 1 SA-I (2m) slot; tests a crucial turning point in Miss Havisham's arc.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Who are Estella's biological parents, and why was she raised at Satis House?",
+          "answer": "Estella's biological parents are Abel Magwitch (the escaped convict who becomes Pip's secret benefactor) and Molly (Mr. Jaggers' housekeeper). She was brought by Jaggers to Miss Havisham, who adopted and raised her at Satis House to be cold and dazzling—training her to break men's hearts in revenge for Miss Havisham's own betrayal by Compeyson.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (3m) to Fiction; Estella's parentage is one of the novel's most important plot reveals.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the role of Orlick in 'Great Expectations'. Why does he bear a grudge against Pip?",
+          "answer": "Orlick is the surly, vengeful blacksmith journeyman at Joe Gargery's forge. He attacks Mrs. Joe, leaving her disabled, and later tries to murder Pip in the lime-kiln on the marshes. Orlick resents Pip because Pip stood in his way, exposed his suspicious behaviour, and got him dismissed from his post as gatekeeper at Miss Havisham's house—making Orlick a dark embodiment of malice and resentment.",
+          "marks": 3,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 1 SA-II (3m) slot; covers the minor-antagonist subplot often asked in NBSE 3m slots.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Contrast Joe Gargery and Biddy with Estella and Bentley Drummle to show how Dickens develops the theme of 'true gentlemanliness'.",
+          "answer": "Dickens repeatedly proves that true gentlemanliness comes from kindness, honesty, and loyalty rather than wealth, clothes, or titles. Joe Gargery, a humble blacksmith, is uneducated yet acts as Pip's moral compass—a 'gentleman of the heart' who remains steadfast even when Pip grows ashamed of him. Biddy, sensible and warm, loves honestly and cares deeply for those around her. By contrast, Bentley Drummle possesses wealth and aristocratic status yet is cruel, arrogant, and brutish, while Estella is raised by Miss Havisham to be dazzling but cold and unfeeling. Through these contrasts, Dickens teaches that money and rank cannot manufacture nobility of soul.",
+          "marks": 4,
+          "type": "SA-III",
+          "rationale": "Blueprint 2027 includes 1*(4m) internal choice for Fiction; pairs with the existing Magwitch vs. Compeyson SA-III.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Trace the three phases of Pip's 'great expectations' from his childhood in the marshes to his moral redemption.",
+          "answer": "Charles Dickens shapes 'Great Expectations' as a Victorian Bildungsroman narrated in the first person by Pip across three distinct phases. In Phase 1 (Childhood in the marshes), Pip meets the escaped convict Abel Magwitch in the churchyard and brings him food and a file; soon he visits Miss Havisham's decaying Satis House, falls hopelessly in love with proud Estella, and grows ashamed of his humble blacksmith home. In Phase 2 (London and snobbery), lawyer Mr. Jaggers announces Pip's 'great expectations' from an anonymous benefactor. Pip moves to London, befriends Herbert Pocket (who nicknames him 'Handel'), spends extravagantly, and painfully looks down on loyal Joe Gargery. In Phase 3 (Disillusionment and redemption), Magwitch returns and reveals that HE—not Miss Havisham—is Pip's benefactor. Pip's snobbery shatters; humbled by suffering, he tries to smuggle Magwitch abroad, nurses him tenderly in prison, tells the dying convict his daughter Estella lives, and reconciles humbly with Joe and Biddy.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 includes 1*(5m) internal choice for Fiction; the three-stage journey is the single highest-yield 5m essay in Great Expectations.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Discuss the significance of the title 'Great Expectations' and explain the moral lesson Dickens conveys through Pip's journey.",
+          "answer": "The title 'Great Expectations' carries deep irony. At first, Pip assumes his 'great expectations' mean wealth, fashionable London life, refined manners, and winning Estella through Miss Havisham's patronage. When he discovers that his fortune actually comes from the convict Abel Magwitch, all his worldly illusions collapse—money has brought him snobbery, guilt, debt, and alienation from Joe and Biddy rather than happiness. Yet by the end, Pip gains far truer expectations: moral growth, humility, compassion, and genuine loyalty. Through Pip's coming-of-age journey, Dickens conveys the enduring moral lesson that real greatness lies not in social status or inherited fortune, but in a faithful, forgiving, and generous heart.",
+          "marks": 5,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 1*(5m) slot; title significance is a classic 5-mark board exam favourite.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -3606,6 +3984,24 @@
           "rationale": "Covers fixed preposition ('afraid of'), place, and day-of-week ('on').",
           "confidence": "medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Fill in the blanks with suitable prepositions:\n(a) The train passes ______ the long tunnel.\n(b) Please distribute these notebooks ______ Ravi and Meena.\n(c) The meeting will conclude ______ five o'clock.",
+          "answer": "(a) through (movement from one side to the other inside an enclosed space)\n(b) between ('between' is used for two people)\n(c) at ('at' is used for an exact time)",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 allocates 3#(1) = 3 marks for Prepositions; covers movement, between/among contrast, and exact time.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Fill in the blanks with suitable prepositions:\n(a) The cat jumped ______ the table and spilled the milk.\n(b) She congratulated him ______ his success in the board exam.\n(c) Gandhi was born ______ 2nd October, 1869.",
+          "answer": "(a) onto (movement onto a surface)\n(b) on (fixed preposition: 'congratulate someone on something')\n(c) on ('on' is used for specific dates)",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 3#(1) drill; covers movement, fixed preposition ('congratulate on'), and specific date ('on').",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -3937,6 +4333,24 @@
           "rationale": "Covers concession, negative condition, and result.",
           "confidence": "medium",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Insert correct conjunctions:\n(a) ______ Rina ______ her brother attended the ceremony.\n(b) She ran fast ______ she missed the bus.\n(c) He speaks English fluently ______ he has never lived abroad.",
+          "answer": "(a) Neither ... nor (or Either ... or / Both ... and — correlative pair)\n(b) but / yet (contrast)\n(c) although / though (concession)",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 allocates 3#(1) = 3 marks for Conjunctions; tests correlative pair, coordinating contrast, and subordinating concession.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Insert correct conjunctions:\n(a) ______ he was tired, he finished his homework before sleeping.\n(b) Strike while the iron is hot, ______ you will miss the chance.\n(c) I stayed indoors ______ it was raining heavily.",
+          "answer": "(a) Although / Though (concession)\n(b) or / otherwise (alternative/warning)\n(c) because / since / as (reason)",
+          "marks": 3,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 3#(1) drill; covers concession, warning, and reason clauses.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -4252,6 +4666,33 @@
           "rationale": "Matches the 2-mark confusable-word sub-part introduced in 2024–2025.",
           "confidence": "high",
           "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Correct the following sentences:\n(a) Despite of the heavy rain, the match continued.\n(b) She doesn't knows the answer to the question.\n(c) My brother is senior than me by two years.\n(d) The teacher gave us many good advices.",
+          "answer": "(a) Despite the heavy rain, the match continued. (Remove redundant 'of' — or use 'In spite of'.)\n(b) She doesn't know the answer to the question. (Use base verb after 'doesn't'.)\n(c) My brother is senior to me by two years. ('senior' takes 'to', not 'than'.)\n(d) The teacher gave us much good advice / many pieces of good advice. ('advice' is uncountable.)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 allocates 4#(1) = 4 marks to Common Errors; targets redundant preposition, auxiliary verb form, Latin adjective preposition, and uncountable nouns.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Correct the following sentences:\n(a) Each of the students were given a certificate.\n(b) I have seen him yesterday at the market.\n(c) He is good in mathematics.\n(d) Neither Rahul nor his friends was present.",
+          "answer": "(a) Each of the students was given a certificate. ('Each' takes a singular verb.)\n(b) I saw him yesterday at the market. (Simple past with finished time word 'yesterday'.)\n(c) He is good at mathematics. (Fixed preposition: 'good at'.)\n(d) Neither Rahul nor his friends were present. (With 'neither...nor', verb agrees with the nearer subject 'friends'.)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 4#(1) drill; covers subject-verb agreement, tense with 'yesterday', fixed preposition, and 'neither...nor' agreement.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Correct the following sentences (or choose the right word in brackets):\n(a) The new rule will come into (affect/effect) next month.\n(b) Always stand by your (principals/principles).\n(c) He don't like waking up early in the morning.\n(d) The parcel was weighing five kilograms when we lifted it.",
+          "answer": "(a) The new rule will come into effect next month. ('effect' = noun; idiom: 'come into effect'.)\n(b) Always stand by your principles. ('principle' = rule/belief; 'principal' = head of a school/main.)\n(c) He doesn't like waking up early in the morning. (Third-person singular takes 'doesn't'.)\n(d) The parcel weighed five kilograms when we lifted it. (Stative verb 'weigh' is not used in the continuous form for a permanent measurement.)",
+          "marks": 4,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 4#(1) drill; combines NBSE 2024–2025 confusable words with classic agreement and stative-verb errors.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
         }
       ],
       "mcqs": [
@@ -4478,20 +4919,20 @@
       ],
       "expected": [
         {
-          "question": "When a Reading Comprehension question asks you to find an antonym or synonym 'from paragraph 3', what is the safest rule to follow?",
-          "answer": "Always extract the exact word from paragraph 3 itself (not a word from memory or another paragraph), and verify that it matches the grammatical part of speech (noun, verb, adjective, or adverb) of the prompt word.",
-          "marks": 2,
-          "type": "SA-I",
-          "rationale": "Guarantees easy 3/3 marks on vocabulary items in the 10-mark Reading section.",
+          "question": "Read the passage carefully and answer the questions that follow (10 marks):\n\n(1) In the mist-wrapped hills of Nagaland, traditional knowledge has quietly sustained rural communities for centuries. Long before modern weather apps or agricultural laboratories existed, village elders read the health of the soil from the colour of moss, the arrival of migratory birds, and the fragrance of wild orchids. Shifting cultivation, when practised with patience and respect for long fallow cycles, allowed forests to regenerate naturally while feeding families through diverse crops of millet, maize, beans, and pumpkins.\n\n(2) In recent decades, however, rapid urbanisation and changing rainfall patterns have begun to test these age-old rhythms. Younger generations often move to towns in search of salaried jobs, leaving fewer hands to repair terrace bunds or maintain seed banks. At the same time, unpredictable monsoons make fixed planting calendars harder to follow. Farmers who once trusted a single sign in the sky now find themselves caught between fading ancestral memory and shifting climate realities.\n\n(3) Encouragingly, a quiet revival is underway in several hill districts. Youth collectives, local churches, and women's self-help groups are documenting heirloom seed varieties and pairing traditional soil wisdom with modern water-harvesting tanks. Schools have started community garden clubs where grandparents demonstrate how to preserve ginger, turmeric, and local chillies without chemical sprays. Rather than rejecting progress, these communities are discovering that innovation works best when rooted in heritage.\n\n(4) The lesson reaches far beyond farming. Every generation inherits a living library of practical wisdom alongside the tools of modern science. When society treats tradition as an obstacle, it loses resilience; when it combines old respect for nature with new methods, both the land and its people flourish.\n\nQuestions:\nA. Choose the correct option (4 × 1 = 4 marks):\n(a) Which of the following is the MOST suitable title for the passage?\n    (i) Modern Weather Apps in Cities\n    (ii) Blending Traditional Wisdom with Modern Farming\n    (iii) Why Young People Leave Villages\n    (iv) Export Crops of Nagaland\n(b) In paragraph (1), village elders judged the health of the soil by observing:\n    (i) laboratory soil reports\n    (ii) satellite photographs\n    (iii) the colour of moss, migratory birds, and wild orchids\n    (iv) supermarket prices\n(c) According to paragraph (2), what has made fixed planting calendars harder to follow?\n    (i) Too many village festivals\n    (ii) Unpredictable monsoons\n    (iii) Excessive chemical fertiliser\n    (iv) Lack of hill roads\n(d) What is the main message of paragraph (4)?\n    (i) Tradition should completely replace modern science.\n    (ii) Only urban jobs bring progress to a community.\n    (iii) Combining ancestral respect for nature with modern methods builds resilience.\n    (iv) Community gardens cannot help rural schools.\n\nB. Answer the following briefly (6 × 1 = 6 marks):\n(e) Find an antonym of 'modern' from paragraph (1).\n(f) Complete the sentence: In paragraph (2), younger generations move to towns in search of __________.\n(g) Name two groups helping lead the quiet revival described in paragraph (3).\n(h) How are schools contributing to preserving traditional knowledge?\n(i) Find a synonym of 'reviving / renewal' from paragraph (3).\n(j) Find a word in paragraph (4) that means 'the ability to recover quickly from difficulties'.",
+          "answer": "Answer Key (10 marks):\nA. MCQs (4 × 1 = 4 marks):\n(a) (ii) Blending Traditional Wisdom with Modern Farming\n(b) (iii) the colour of moss, migratory birds, and wild orchids\n(c) (ii) Unpredictable monsoons\n(d) (iii) Combining ancestral respect for nature with modern methods builds resilience.\n\nB. Short / Vocabulary Questions (6 × 1 = 6 marks):\n(e) traditional (antonym of 'modern' in paragraph 1)\n(f) salaried jobs\n(g) Any two of: youth collectives, local churches, women's self-help groups\n(h) Schools have started community garden clubs where grandparents demonstrate how to preserve ginger, turmeric, and local chillies without chemical sprays.\n(i) revival (paragraph 3)\n(j) resilience (paragraph 4)",
+          "marks": 10,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 Reading Comprehension slot: MCQ 4#(1) + VSA 6#(1) = 10 marks. Full fresh unseen passage with culturally resonant Nagaland context and complete answer key.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "How should you pick the 'most suitable title' MCQ for an unseen passage?",
-          "answer": "Eliminate titles that are too narrow (describing only one paragraph or example) or too vague (a single word like 'Life'). Pick the concise phrase that captures the central subject across the entire passage.",
-          "marks": 1,
-          "type": "MCQ",
-          "rationale": "Both 2024 and 2025 asked a 'most suitable title' MCQ.",
+          "question": "Read the passage carefully and answer the questions that follow (10 marks):\n\n(1) Walking into a public library on a rainy afternoon feels like stepping out of the rush of the digital world. While smartphones deliver instant headlines and endless short videos, they rarely offer the quiet depth required to think slowly and carefully. A library asks nothing of a visitor except curiosity. On its wooden shelves stand voices from every century—scientists, poets, travellers, and thinkers—waiting patiently to share ideas that outlast passing trends.\n\n(2) Studies of reading habits reveal an interesting contrast between skimming on a screen and reading a printed page. Digital readers often jump from link to link, scanning for quick summaries and forgetting details soon after closing a tab. Printed books, by contrast, reduce distractions and strengthen sustained concentration. Turning physical pages helps the mind build a mental map of an argument, making it easier to remember not only facts, but also the reasoning behind them.\n\n(3) Yet the modern library is no longer just a silent warehouse of paper. Across towns and campuses, progressive libraries now serve as lively community hubs—hosting coding workshops, storytelling hours for children, career guidance talks, and local history exhibitions. Free Wi-Fi sits comfortably beside dog-eared novels, proving that print and technology need not be enemies.\n\n(4) Ultimately, the value of a library lies in its quiet democracy. Whether a visitor is a school student preparing for board examinations, a retiree reading daily newspapers, or a young entrepreneur researching a business plan, everyone shares the same table on equal terms. In a world that increasingly charges money for attention, the humble library remains one of the last open doors to lifelong learning.\n\nQuestions:\nA. Choose the correct option (4 × 1 = 4 marks):\n(a) What is the MOST suitable title for the passage?\n    (i) The Decline of Printed Books\n    (ii) Smartphones vs. Television\n    (iii) The Enduring Value of Public Libraries\n    (iv) How to Build a Wooden Bookshelf\n(b) According to paragraph (2), what benefit does reading printed books offer over skimming on a screen?\n    (i) Faster scrolling speed\n    (ii) Reduced distractions and stronger sustained concentration\n    (iii) Automatic headline alerts\n    (iv) Unlimited short videos\n(c) Which phrase best describes how modern libraries function in paragraph (3)?\n    (i) Silent warehouses of paper\n    (ii) Lively community hubs\n    (iii) Private clubs for writers\n    (iv) Expensive bookshops\n(d) Why does paragraph (4) call the library a 'quiet democracy'?\n    (i) People vote for new books every Friday.\n    (ii) Only politicians are allowed to borrow newspapers.\n    (iii) People of all ages and backgrounds share the same space and learning on equal terms.\n    (iv) Libraries charge equal entry fees to everyone.\n\nB. Answer the following briefly (6 × 1 = 6 marks):\n(e) Find a word in paragraph (1) that is the opposite of 'impatiently'.\n(f) Complete the sentence: Digital readers often forget details soon after __________.\n(g) Mention any two new activities hosted by modern libraries in paragraph (3).\n(h) What proves that 'print and technology need not be enemies' according to paragraph (3)?\n(i) Find a synonym of 'continuous / long-lasting' from paragraph (2).\n(j) Find a word in paragraph (4) that means 'a person who starts a business'.",
+          "answer": "Answer Key (10 marks):\nA. MCQs (4 × 1 = 4 marks):\n(a) (iii) The Enduring Value of Public Libraries\n(b) (ii) Reduced distractions and stronger sustained concentration\n(c) (ii) Lively community hubs\n(d) (iii) People of all ages and backgrounds share the same space and learning on equal terms.\n\nB. Short / Vocabulary Questions (6 × 1 = 6 marks):\n(e) patiently (paragraph 1)\n(f) closing a tab\n(g) Any two of: coding workshops, storytelling hours for children, career guidance talks, local history exhibitions\n(h) Free Wi-Fi sits comfortably beside dog-eared novels in modern libraries.\n(i) sustained (paragraph 2)\n(j) entrepreneur (paragraph 4)",
+          "marks": 10,
+          "type": "VSA",
+          "rationale": "Blueprint 2027 Reading Comprehension slot: MCQ 4#(1) + VSA 6#(1) = 10 marks. Full fresh unseen passage on libraries vs. digital reading with complete answer key.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }

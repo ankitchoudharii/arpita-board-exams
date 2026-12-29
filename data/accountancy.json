@@ -846,43 +846,110 @@
       ],
       "expected": [
         {
-          "question": "Prepare a Profit & Loss Appropriation Account from the following: Net profit 2,00,000; interest on capital allowed 20,000; salary to partner A 30,000; commission to partner B 5% of net profit after charging all the above; A and B share profits in ratio 3:2. (Adapted from the 2022 Q13 staple.)",
-          "answer": "Commission = 5% × (2,00,000 − 20,000 − 30,000) = 5% × 1,50,000 = 7,500. Divisible profit = 2,00,000 − (20,000+30,000+7,500) = 1,42,500 → A 85,500 (3/5), B 57,000 (2/5). P&L Appropriation: Dr side — Interest on capital 20,000; Salary 30,000; Commission 7,500; A's share 85,500; B's share 57,000; Cr side — Net profit 2,00,000.",
-          "rationale": "P&L Appropriation with salary/commission appeared in 2022 (Q13) and interest-on-capital items recur every year; the 2027 blueprint allots Partnership 9 questions/24 marks — a 4-6 mark appropriation question is high-probability.",
+          "question": "In the absence of a Partnership Deed, interest on a loan advanced by a partner to the firm is allowed at the rate of:\n(a) 6% per annum\n(b) 10% per annum\n(c) 12% per annum\n(d) No interest is allowed",
+          "answer": "(a) 6% per annum.\n\nExplanation: Under Section 13(d) of the Indian Partnership Act, 1932, in the absence of a Partnership Deed, a partner who advances a loan to the firm is entitled to interest @ 6% p.a., which is a charge against profits (payable even in case of loss). Profits and losses are shared equally, and no interest on capital, interest on drawings, or partner's salary/commission is allowed.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit I slot: MCQ (1m). Default rules under Indian Partnership Act 1932 are a recurring board MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "X and Y share profits 3:2. They admit Z for 1/5 share retaining Y's old share. Z brings 50,000 as goodwill premium. Calculate the new ratio and show how the premium is distributed. (Staple: 'one partner retains his share' pattern, seen in 2025 Q11.)",
-          "answer": "Y retains 2/5. Remaining 3/5 shared by X and Z per arrangement... X sacrifices such that Z gets 1/5: X's new share = 3/5 − 1/5 = 2/5. New ratio X:Y:Z = 2:2:1. Sacrificing: only X sacrificed 1/5 → premium 50,000 wholly to X. (If instead Z's share is taken from both in old ratio 3:2, then X sacrifices 3/5 × 1/5 = 3/25 and Y 2/25, premium split X 30,000, Y 20,000.)",
-          "rationale": "Admission + goodwill computation appeared in 2021 (Q15a), 2024 (Q24a) and the ratio-change variant in 2025 (Q11); Partnership carries the joint-highest weightage (24 marks).",
+          "question": "A and B are partners sharing profits in the ratio of 3:2. They admit C for 1/5th share in profits, which C acquires equally from A and B. The new profit-sharing ratio of A, B and C will be:\n(a) 5:3:2\n(b) 3:2:1\n(c) 2:2:1\n(d) 4:3:2",
+          "answer": "(a) 5:3:2.\n\nWorking:\n- C's share = 1/5, acquired equally from A and B → 1/10 from A and 1/10 from B.\n- A's new share = 3/5 − 1/10 = 6/10 − 1/10 = 5/10\n- B's new share = 2/5 − 1/10 = 4/10 − 1/10 = 3/10\n- C's share = 1/5 = 2/10\n- New Profit-Sharing Ratio = 5:3:2 (Sacrificing Ratio = 1:1).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit I slot: MCQ (1m). Change in PSR / sacrificing ratio calculation is tested regularly.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "A, B and C sharing profits 5:4:1 died... (Death staple) A, B and C share profits 5:4:1. On C's death, the Balance Sheet shows General Reserve 60,000, Credit balance of P&L 30,000, Workmen's Compensation Reserve 20,000 (no claim), and Goodwill of the firm at 50,000 (deed: goodwill to be valued at 3 years' purchase of the average profit of last 3 years; average profit 40,000). Show the necessary adjustments on C's death. (Death questions appeared in 2023 Q19 and 2025 Q24a.)",
-          "answer": "(1) General Reserve Dr 60,000 To A 30,000, B 24,000, C 6,000 (old ratio 5:4:1). (2) P&L A/c Dr 30,000 To A 15,000, B 12,000, C 3,000. (3) Workmen's Compensation Reserve Dr 20,000 To A 10,000, B 8,000, C 2,000 (no claim → distributed in old ratio). (4) Goodwill: new value = 3 × 40,000 = 1,20,000; C's share = 1/6 × 1,20,000 = 20,000 due to C's executor (A and B gain; their goodwill adjustment per deed — typically the firm records C's share as an amount payable to the executor). Existing goodwill 50,000 in books is written off in old ratio (A 25,000, B 20,000, C 5,000) before valuing the new goodwill.",
-          "rationale": "Death of partner with reserve/goodwill adjustments is a recurring 6-8 mark staple (2023 Q19, 2025 Q24a); tests the old-ratio distribution rules repeatedly examined.",
-          "confidence": "medium",
+          "question": "A partner withdraws ₹2,000 at the beginning of every month throughout the year. If interest on drawings is charged @ 6% p.a., what will be the amount of interest on drawings for the year?\n(a) ₹660\n(b) ₹720\n(c) ₹780\n(d) ₹1,440",
+          "answer": "(c) ₹780.\n\nWorking:\n- Total drawings = ₹2,000 × 12 = ₹24,000\n- Average period (beginning of every month) = (12 + 1) / 2 = 6.5 months\n- Interest on drawings = ₹24,000 × 6/100 × 6.5/12 = ₹780.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit I slot: MCQ (1m). Average period method for interest on drawings is a core fundamentals concept.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch1-4",
-          "question": "When a partner contributes a revalued asset to the firm, how should the accumulated profit/loss and revaluation reserve be adjusted? Explain with reference to the old profit-sharing ratio.",
-          "answer": "Accumulated profit/loss and revaluation reserve balances appearing in the balance sheet at the time of contribution are transferred to the Capital Accounts of ALL partners — including the contributing partner — in their OLD profit-sharing ratio. The revalued asset is shown at its new value in the balance sheet, and the difference between book value and new value is the revaluation profit/loss, shared in the old ratio.",
+          "question": "On dissolution of a partnership firm, as per Section 48 of the Indian Partnership Act, 1932, the assets of the firm are first applied in paying:\n(a) Partners' capitals\n(b) Partners' loans\n(c) Debts of the firm to third parties\n(d) Residue distributed among partners in profit-sharing ratio",
+          "answer": "(c) Debts of the firm to third parties.\n\nExplanation: Under Section 48(b), realisation proceeds are applied in the following strict order: (i) debts of the firm to third parties, (ii) rateably to each partner for advances/loans (other than capital), (iii) rateably to each partner for capital, and (iv) any residue is divided among partners in their profit-sharing ratio.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit I slot: MCQ (1m). Directly matches syllabus topic on Sec 48/50 rights of creditors & partners.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Fixed Capital Account and Fluctuating Capital Account on any two points.",
+          "answer": "Difference between Fixed Capital Account and Fluctuating Capital Account:\n\n| Basis | Fixed Capital Account | Fluctuating Capital Account |\n|---|---|---|\n| 1. Number of Accounts | Two accounts are maintained for each partner: Capital A/c and Current A/c. | Only one account (Capital A/c) is maintained for each partner. |\n| 2. Balance | Capital A/c balance remains unchanged year after year (except for additional capital or permanent withdrawal). | Capital A/c balance changes every year due to adjustments. |\n| 3. Recording of Adjustments | Interest on capital, drawings, salary, share of profit/loss are recorded in the Current A/c. | All such adjustments are recorded directly in the Capital A/c. |\n| 4. Negative Balance | Fixed Capital A/c never shows a debit (negative) balance. | Fluctuating Capital A/c can show a debit balance. |",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit I slot: SA-I (2m). High-frequency fundamentals theory question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Goodwill? State any two factors affecting the value of goodwill of a partnership firm.",
+          "answer": "Goodwill is the present value of a firm's anticipated excess earnings (super profits) arising from its good reputation, customer loyalty, and business connections. It is an intangible asset that helps a firm earn more than a normal profit compared to similar businesses.\n\nAny two factors affecting the value of goodwill:\n1. **Location of the Business**: A firm situated at a prime, accessible commercial location attracts more customers, raising sales and goodwill.\n2. **Efficient Management**: Experienced, skilled, and honest management increases productivity, controls costs, and boosts profitability.\n3. **Quality of Products / Customer Reputation**: Consistent quality builds brand trust and repeat business, increasing goodwill.\n(Write any two clearly for 1 mark each.)",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit I slot: SA-I (2m). Core goodwill concept linking to valuation numericals.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A and B are partners sharing profits and losses in the ratio of 3:2 with capitals of ₹4,00,000 and ₹3,00,000 respectively. The partnership deed provides:\n(i) Interest on capital @ 10% p.a.\n(ii) Annual salary to A: ₹3,000 per month.\n(iii) Interest on drawings @ 10% p.a. (charged for an average period of 6 months). Drawings during the year were A: ₹40,000 and B: ₹30,000.\nThe net profit for the year ended 31st March 2026 before the above adjustments was ₹2,40,000. Prepare the Profit & Loss Appropriation Account.",
+          "answer": "**Profit & Loss Appropriation Account** for the year ended 31st March 2026\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Interest on Capital: | | By Profit & Loss A/c (Net Profit) | 2,40,000 |\n| — A (10% of 4,00,000) | 40,000 | By Interest on Drawings: | |\n| — B (10% of 3,00,000) | 30,000 | — A (40,000 × 10% × 6/12) | 2,000 |\n| To Salary to A (3,000 × 12) | 36,000 | — B (30,000 × 10% × 6/12) | 1,500 |\n| To Profit transferred to Capital A/cs: | | | |\n| — A (3/5 of 1,37,500) | 82,500 | | |\n| — B (2/5 of 1,37,500) | 55,000 | | |\n| **Total** | **2,43,500** | **Total** | **2,43,500** |\n\n**Working Notes:**\n- Divisible Profit = ₹2,40,000 + ₹3,500 − (₹70,000 + ₹36,000) = ₹1,37,500.\n- A's share = 3/5 × ₹1,37,500 = ₹82,500; B's share = 2/5 × ₹1,37,500 = ₹55,000.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit I slot: SA-II (4m). Profit & Loss Appropriation A/c is a core fundamentals board question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A, B and C are partners sharing profits in the ratio of 2:2:1. Their fixed capitals are ₹3,00,000, ₹2,00,000 and ₹1,00,000 respectively. After closing the accounts for the year ended 31st March 2026, it was discovered that interest on capital @ 10% p.a. as provided in the partnership deed was omitted. Pass a single adjusting journal entry to rectify the error. Show the adjustment table clearly.",
+          "answer": "**Table Showing Adjustment**\n\n| Particulars | A (₹) | B (₹) | C (₹) | Total (₹) |\n|---|---:|---:|---:|---:|\n| Interest on Capital @ 10% p.a. (Cr.) | +30,000 | +20,000 | +10,000 | 60,000 |\n| Less: Loss/Reduction in Profit in 2:2:1 (Dr.) | −24,000 | −24,000 | −12,000 | 60,000 |\n| **Net Effect** | **+6,000 (Cr.)** | **−4,000 (Dr.)** | **−2,000 (Dr.)** | **Nil** |\n\n**Adjusting Journal Entry** (since capitals are fixed, Current A/cs are used):\n\n| Date | Particulars | L.F. | Dr. (₹) | Cr. (₹) |\n|---|---|---|---:|---:|\n| 2026 Apr 1 | B's Current A/c ...Dr. | | 4,000 | |\n| | C's Current A/c ...Dr. | | 2,000 | |\n| | To A's Current A/c | | | 6,000 |\n| | *(Being interest on capital omitted earlier, now adjusted)* | | | |",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit I slot: SA-II (4m). Past adjustments with fixed capitals (using Current A/cs) is a classic NBSE trap.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A, B and C are partners sharing profits in the ratio of 5:4:1. The books are closed on 31st March every year. C dies on 30th June 2026. According to the partnership deed, C's executor is entitled to:\n(i) Balance in C's Capital A/c: ₹80,000.\n(ii) Share in General Reserve of ₹60,000.\n(iii) Share in firm's Goodwill, valued at ₹1,80,000 (adjusted through A and B in their gaining ratio).\n(iv) Share of profit up to the date of death based on average profit of the last 3 years, which was ₹1,20,000.\nC had withdrawn ₹5,000 up to the date of death. Prepare C's Capital Account to be rendered to his executor.",
+          "answer": "**C's Capital Account** (as on 30th June 2026)\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Drawings A/c | 5,000 | By Balance b/d | 80,000 |\n| To C's Executor's A/c *(bal. fig.)* | 1,02,000 | By General Reserve A/c (1/10) | 6,000 |\n| | | By A's Capital A/c (Goodwill: 5/9) | 10,000 |\n| | | By B's Capital A/c (Goodwill: 4/9) | 8,000 |\n| | | By P&L Suspense A/c (Profit share) | 3,000 |\n| **Total** | **1,07,000** | **Total** | **1,07,000** |\n\n**Working Notes:**\n1. C's share of Goodwill = 1/10 × ₹1,80,000 = ₹18,000. Gaining ratio of A and B = 5:4. A pays ₹10,000; B pays ₹8,000.\n2. C's share of profit (1 Apr – 30 Jun = 3 months) = ₹1,20,000 × 3/12 × 1/10 = ₹3,000.\n3. Amount payable to C's Executor = ₹1,07,000 − ₹5,000 = **₹1,02,000**.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit I slot: SA-II (4m). Death of a partner (repeated in 2023 & 2025) frequently appears as 4m or 8m.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "X and Y are partners sharing profits in the ratio of 3:2. Their Balance Sheet as at 31st March 2026 stood as follows:\n\n| Liabilities | Amount (₹) | Assets | Amount (₹) |\n|---|---:|---|---:|\n| Sundry Creditors | 60,000 | Cash at Bank | 30,000 |\n| General Reserve | 40,000 | Debtors (80,000 − Prov. 4,000) | 76,000 |\n| Capital A/cs: X | 1,50,000 | Stock | 64,000 |\n| Capital A/cs: Y | 1,00,000 | Machinery | 80,000 |\n| | | Building | 1,00,000 |\n| **Total** | **3,50,000** | **Total** | **3,50,000** |\n\nOn 1st April 2026, Z is admitted for 1/5th share on the following terms:\n(a) Z brings ₹1,00,000 as capital and ₹30,000 as his share of goodwill in cash.\n(b) Building is appreciated by ₹20,000 and Machinery is depreciated by 10%.\n(c) Stock is reduced by ₹4,000 and Provision for Doubtful Debts is raised to 10% on Debtors.\n(d) An unrecorded liability for outstanding salary of ₹2,000 is to be recorded.\nPrepare the Revaluation Account, Partners' Capital Accounts, and the Balance Sheet of the new firm.",
+          "answer": "**1. Revaluation Account**\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Machinery A/c (10% dep.) | 8,000 | By Building A/c (appreciation) | 20,000 |\n| To Stock A/c | 4,000 | | |\n| To Prov. for Doubtful Debts (8,000 − 4,000) | 4,000 | | |\n| To Outstanding Salary A/c | 2,000 | | |\n| To Profit transferred to: | | | |\n| — X's Capital A/c (3/5) | 1,200 | | |\n| — Y's Capital A/c (2/5) | 800 | | |\n| **Total** | **20,000** | **Total** | **20,000** |\n\n**2. Partners' Capital Accounts**\n\n| Dr. Particulars | X (₹) | Y (₹) | Z (₹) | Cr. Particulars | X (₹) | Y (₹) | Z (₹) |\n|---|---:|---:|---:|---|---:|---:|---:|\n| To Balance c/d | 1,93,200 | 1,28,800 | 1,00,000 | By Balance b/d | 1,50,000 | 1,00,000 | — |\n| | | | | By Cash at Bank A/c | — | — | 1,00,000 |\n| | | | | By Premium for Goodwill (3:2) | 18,000 | 12,000 | — |\n| | | | | By General Reserve (3:2) | 24,000 | 16,000 | — |\n| | | | | By Revaluation A/c (Profit) | 1,200 | 800 | — |\n| **Total** | **1,93,200** | **1,28,800** | **1,00,000** | **Total** | **1,93,200** | **1,28,800** | **1,00,000** |\n\n**3. Balance Sheet of the New Firm** as at 1st April 2026\n\n| Liabilities | Amount (₹) | Assets | Amount (₹) |\n|---|---:|---|---:|\n| Sundry Creditors | 60,000 | Cash at Bank (30,000+1,00,000+30,000) | 1,60,000 |\n| Outstanding Salary | 2,000 | Debtors (80,000 − Prov. 8,000) | 72,000 |\n| Capital A/cs: X | 1,93,200 | Stock (64,000 − 4,000) | 60,000 |\n| Capital A/cs: Y | 1,28,800 | Machinery (80,000 − 8,000) | 72,000 |\n| Capital A/cs: Z | 1,00,000 | Building (1,00,000 + 20,000) | 1,20,000 |\n| **Total** | **4,84,000** | **Total** | **4,84,000** |",
           "marks": 8,
           "type": "LA-II",
-          "rationale": "Blueprint 2027 Unit I carries 8 marks LA-II internal choice. Purchase consideration and revaluation at admission are recurring 8-10 mark questions (2021 Q15a, 2022 Q19, 2024 Q24a). Tests old-ratio distribution rules.",
+          "rationale": "Blueprint 2027 Unit I slot: LA-II (8m, internal choice). Admission of a partner appeared in 2021, 2022, and 2024 — top rotation pick.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch1-5",
-          "question": "X, Y and Z share profits in ratio 5:3:2. They decide to share future profits in ratio 2:3:5. Prepare the necessary journal entries for: (a) Distribution of General Reserve, (b) Writing off goodwill already in books, (c) Interest on capital @ 6% p.a. for the year.",
-          "answer": "Working: Old ratio 5:3:2 (i.e. 1/2, 3/10, 1/5). New ratio 2:3:5 (i.e. 1/5, 3/10, 1/2). X sacrifices 3/10, Z gains 3/10, Y is unchanged.\n\n1. General Reserve A/c Dr. 30,000 To X's Capital A/c 15,000 To Y's Capital A/c 9,000 To Z's Capital A/c 6,000 (Reserve distributed in old ratio 5:3:2)\n\n2. Advertisement Suspense A/c Dr. 20,000 To X's Capital A/c 10,000 To Y's Capital A/c 6,000 To Z's Capital A/c 4,000 (False asset written off in old ratio)\n\n3. Interest on Capital A/c Dr. (calculate period-wise) To Partner's Capital A/c (interest calculated on each partner's capital for the relevant period)\n(Full workings shown for varying capitals with interest period-wise computation)",
+          "question": "P, Q and R are partners sharing profits in the ratio of 3:2:1. Their Balance Sheet as at 31st March 2026 was:\n\n| Liabilities | Amount (₹) | Assets | Amount (₹) |\n|---|---:|---|---:|\n| Sundry Creditors | 50,000 | Bank | 40,000 |\n| General Reserve | 30,000 | Debtors | 60,000 |\n| Capital A/cs: P | 1,20,000 | Stock | 50,000 |\n| Capital A/cs: Q | 90,000 | Furniture | 50,000 |\n| Capital A/cs: R | 60,000 | Land & Building | 1,50,000 |\n| **Total** | **3,50,000** | **Total** | **3,50,000** |\n\nR retires on 1st April 2026 on the following terms:\n(a) Goodwill of the firm is valued at ₹1,20,000. R's share is adjusted through the Capital Accounts of P and Q, who continue in the ratio of 3:2.\n(b) Land & Building is appreciated by 10%, Stock is depreciated by 10%, and a provision for doubtful debts of ₹4,000 is created.\n(c) R is paid ₹26,000 immediately by cheque and the balance is transferred to his Loan Account.\nPrepare the Revaluation Account, Partners' Capital Accounts, and the Balance Sheet after R's retirement.",
+          "answer": "**1. Revaluation Account**\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Stock A/c (10% dep.) | 5,000 | By Land & Building A/c (10%) | 15,000 |\n| To Prov. for Doubtful Debts | 4,000 | | |\n| To Profit transferred to (3:2:1): | | | |\n| — P: 3,000 | | | |\n| — Q: 2,000 | | | |\n| — R: 1,000 | 6,000 | | |\n| **Total** | **15,000** | **Total** | **15,000** |\n\n**2. Partners' Capital Accounts**\n\n| Dr. Particulars | P (₹) | Q (₹) | R (₹) | Cr. Particulars | P (₹) | Q (₹) | R (₹) |\n|---|---:|---:|---:|---|---:|---:|---:|\n| To R's Capital A/c (GW) | 12,000 | 8,000 | — | By Balance b/d | 1,20,000 | 90,000 | 60,000 |\n| To Bank A/c | — | — | 26,000 | By General Reserve (3:2:1) | 15,000 | 10,000 | 5,000 |\n| To R's Loan A/c | — | — | 60,000 | By Revaluation A/c | 3,000 | 2,000 | 1,000 |\n| To Balance c/d | 1,26,000 | 94,000 | — | By P's Capital A/c (GW) | — | — | 12,000 |\n| | | | | By Q's Capital A/c (GW) | — | — | 8,000 |\n| **Total** | **1,38,000** | **1,02,000** | **86,000** | **Total** | **1,38,000** | **1,02,000** | **86,000** |\n\n**3. Balance Sheet after R's Retirement** as at 1st April 2026\n\n| Liabilities | Amount (₹) | Assets | Amount (₹) |\n|---|---:|---|---:|\n| Sundry Creditors | 50,000 | Bank (40,000 − 26,000) | 14,000 |\n| R's Loan A/c | 60,000 | Debtors (60,000 − Prov. 4,000) | 56,000 |\n| Capital A/cs: P | 1,26,000 | Stock (50,000 − 5,000) | 45,000 |\n| Capital A/cs: Q | 94,000 | Furniture | 50,000 |\n| | | Land & Building (1,50,000 + 15,000) | 1,65,000 |\n| **Total** | **3,30,000** | **Total** | **3,30,000** |\n\n**Working Note:** R's share of Goodwill = 1/6 × ₹1,20,000 = ₹20,000, borne by P and Q in their gaining ratio 3:2 (₹12,000 and ₹8,000).",
           "marks": 8,
-          "type": "LA-I",
-          "rationale": "Change in ratio is a recurring 8-10 mark staple (2021 Q9, 2022 Q13, 2023 Q8, 2024 Q3, 2025 Q18). Tests sacrificing/gaining ratio computation and journal entries.",
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit I slot: LA-II (8m, internal choice). Retirement appeared in 2022 and 2024; strong internal-choice pairing with Admission.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "M and N sharing profits in the ratio of 3:2 decided to dissolve their firm on 31st March 2026. Their Balance Sheet stood as follows:\n\n| Liabilities | Amount (₹) | Assets | Amount (₹) |\n|---|---:|---|---:|\n| Sundry Creditors | 40,000 | Bank | 15,000 |\n| M's Loan A/c | 20,000 | Debtors | 45,000 |\n| Capital A/cs: M | 90,000 | Stock | 50,000 |\n| Capital A/cs: N | 60,000 | Machinery | 1,00,000 |\n| **Total** | **2,10,000** | **Total** | **2,10,000** |\n\nDissolution details:\n(a) Debtors realised ₹42,000 and Machinery realised ₹90,000.\n(b) M took over Stock at an agreed value of ₹44,000.\n(c) An unrecorded typewriter realised ₹6,000.\n(d) Sundry Creditors were settled in full for ₹38,000.\n(e) Realisation expenses amounted to ₹4,000, paid by the firm.\nPrepare the Realisation Account, Partners' Capital Accounts, and Bank Account to close the books.",
+          "answer": "**1. Realisation Account**\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Debtors A/c | 45,000 | By Sundry Creditors A/c | 40,000 |\n| To Stock A/c | 50,000 | By Bank A/c (Debtors + Machinery) | 1,32,000 |\n| To Machinery A/c | 1,00,000 | By M's Capital A/c (Stock taken over) | 44,000 |\n| To Bank A/c (Creditors settled) | 38,000 | By Bank A/c (Unrecorded asset) | 6,000 |\n| To Bank A/c (Realisation exp.) | 4,000 | By Loss transferred to (3:2): | |\n| | | — M: 9,000 | |\n| | | — N: 6,000 | 15,000 |\n| **Total** | **2,37,000** | **Total** | **2,37,000** |\n\n**2. Partners' Capital Accounts**\n\n| Dr. Particulars | M (₹) | N (₹) | Cr. Particulars | M (₹) | N (₹) |\n|---|---:|---:|---|---:|---:|\n| To Realisation A/c (Stock) | 44,000 | — | By Balance b/d | 90,000 | 60,000 |\n| To Realisation A/c (Loss) | 9,000 | 6,000 | | | |\n| To Bank A/c *(final settlement)* | 37,000 | 54,000 | | | |\n| **Total** | **90,000** | **60,000** | **Total** | **90,000** | **60,000** |\n\n**3. Bank Account**\n\n| Dr. Particulars | Amount (₹) | Cr. Particulars | Amount (₹) |\n|---|---:|---|---:|\n| To Balance b/d | 15,000 | By Realisation A/c (Creditors) | 38,000 |\n| To Realisation A/c (Assets) | 1,32,000 | By Realisation A/c (Expenses) | 4,000 |\n| To Realisation A/c (Unrecorded) | 6,000 | By M's Loan A/c *(settled directly)* | 20,000 |\n| | | By M's Capital A/c | 37,000 |\n| | | By N's Capital A/c | 54,000 |\n| **Total** | **1,53,000** | **Total** | **1,53,000** |\n\n*Note:* Partner's Loan (M's Loan ₹20,000) is NOT transferred to Realisation A/c; it is paid directly through Bank A/c after third-party creditors under Section 48.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit I slot: LA-II (8m, internal choice). Dissolution is a staple alternative to Admission/Retirement in the 8-mark slot.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -1722,43 +1789,101 @@
       ],
       "expected": [
         {
-          "question": "Journalise: A Limited issued 20,000 equity shares of 10 each at 20% premium, payable 3 on application, 5 on allotment (including premium), 2 on first call and the rest on final call. Applications were received for 28,000 shares; 4,000 applicants were rejected and the money refunded; excess application money was adjusted against allotment. All money was received except calls on 500 shares held by P. (Combines the recurring 'shares with calls + pro-rata + default' pattern of 2021 Q17b, 2022 Q21, 2023 Q21, 2024 Q21, 2025 Q21a.)",
-          "answer": "Price = 12; calls: 3+5+2+2(final)=12. Application: Bank Dr 84,000 To Application 84,000; Application Dr 84,000 To Share Capital 60,000, To Bank 12,000 (4,000 rejected × 3), To Share Allotment 12,000 (excess 4,000 allotted shares × 3 adjusted). Allotment: 1,00,000 due (capital 60,000 + premium 40,000); received 88,000 in cash + 12,000 adjustment; P's calls 500 × (2+2) = 2,000 in arrears. Final call entries follow with P's 1,000 in arrears. (Full entry set as per standard NBSE format.)",
-          "rationale": "Share issue with calls/forfeiture/default appeared in EVERY paper 2021–2025; Unit II carries 24 marks with 9 questions — a 6-mark journal question is near-certain.",
+          "question": "Under Section 52(2) of the Companies Act, 2013, Securities Premium Account CANNOT be utilised for:\n(a) Issuing fully paid bonus shares\n(b) Writing off preliminary expenses\n(c) Paying cash dividend to equity shareholders\n(d) Writing off discount/loss on issue of debentures",
+          "answer": "(c) Paying cash dividend to equity shareholders.\n\nExplanation: Section 52(2) strictly permits Securities Premium to be used for: (i) issuing fully paid bonus shares, (ii) writing off preliminary expenses, (iii) writing off expenses/commission/discount on issue of shares or debentures, (iv) providing for premium payable on redemption of redeemable preference shares or debentures, and (v) buy-back of own shares under Section 68. It cannot be distributed as cash dividend.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit II slot: MCQ (1m). Directly matches syllabus topic on Sec 52 permissible utilisation.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any six features of debentures and any three sources of redemption of debentures. (Theory staple — asked in 2021 Q12, 2022 Q7/Q10, 2023 Q12/Q15, 2024 Q14.)",
-          "answer": "Features: creditor status; fixed interest charge against profit; no voting rights; secured or unsecured; fixed maturity; priority in winding up; trustee appointment on default. Sources of redemption: out of profits (via DRR); out of new issue proceeds; securities premium/capital profits; purchase in open market at discount; sale of fixed assets. (Mark-proportionate 3+3 or 6-mark answer.)",
-          "rationale": "Debenture theory (features/redemption/types) recurred in 4 of 5 papers; blueprint guarantees 4 MCQs + SA questions from Unit II.",
+          "question": "A share of ₹10 each, on which ₹7 has been paid up, is forfeited. The maximum permissible discount at which this share can be reissued is:\n(a) ₹3 per share\n(b) ₹7 per share\n(c) ₹10 per share\n(d) Nil",
+          "answer": "(b) ₹7 per share.\n\nExplanation: The maximum discount allowed on reissue of a forfeited share cannot exceed the amount already received (forfeited) on that share, i.e., ₹7 per share. Hence, the minimum reissue price (as fully paid) is ₹10 − ₹7 = ₹3 per share.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit II slot: MCQ (1m). Reissue discount ceiling is a classic NBSE board MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "R Limited purchased goodwill... (Purchase of business by issue of shares at premium AND debentures at discount, with balance by promissory note — pass journal entries.) Pattern from 2025 Q22b and 2024 Q22b.",
-          "answer": "Compute consideration = value of shares (face + premium) + value of debentures (at issue price, i.e., face − discount) + note. Entries: (1) Sundry Assets/Business Purchase Dr To Vendor; (2) Vendor Dr To Equity Share Capital, To Securities Premium, To Debentures (at proceeds), To Promissory Note; (3) Discount on Issue of Debentures Dr To Debentures (gross-up to face).",
-          "rationale": "Purchase consideration appeared in 2021 Q11, 2024 Q22b, 2025 Q15 & Q22b — a Unit II staple not asked in 2022/2023, due for 2027.",
-          "confidence": "medium",
+          "question": "That portion of uncalled share capital which a company resolves to call up ONLY in the event of its winding up is called:\n(a) Capital Reserve\n(b) Reserve Capital\n(c) Subscribed Capital\n(d) Nominal Capital",
+          "answer": "(b) Reserve Capital.\n\nExplanation: Reserve Capital is created out of uncalled share capital by special resolution and can be called up only upon winding up of the company. Capital Reserve, on the other hand, is created out of capital profits (e.g., profit on reissue of forfeited shares, profit on purchase of business).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit II slot: MCQ (1m). Reserve Capital vs Capital Reserve repeated in 2023 & 2025.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch2-1",
-          "question": "X Ltd. issued 10,000, 10% debentures of 100 each at a discount of 5%. Pass the necessary journal entries for: (a) Issue of debentures, (b) Redemption of debentures at the end of 5 years.",
-          "answer": "(a) Bank A/c Dr. 95,000 Discount on Issue of Debentures A/c Dr. 5,000 To 10% Debentures A/c 1,00,000 (Debentures issued at 5% discount)\n\n(b) 10% Debentures A/c Dr. 1,00,000 To Debentures Redemption A/c 1,00,000 (Debentures redeemed at par)\n\nExplanation: Discount on issue of debentures is a capital loss and is written off over the life of the debentures or charged to P&L in the year of issue.",
-          "marks": 6,
+          "question": "Which of the following statements is TRUE regarding debenture holders?\n(a) They are owners of the company\n(b) They have voting rights in general meetings\n(c) They are entitled to a fixed rate of interest whether the company earns profit or incurs loss\n(d) Their return is called dividend",
+          "answer": "(c) They are entitled to a fixed rate of interest whether the company earns profit or incurs loss.\n\nExplanation: Debenture holders are creditors of the company (not owners), carry no voting rights, and receive interest (a charge against profits) rather than dividend (an appropriation of profits).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit II slot: MCQ (1m). Core conceptual distinction between debentures and shares.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between a Share and a Debenture on any four points.",
+          "answer": "| Basis | Share | Debenture |\n|---|---|---|\n| 1. Status | Represents ownership (Shareholders are owners). | Represents debt/loan (Debenture holders are creditors). |\n| 2. Return | Dividend (paid only out of profits; variable rate). | Interest (paid even in loss; fixed rate). |\n| 3. Voting Rights | Equity shareholders enjoy voting rights. | Debenture holders have no voting rights. |\n| 4. Security | Unsecured. | Generally secured by a charge on company assets. |",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit II slot: SA-I (2m). Repeated in NBSE 2022 & 2024.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is meant by Calls-in-Arrears and Calls-in-Advance? State the maximum interest rates applicable on them as per Table F of Schedule I of the Companies Act, 2013.",
+          "answer": "- **Calls-in-Arrears**: When a shareholder fails to pay the allotment or call money due on or before the specified date, the unpaid amount is called Calls-in-Arrears. As per **Table F**, the company may charge interest at a rate **not exceeding 10% p.a.**\n- **Calls-in-Advance**: When a shareholder pays a part or whole of the uncalled amount before it is actually called up by the company, it is called Calls-in-Advance. As per **Table F**, the company may pay interest at a rate **not exceeding 12% p.a.**",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit II slot: SA-I (2m). Directly covers Table F interest rates in the Companies syllabus.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Apex Ltd. purchased the running business of Kiran Traders consisting of Machinery ₹3,00,000, Building ₹5,00,000, Stock ₹1,00,000 and Sundry Creditors ₹1,40,000 for an agreed purchase consideration of ₹8,80,000. The purchase consideration was settled by issuing Equity Shares of ₹10 each at a premium of 10%. Pass necessary journal entries in the books of Apex Ltd. Show working notes clearly.",
+          "answer": "**Journal Entries in the books of Apex Ltd.**\n\n| Date | Particulars | L.F. | Dr. (₹) | Cr. (₹) |\n|---|---|---|---:|---:|\n| (1) | Machinery A/c ...Dr. | | 3,00,000 | |\n| | Building A/c ...Dr. | | 5,00,000 | |\n| | Stock A/c ...Dr. | | 1,00,000 | |\n| | Goodwill A/c *(bal. fig.)* ...Dr. | | 1,20,000 | |\n| | To Sundry Creditors A/c | | | 1,40,000 |\n| | To Kiran Traders A/c | | | 8,80,000 |\n| | *(Being business acquired for ₹8,80,000)* | | | |\n| (2) | Kiran Traders A/c ...Dr. | | 8,80,000 | |\n| | To Equity Share Capital A/c (80,000 × ₹10) | | | 8,00,000 |\n| | To Securities Premium A/c (80,000 × ₹1) | | | 80,000 |\n| | *(Being 80,000 equity shares of ₹10 issued at 10% premium)* | | | |\n\n**Working Notes:**\n1. Net Assets taken over = (3,00,000 + 5,00,000 + 1,00,000) − 1,40,000 = ₹7,60,000.\n2. Goodwill = Purchase Consideration − Net Assets = ₹8,80,000 − ₹7,60,000 = ₹1,20,000.\n3. Number of shares issued = ₹8,80,000 ÷ (₹10 + ₹1) = **80,000 shares**.",
+          "marks": 4,
           "type": "SA-II",
-          "rationale": "Share/debenture topic appears every year (2021 Q17b, 2022 Q21, 2023 Q21/22, 2024 Q21b, 2025 Q15/22b). Redemption entries are a staple 6-mark question.",
+          "rationale": "Blueprint 2027 Unit II slot: SA-II (4m). Purchase of business with Goodwill & shares at premium is a top NBSE question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch2-2",
-          "question": "A, B and C are partners sharing profits in ratio 3:2:1. Partner C retires. The goodwill of the firm is valued at 1,80,000. C's share of goodwill is adjusted through the capital accounts of A and B in their gaining ratio. Pass the necessary journal entries and prepare the Balance Sheet after retirement.",
-          "answer": "Working: Old ratio 3:2:1. New ratio (A:C) = 3:1. C's gain = 1/6 of total goodwill. C's goodwill share = 1/6 × 1,80,000 = 30,000. A gains 3/6 × 30,000 = 15,000 from C. B gains 3/6 × 30,000 = 15,000 from C.\n\nJournal Entries:\n1. C's Capital A/c Dr. 30,000 To A's Capital A/c 15,000 To B's Capital A/c 15,000 (Goodwill adjustment through gaining partners)\n\n2. Revaluation A/c Dr. (asset revaluations) To Partner's Capital A/c (profit/loss in old ratio 3:2:1)\n\n3. General Reserve A/c Dr. (reserve distribution in old ratio 3:2:1) To Partner's Capital A/c\n\nBalance Sheet after retirement shows A and C continuing with their new capital balances.",
-          "marks": 8,
-          "type": "LA-II",
-          "rationale": "Retirement of partner is a recurring 8-10 mark staple (2022 Q20, 2024 Q24b). Tests goodwill adjustment through gaining partners and capital account treatment.",
+          "question": "Orion Ltd. took a bank loan of ₹4,00,000 from SBI and issued 5,000, 9% Debentures of ₹100 each as collateral security. Show how this will be recorded and presented in the Balance Sheet (Extract) under **Method II** (when a journal entry is passed).",
+          "answer": "**Meaning:** Issuing debentures as *collateral security* means depositing them as secondary/subsidiary security in addition to the principal security for a loan. No interest is payable on such debentures unless the company defaults.\n\n**Journal Entry (Method II):**\n\n| Particulars | L.F. | Dr. (₹) | Cr. (₹) |\n|---|---|---:|---:|\n| Debenture Suspense A/c ...Dr. | | 5,00,000 | |\n| To 9% Debentures A/c | | | 5,00,000 |\n| *(Being 5,000, 9% Debentures of ₹100 each issued as collateral security for bank loan of ₹4,00,000)* | | | |\n\n**Balance Sheet Extract of Orion Ltd. (Schedule III):**\n- **Non-Current Liabilities → Long-Term Borrowings**: ₹4,00,000\n\n**Notes to Accounts — Long-Term Borrowings:**\n- Term Loan from SBI (secured by collateral of 5,000, 9% Debentures of ₹100 each): **₹4,00,000**\n- 5,000, 9% Debentures of ₹100 each: ₹5,00,000\n- *Less:* Debenture Suspense A/c: (₹5,00,000) → **Nil**\n- **Total Long-Term Borrowings = ₹4,00,000**",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit II slot: SA-II (4m). Specifically listed in syllabus topics; frequently tested as a 4-mark short problem.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Metro Ltd. invited applications for 10,000 Equity Shares of ₹10 each issued at a premium of ₹2 per share, payable as follows: ₹3 on Application, ₹5 on Allotment (including premium), and ₹4 on First & Final Call. Applications were received for 15,000 shares and pro-rata allotment was made to all applicants (excess application money adjusted towards allotment).\nMohan, who was allotted 400 shares, failed to pay the allotment and call money. His shares were forfeited and subsequently 300 of these forfeited shares were reissued at ₹8 per share as fully paid-up. Pass all necessary journal entries in the books of Metro Ltd.",
+          "answer": "**Journal Entries in the books of Metro Ltd.**\n\n| # | Particulars | Dr. (₹) | Cr. (₹) |\n|---|---|---:|---:|\n| 1 | Bank A/c ...Dr. | 45,000 | |\n| | To Equity Share Application A/c (15,000 × 3) | | 45,000 |\n| 2 | Equity Share Application A/c ...Dr. | 45,000 | |\n| | To Equity Share Capital A/c (10,000 × 3) | | 30,000 |\n| | To Equity Share Allotment A/c (5,000 × 3) | | 15,000 |\n| 3 | Equity Share Allotment A/c ...Dr. | 50,000 | |\n| | To Equity Share Capital A/c (10,000 × 3) | | 30,000 |\n| | To Securities Premium A/c (10,000 × 2) | | 20,000 |\n| 4 | Bank A/c ...Dr. | 33,600 | |\n| | To Equity Share Allotment A/c *(WN 1)* | | 33,600 |\n| 5 | Equity Share First & Final Call A/c ...Dr. | 40,000 | |\n| | To Equity Share Capital A/c | | 40,000 |\n| 6 | Bank A/c ...Dr. | 38,400 | |\n| | To Equity Share First & Final Call A/c (9,600 × 4) | | 38,400 |\n| 7 | Equity Share Capital A/c (400 × 10) ...Dr. | 4,000 | |\n| | Securities Premium A/c (400 × 2) ...Dr. | 800 | |\n| | To Share Forfeiture A/c *(WN 2)* | | 1,800 |\n| | To Equity Share Allotment A/c | | 1,400 |\n| | To Equity Share First & Final Call A/c | | 1,600 |\n| 8 | Bank A/c (300 × 8) ...Dr. | 2,400 | |\n| | Share Forfeiture A/c (300 × 2) ...Dr. | 600 | |\n| | To Equity Share Capital A/c (300 × 10) | | 3,000 |\n| 9 | Share Forfeiture A/c ...Dr. | 750 | |\n| | To Capital Reserve A/c *(WN 3)* | | 750 |\n\n**Working Notes:**\n1. **Mohan's pro-rata calculation:** Applied = 400 × (15,000/10,000) = 600 shares. App money paid = 600 × ₹3 = ₹1,800. Required on app = 400 × ₹3 = ₹1,200. Excess adjusted on allotment = ₹600. Allotment due = 400 × ₹5 = ₹2,000. **Allotment unpaid = ₹2,000 − ₹600 = ₹1,400.** Bank received on allotment = 50,000 − 15,000 − 1,400 = **₹33,600**.\n2. Since Mohan paid ₹1,800 total and even his allotment capital (₹1,200) is not fully covered, Securities Premium (₹800) remains unpaid and is debited on forfeiture. Amount forfeited = **₹1,800**.\n3. **Capital Reserve (300 shares reissued):** Forfeited amount on 300 shares = ₹1,800 × (300/400) = ₹1,350. Less: Discount on reissue = ₹600. **Capital Reserve = ₹750.**",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit II slot: LA-I (6m, internal choice). Pro-rata + forfeiture + partial reissue + Capital Reserve is the #1 6-mark Companies problem.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Pass journal entries for the issue of 1,000, 10% Debentures of ₹100 each in each of the following independent cases:\n(a) Issued at par, redeemable at 5% premium.\n(b) Issued at 5% discount, redeemable at 5% premium.\n(c) Issued at 5% premium, redeemable at 5% premium.",
+          "answer": "**(a) Issued at par, redeemable at 5% premium:**\n\n| Particulars | Dr. (₹) | Cr. (₹) |\n|---|---:|---:|\n| Bank A/c ...Dr. | 1,00,000 | |\n| To Debenture Application & Allotment A/c | | 1,00,000 |\n| Debenture Application & Allotment A/c ...Dr. | 1,00,000 | |\n| Loss on Issue of Debentures A/c ...Dr. | 5,000 | |\n| To 10% Debentures A/c | | 1,00,000 |\n| To Premium on Redemption of Debentures A/c | | 5,000 |\n\n**(b) Issued at 5% discount, redeemable at 5% premium:**\n\n| Particulars | Dr. (₹) | Cr. (₹) |\n|---|---:|---:|\n| Bank A/c ...Dr. | 95,000 | |\n| To Debenture Application & Allotment A/c | | 95,000 |\n| Debenture Application & Allotment A/c ...Dr. | 95,000 | |\n| Loss on Issue of Debentures A/c (5,000 + 5,000) ...Dr. | 10,000 | |\n| To 10% Debentures A/c | | 1,00,000 |\n| To Premium on Redemption of Debentures A/c | | 5,000 |\n\n**(c) Issued at 5% premium, redeemable at 5% premium:**\n\n| Particulars | Dr. (₹) | Cr. (₹) |\n|---|---:|---:|\n| Bank A/c ...Dr. | 1,05,000 | |\n| To Debenture Application & Allotment A/c | | 1,05,000 |\n| Debenture Application & Allotment A/c ...Dr. | 1,05,000 | |\n| Loss on Issue of Debentures A/c ...Dr. | 5,000 | |\n| To 10% Debentures A/c | | 1,00,000 |\n| To Securities Premium A/c | | 5,000 |\n| To Premium on Redemption of Debentures A/c | | 5,000 |\n\n*Note:* Following the prudence concept, Premium on Redemption of Debentures (a personal/liability account) is provided for at the time of issue by debiting Loss on Issue of Debentures A/c.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit II slot: LA-I (6m, internal choice). Issue of debentures with terms of redemption is a high-frequency 6-mark question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the sources of redemption of debentures and any four methods of redeeming debentures.",
+          "answer": "**Part A — Sources of Redemption of Debentures:**\n1. **Out of Capital:** No profit is set aside; redemption is financed from existing cash/working capital or fresh funds. Permissible only where Debenture Redemption Reserve (DRR) is exempted or after fulfilling statutory DRR rules.\n2. **Out of Profits:** Profits are transferred to *Debenture Redemption Reserve (DRR)* (10% of outstanding debentures for unlisted companies where applicable; exempted for listed companies, banks, NBFCs/HFCs) and *Debenture Redemption Investment (DRI)* of 15% of debentures maturing during the year is made by 30th April.\n3. **Out of Fresh Issue / Conversion:** Proceeds from a fresh issue of shares/debentures or conversion into new shares/debentures are used to discharge old debentures.\n\n**Part B — Four Methods of Redemption of Debentures:**\n1. **Lump-sum Payment on Maturity:** Entire debenture amount is repaid at once at the end of the stipulated tenure (at par or premium).\n2. **Payment in Instalments (Draw of Lots):** Debentures are redeemed in batches each year by selecting serial numbers through a lottery/draw of lots.\n3. **Purchase in the Open Market:** The company purchases its own debentures from the stock exchange (when trading below par/redeemable value) either for immediate cancellation or as an investment.\n4. **Conversion into Shares or New Debentures:** Debenture holders are given the option (for convertible debentures) to convert their debentures into equity shares, preference shares, or a new series of debentures at an agreed rate.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit II slot: LA-I (6m, internal choice). Sources/methods of redemption of debentures is the #1 repeated Companies theory question (2021, 2022, 2023, 2024).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -2242,43 +2367,83 @@
       ],
       "expected": [
         {
-          "question": "From the following calculate: (i) Current Ratio (ii) Quick Ratio (iii) Trade Receivables Turnover: Current Assets 6,00,000 (including inventory 1,20,000 and prepaid 40,000); Current Liabilities 3,00,000; Credit Revenue 18,00,000; Debtors 2,00,000; Bills Receivable 1,00,000. (Liquidity + turnover combination; current/quick ratios asked in 2021 Q14b & 2023 Q18.)",
-          "answer": "CL = 3,00,000. CR = 6,00,000/3,00,000 = 2:1. QA = 6,00,000 − 1,20,000 − 40,000 = 4,40,000 → QR = 4,40,000/3,00,000 = 1.47:1. TRTR = 18,00,000/3,00,000 = 6 times (avg collection ≈ 61 days).",
-          "rationale": "Unit III = 12 marks/4 questions (2027 BP); liquidity ratios and turnover ratios appeared in 2021, 2023, 2024, 2025 — a combined ratio question is high-probability.",
+          "question": "State any four objectives of Financial Statement Analysis.",
+          "answer": "Any four objectives of Financial Statement Analysis:\n1. **Assessing Earning Capacity (Profitability):** To evaluate whether the business is generating adequate returns on sales and capital employed.\n2. **Measuring Solvency & Liquidity:** To judge the firm's ability to meet short-term obligations (liquidity) and long-term debts (solvency).\n3. **Evaluating Managerial Efficiency:** To check how effectively assets, inventory, and receivables are managed.\n4. **Facilitating Comparison & Forecasting:** To enable intra-firm (year-to-year) and inter-firm comparisons, helping management and investors make future projections.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Core theory topic in Financial Statement Analysis.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Prepare a Common-Size Statement of Profit & Loss and compute Net Profit Ratio from: Revenue 24,00,000; COGS 14,40,000; Operating expenses 3,60,000; Other income 1,20,000; Tax 2,00,000. (Common-size P&L asked 2021 Q14c; comparative P&L asked 2023 Q17, 2025 Q23a.)",
-          "answer": "As % of revenue: Revenue 100%; COGS 60%; GP 40%; Opex 15%; Operating profit 25%; Other income 5%; PBT 30%; Tax 8.33%; NP 21.67%. NP ratio = 21.67%.",
-          "rationale": "Common-size/comparative statements recur roughly every alternate year; 2026 pattern had no common-size P&L → due in 2027.",
-          "confidence": "medium",
-          "source": "composed-blueprint-based"
-        },
-        {
-          "question": "State any six limitations of financial analysis / any six interested users in financial analysis. (Pure theory staple — asked 2021 Q14a, 2023 Q16, 2022 Q11, 2024 Q15.)",
-          "answer": "Limitations: historical data; window dressing; differences in accounting policies; inflation ignored; qualitative factors ignored; estimates & judgments; no standard criteria; time/cost. (Any six explained, 2023-Q16 style.)",
-          "rationale": "Theory on analysis appears in 4 of 5 papers, usually as a 3/6-mark question — guaranteed recurring staple.",
+          "question": "State any four limitations of Financial Statement Analysis.",
+          "answer": "Any four limitations of Financial Statement Analysis:\n1. **Ignores Price-Level Changes:** Financial statements record historical costs, so inflation distorts comparisons across years.\n2. **Ignores Qualitative Aspects:** Non-monetary factors such as management competence, employee morale, and brand reputation are excluded.\n3. **Window Dressing:** Figures may be manipulated (e.g., postponing purchases or overvaluing stock) to present a falsely rosy picture.\n4. **Not Free from Personal Bias:** Accounting choices (depreciation methods, inventory valuation) affect comparability and conclusions.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Frequently tested limitation question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch3-1",
-          "question": "From the following Balance Sheet and additional information, prepare a Cash Flow Statement using the indirect method:\nBalance Sheet shows Cash 5,000, Bank 50,000, etc. Additional info: Depreciation 10,000, Plant sold 20,000 (book value 15,000), dividend paid 5,000, tax paid 3,000.",
-          "answer": "Cash Flow Statement (Indirect Method):\n\nNet Profit after tax: (Profit b/d + adjustments)\nAdd: Depreciation 10,000 Loss on sale of plant 5,000 Operating profit before working capital changes\nChanges in working capital: (list current assets/liabilities changes)\nNet cash from operating activities\nCash from investing activities: Plant sale proceeds 20,000 − book value 15,000 = profit 5,000\nCash from financing activities: Dividend paid (5,000) Tax paid (3,000)\nNet increase in cash = ... ✓",
-          "marks": 8,
-          "type": "LA-II",
-          "rationale": "CFS preparation appears every single year (2021 Q16, 2022 Q23/24, 2023 Q23/24, 2024 Q25, 2025 Q25). The single most recurring question in Accountancy.",
+          "question": "Distinguish between Horizontal Analysis and Vertical Analysis of Financial Statements.",
+          "answer": "| Basis | Horizontal Analysis | Vertical Analysis |\n|---|---|---|\n| 1. Nature | Dynamic analysis comparing financial data of two or more years side by side. | Static analysis comparing items within a single year's statement against a common base. |\n| 2. Tool Used | Comparative Balance Sheet and Comparative Statement of P&L. | Common-Size Balance Sheet and Common-Size Statement of P&L. |\n| 3. Purpose | Shows trend, absolute change, and percentage change over time. | Shows relative proportion (structure) of each item (e.g., % of Total Assets or Revenue). |",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Directly tests conceptual link between Comparative & Common-Size tools.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch3-2",
-          "question": "X and Y are partners sharing profits in ratio 3:2. On 1st April 2022, the firm's goodwill is valued at 2,00,000. Z is admitted for 1/5th share, bringing 40,000 as goodwill premium. Pass the necessary journal entries for Z's admission and prepare the Revaluation Account and Partners' Capital Accounts.",
-          "answer": "Working: New ratio: Remaining 4/5 shared by X and Y in old ratio 3:2 → X = 4/5 × 3/5 = 12/25, Y = 4/5 × 2/5 = 8/25, Z = 5/25. Sacrificing ratio: X = 3/5 − 12/25 = 3/25, Y = 2/5 − 8/25 = 2/25 (3:2).\n\nGoodwill premium: Z brings 40,000 for 1/5 share → firm's goodwill = 40,000 × 5 = 2,00,000. Premium distributed to X (3/5 × 40,000 = 24,000) and Y (2/5 × 40,000 = 16,000) in sacrificing ratio 3:2.\n\nJournal Entries:\n1. Bank A/c Dr. 1,60,000 To Z's Capital A/c 40,000 (Z's capital contribution)\n   X's Capital A/c Dr. 24,000 To Z's Capital A/c 24,000 (Goodwill premium to X)\n   Y's Capital A/c Dr. 16,000 To Z's Capital A/c 16,000 (Goodwill premium to Y)\n\n2. Revaluation A/c (as per asset revaluations)\n\n3. Goodwill A/c Dr. 2,00,000 To Partner's Capital A/c (written off in old ratio 3:2:0)\n\nBalance Sheet of new firm X, Y, Z shows capitals and goodwill treatment.",
-          "marks": 8,
-          "type": "LA-II",
-          "rationale": "Admission of partner is a recurring 8-10 mark staple (2021 Q15a, 2022 Q19, 2024 Q24a). Tests goodwill treatment, capital revaluation, and new ratio computation.",
+          "question": "Name any four interested users of Financial Statement Analysis and state what each user primarily wants to know.",
+          "answer": "1. **Shareholders / Investors:** Want to know profitability, dividend potential, and safety of investment.\n2. **Creditors / Suppliers:** Want to assess short-term liquidity and ability to pay dues on time.\n3. **Banks / Lenders:** Want to evaluate long-term solvency and interest coverage capacity.\n4. **Management:** Wants to monitor operational efficiency, control costs, and plan future strategy.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Syllabus staple on parties interested in financial analysis.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Write the formulas and ideal norms for Current Ratio and Quick Ratio. Why are Inventory and Prepaid Expenses excluded from Quick Assets?",
+          "answer": "- **Current Ratio** = Current Assets ÷ Current Liabilities. **Ideal norm:** `2 : 1`.\n- **Quick (Acid-Test) Ratio** = Quick Assets ÷ Current Liabilities. **Ideal norm:** `1 : 1`.\n  *(where Quick Assets = Current Assets − Inventory − Prepaid Expenses)*\n\n**Reason for exclusion:** Inventory takes time to sell and convert into cash (and may carry realisation risk), while Prepaid Expenses represent future services/benefits already paid for and cannot be converted into cash to settle immediate liabilities.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Current & Quick ratios appeared in 2021, 2023, 2024, and 2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Revenue from Operations is ₹8,00,000, Cost of Revenue from Operations is ₹5,20,000, and Operating Expenses are ₹1,20,000. Calculate (i) Operating Ratio and (ii) Operating Profit Ratio.",
+          "answer": "(i) **Operating Ratio** = (Cost of Revenue from Operations + Operating Expenses) ÷ Revenue from Operations × 100\n= (₹5,20,000 + ₹1,20,000) ÷ ₹8,00,000 × 100 = ₹6,40,000 ÷ ₹8,00,000 × 100 = **80%**.\n\n(ii) **Operating Profit Ratio** = 100% − Operating Ratio = 100% − 80% = **20%**.\n*(Check: Operating Profit = Gross Profit ₹2,80,000 − Operating Exp. ₹1,20,000 = ₹1,60,000; ₹1,60,000 ÷ ₹8,00,000 × 100 = 20%.)*",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit III slot: SA-I (2m). Directly tests syllabus relationship between Operating Ratio & Operating Profit Ratio.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following information, prepare a Comparative Statement of Profit & Loss for the years ended 31st March 2025 and 31st March 2026:\n\n| Particulars | 2024–25 (₹) | 2025–26 (₹) |\n|---|---:|---:|\n| Revenue from Operations | 10,00,000 | 12,50,000 |\n| Other Income | 1,00,000 | 1,50,000 |\n| Expenses | 7,00,000 | 8,40,000 |\n| Rate of Income Tax | 30% | 30% |",
+          "answer": "**Comparative Statement of Profit & Loss** for the years ended 31st March 2025 and 2026\n\n| Particulars | 2024–25 (₹) | 2025–26 (₹) | Absolute Change (₹) | % Change |\n|---|---:|---:|---:|---:|\n| I. Revenue from Operations | 10,00,000 | 12,50,000 | +2,50,000 | +25.00% |\n| II. Other Income | 1,00,000 | 1,50,000 | +50,000 | +50.00% |\n| **III. Total Revenue (I + II)** | **11,00,000** | **14,00,000** | **+3,00,000** | **+27.27%** |\n| IV. Less: Expenses | 7,00,000 | 8,40,000 | +1,40,000 | +20.00% |\n| **V. Profit before Tax (III − IV)** | **4,00,000** | **5,60,000** | **+1,60,000** | **+40.00%** |\n| VI. Less: Income Tax (30%) | 1,20,000 | 1,68,000 | +48,000 | +40.00% |\n| **VII. Profit after Tax (V − VI)** | **2,80,000** | **3,92,000** | **+1,12,000** | **+40.00%** |\n\n*Formula:* % Change = (Absolute Change ÷ Previous Year Figure) × 100.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit III slot: LA-I (6m, internal choice). Comparative Statement repeated in 2022, 2023, and 2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Prepare a Common-Size Balance Sheet from the following data as at 31st March 2025 and 31st March 2026:\n\n| Particulars | 31.03.2025 (₹) | 31.03.2026 (₹) |\n|---|---:|---:|\n| Share Capital | 4,00,000 | 5,00,000 |\n| Reserves & Surplus | 1,00,000 | 1,25,000 |\n| Long-Term Borrowings | 3,00,000 | 3,75,000 |\n| Current Liabilities | 2,00,000 | 2,50,000 |\n| **Total Equity & Liabilities** | **10,00,000** | **12,50,000** |\n| Fixed Assets (PPE) | 6,00,000 | 7,50,000 |\n| Inventories | 2,50,000 | 3,00,000 |\n| Cash & Bank | 1,50,000 | 2,00,000 |\n| **Total Assets** | **10,00,000** | **12,50,000** |",
+          "answer": "**Common-Size Balance Sheet** as at 31st March 2025 and 31st March 2026\n\n| Particulars | 2025 (₹) | 2025 (% of Total) | 2026 (₹) | 2026 (% of Total) |\n|---|---:|---:|---:|---:|\n| **I. Equity & Liabilities** | | | | |\n| Share Capital | 4,00,000 | 40.00% | 5,00,000 | 40.00% |\n| Reserves & Surplus | 1,00,000 | 10.00% | 1,25,000 | 10.00% |\n| Long-Term Borrowings | 3,00,000 | 30.00% | 3,75,000 | 30.00% |\n| Current Liabilities | 2,00,000 | 20.00% | 2,50,000 | 20.00% |\n| **Total** | **10,00,000** | **100.00%** | **12,50,000** | **100.00%** |\n| **II. Assets** | | | | |\n| Fixed Assets (PPE) | 6,00,000 | 60.00% | 7,50,000 | 60.00% |\n| Inventories | 2,50,000 | 25.00% | 3,00,000 | 24.00% |\n| Cash & Bank | 1,50,000 | 15.00% | 2,00,000 | 16.00% |\n| **Total** | **10,00,000** | **100.00%** | **12,50,000** | **100.00%** |",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit III slot: LA-I (6m, internal choice). Common-size statements repeated in 2021 & 2024.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following financial data of Sunrise Ltd., calculate:\n(i) Current Ratio, (ii) Quick Ratio, (iii) Debt-Equity Ratio, (iv) Inventory Turnover Ratio, (v) Trade Receivables Turnover Ratio, and (vi) Return on Investment (ROI).\n\nData: Credit Revenue from Operations ₹12,00,000; Cost of Revenue from Operations ₹9,00,000; Net Profit after Tax ₹1,20,000; Tax ₹30,000; Interest on Long-Term Debt ₹30,000; Current Assets ₹4,00,000 (including Closing Inventory ₹1,20,000 and Prepaid Expenses ₹20,000); Current Liabilities ₹2,00,000; Average Inventory ₹1,50,000; Average Trade Receivables ₹2,00,000; Shareholders' Funds ₹6,00,000; Long-Term Debt ₹3,00,000.",
+          "answer": "**1. Current Ratio** = Current Assets ÷ Current Liabilities = ₹4,00,000 ÷ ₹2,00,000 = **2 : 1**\n\n**2. Quick Ratio** = Quick Assets ÷ Current Liabilities\nQuick Assets = ₹4,00,000 − ₹1,20,000 − ₹20,000 = ₹2,60,000\nQuick Ratio = ₹2,60,000 ÷ ₹2,00,000 = **1.3 : 1**\n\n**3. Debt-Equity Ratio** = Long-Term Debt ÷ Shareholders' Funds = ₹3,00,000 ÷ ₹6,00,000 = **0.5 : 1**\n\n**4. Inventory Turnover Ratio** = Cost of Revenue from Operations ÷ Average Inventory = ₹9,00,000 ÷ ₹1,50,000 = **6 times**\n\n**5. Trade Receivables Turnover Ratio** = Credit Revenue from Operations ÷ Average Trade Receivables = ₹12,00,000 ÷ ₹2,00,000 = **6 times**\n\n**6. Return on Investment (ROI)** = (PBIT ÷ Capital Employed) × 100\n- PBIT = Net Profit after Tax + Tax + Interest = ₹1,20,000 + ₹30,000 + ₹30,000 = ₹1,80,000\n- Capital Employed = Shareholders' Funds + Long-Term Debt = ₹6,00,000 + ₹3,00,000 = ₹9,00,000\n- ROI = (₹1,80,000 ÷ ₹9,00,000) × 100 = **20%**\n\n*(Bonus checks: Gross Profit Ratio = 3,00,000 ÷ 12,00,000 × 100 = **25%**; Net Profit Ratio = 1,20,000 ÷ 12,00,000 × 100 = **10%**.)*",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit III slot: LA-I (6m, internal choice). Covers Liquidity, Solvency, Activity, and Profitability ratios in one complete problem.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -2665,36 +2830,74 @@
       ],
       "expected": [
         {
-          "question": "Prepare a Cash Flow Statement from the following (composed practice question in the exact NBSE format): Balance Sheets as at 31.3.2023 & 31.3.2022 — Share Capital 2,50,000/2,00,000; Reserves & Surplus 1,10,000/80,000; 10% Debentures 1,00,000/1,50,000; Trade Payables 55,000/40,000; Total 5,15,000/4,70,000. Assets — Tangible Fixed Assets 3,30,000/3,00,000; Inventories 70,000/60,000; Trade Receivables 65,000/80,000; Cash 50,000/30,000; Total 5,15,000/4,70,000. Additional: depreciation 20,000; dividend paid 20,000; a machine with book value 40,000 was sold for 35,000. (The annual 8-mark CFS staple — appeared in all 5 papers, usually with 2 alternatives.)",
-          "answer": "NP before dividend = change in R&S (30,000) + dividend paid (20,000) = 50,000. A. Operating: 50,000 + 20,000 (depreciation) + 5,000 (loss on sale: 40,000 − 35,000) − 10,000 (increase in inventories) + 15,000 (decrease in receivables) + 15,000 (increase in payables) = 95,000. B. Investing: purchases of TFA = 3,30,000 − 3,00,000 + 20,000 + 40,000 = 90,000 (out); sale proceeds 35,000 (in) → (55,000). C. Financing: share issue +50,000; debenture redemption (50,000); dividend paid (20,000) → (20,000). Net increase in cash = 95,000 − 55,000 − 20,000 = 20,000 = 50,000 − 30,000 ✓ (reconciles exactly).",
-          "rationale": "CFS is guaranteed: 10 marks, 2–3 questions every year with internal choice (2021 Q16, 2022 Q23-24, 2023 Q23-24, 2024 Q25, 2025 Q25). This composed set is fully verified.",
+          "question": "As per AS-3 (Revised), which of the following is NOT treated as a 'Cash Equivalent'?\n(a) Treasury bills maturing in 2 months\n(b) Commercial paper maturing in 45 days\n(c) Equity shares of a listed company held as long-term investment\n(d) Cash in hand and demand deposits with bank",
+          "answer": "(c) Equity shares of a listed company held as long-term investment.\n\nExplanation: Cash equivalents under AS-3 (Revised) are short-term, highly liquid investments readily convertible into known amounts of cash with insignificant risk of value change (maturity ≤ 3 months from acquisition). Equity shares are excluded because their value fluctuates significantly and they have no fixed maturity date.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit IV slot: MCQ (1m). AS-3 Cash Equivalents definition is a direct syllabus MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Classify into operating/investing/financing and state inflow/outflow/no-flow: (i) purchase of inventory for credit (ii) sale of furniture at profit (iii) final dividend paid (iv) depreciation charged (v) issue of debentures for cash (vi) repayment of bank loan. (MCQ/2-mark classification staple — NBSE 2024 Q17.)",
-          "answer": "(i) No cash flow (credit purchase); (ii) Investing inflow; (iii) Financing outflow; (iv) Non-cash (add-back); (v) Financing inflow; (vi) Financing outflow.",
-          "rationale": "Classification questions appeared as 2-markers in 2024 and as MCQs in 2025 (Q9, Q10); guaranteed recurring.",
+          "question": "Which of the following transactions results in **NO flow of cash**?\n(a) Issue of equity shares for cash\n(b) Issue of fully paid bonus shares\n(c) Purchase of machinery for cash\n(d) Payment of interim dividend",
+          "answer": "(b) Issue of fully paid bonus shares.\n\nExplanation: Bonus shares are issued by capitalising reserves (Dr. Reserves/Securities Premium, Cr. Share Capital). Since neither Cash nor Cash Equivalents are affected, it results in no cash flow. The other three are financing/investing cash flows.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit IV slot: MCQ (1m). Repeated classification MCQ (2022, 2024, 2025).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch4-1",
-          "question": "From the following data, prepare a Cash Flow Statement under the direct method:\nSales 5,00,000; Opening Stock 1,00,000; Closing Stock 1,50,000; Purchases 2,00,000; wages 50,000; rent 20,000; debtors 30,000; creditors 15,000; cash 10,000.",
-          "answer": "Cash Flow Statement (Direct Method):\n\nCash receipts from customers: Sales − Opening Debtors + Closing Debtors = ...\nCash paid to suppliers: Purchases + Opening Creditors − Closing Creditors = ...\nCash paid to employees: Wages = ...\nCash paid for rent = ...\nNet cash flow from operating activities = Cash receipts − Cash payments\nCash at beginning + Net cash flow = Cash at end ✓",
-          "marks": 6,
-          "type": "SA-II",
-          "rationale": "CFS direct method is asked annually (varies by paper pattern). Tests understanding of cash flow from operations without adjustment entries.",
-          "confidence": "medium",
+          "question": "While calculating Cash Flow from Operating Activities by the indirect method, which of the following is **DEDUCTED** from Operating Profit / Net Profit before Tax?\n(a) Depreciation on Plant & Machinery\n(b) Loss on sale of Furniture\n(c) Profit on sale of Fixed Asset\n(d) Goodwill amortised",
+          "answer": "(c) Profit on sale of Fixed Asset.\n\nExplanation: Profit on sale of a fixed asset is a non-operating gain belonging to Investing Activities, so it is deducted from Net Profit before Tax while computing Operating Cash Flow. Depreciation, loss on sale of asset, and goodwill amortised are non-cash/non-operating charges added back.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit IV slot: MCQ (1m). Tests core indirect-method adjustment sign rule.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "acc-exp-ch4-2",
-          "question": "X, Y and Z firm dissolves. Realisation shows: Cash 1,00,000; Sundry Creditors 20,000; Capitals X 50,000, Y 40,000, Z 30,000. Assets: Building 1,00,000 (sold 1,50,000); Plant 50,000 (sold 40,000); Stock 30,000 (sold 35,000); Debtors 40,000 (realised 35,000). Expenses 2,000. Prepare Realisation Account, Cash Account and Partners' Capital Accounts.",
-          "answer": "Realisation Account Dr.: To Building 1,00,000 To Plant 50,000 To Stock 30,000 To Debtors 40,000 To Realisation Expenses 2,000 Total 2,22,000\nCr.: By Bank — Building 1,50,000 By Bank — Plant 40,000 By Bank — Stock 35,000 By Bank — Debtors 35,000 Total 2,60,000\nProfit on Realisation = 2,60,000 − 2,22,000 = 38,000 → Partners' Capital in old ratio\nCash Account: Balance b/d 1,00,000 + Realisations 2,60,000 − Payments 2,35,000 = Final payments to partners\nPartner's Capital Accounts show final balances and payments.",
+          "question": "In the Cash Flow Statement of a non-financial manufacturing company, dividend paid to equity shareholders is classified under:\n(a) Operating Activities\n(b) Investing Activities\n(c) Financing Activities\n(d) Cash and Cash Equivalents",
+          "answer": "(c) Financing Activities.\n\nExplanation: As per AS-3 (Revised), dividend paid is always a cash outflow from Financing Activities for all enterprises (financial or non-financial), since it represents a return to providers of share capital.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit IV slot: MCQ (1m). Core AS-3 classification rule.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Classify the following transactions into Operating, Investing, Financing Activities, or No Cash Flow (for a non-financial enterprise):\n(i) Cash received from trade receivables\n(ii) Purchase of a building for cash\n(iii) Repayment of long-term bank loan\n(iv) Depreciation charged on machinery",
+          "answer": "(i) **Cash received from trade receivables** → Operating Activity (Cash Inflow).\n(ii) **Purchase of a building for cash** → Investing Activity (Cash Outflow).\n(iii) **Repayment of long-term bank loan** → Financing Activity (Cash Outflow).\n(iv) **Depreciation charged on machinery** → No Cash Flow (non-cash expense; added back under Operating Activities in Indirect Method).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Consolidates AS-3 classification skill (2026 SA-I slot; directly feeds 2027 Unit IV MCQs & LA-II adjustments).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following Balance Sheets of Kaveri Ltd. and additional information, prepare a **Cash Flow Statement** (Indirect Method) as per AS-3 (Revised) for the year ended 31st March 2026:\n\n| Particulars | 31.03.2025 (₹) | 31.03.2026 (₹) |\n|---|---:|---:|\n| **Equity & Liabilities** | | |\n| Share Capital | 5,00,000 | 6,00,000 |\n| Reserves & Surplus (Surplus in P&L) | 1,20,000 | 2,10,000 |\n| 10% Debentures | 2,00,000 | 1,50,000 |\n| Trade Payables | 80,000 | 95,000 |\n| Provision for Tax | 40,000 | 55,000 |\n| **Total** | **9,40,000** | **11,10,000** |\n| **Assets** | | |\n| Machinery (at Cost) | 6,00,000 | 7,80,000 |\n| Less: Accumulated Depreciation | (1,00,000) | (1,40,000) |\n| Goodwill | 60,000 | 40,000 |\n| Inventories | 1,40,000 | 1,65,000 |\n| Trade Receivables | 1,60,000 | 1,45,000 |\n| Cash & Cash Equivalents | 80,000 | 1,20,000 |\n| **Total** | **9,40,000** | **11,10,000** |\n\n**Additional Information:**\n1. A machine costing ₹80,000 (accumulated depreciation ₹30,000) was sold for ₹40,000.\n2. Income tax paid during the year amounted to ₹35,000.\n3. Proposed dividend for 2024–25 amounting to ₹50,000 was approved and paid during 2025–26.\n4. 10% Debentures of ₹50,000 were redeemed on 31st March 2026 (interest paid for the full year on ₹2,00,000).",
+          "answer": "**Cash Flow Statement of Kaveri Ltd.** for the year ended 31st March 2026 (AS-3 Indirect Method)\n\n| Particulars | Amount (₹) | Amount (₹) |\n|---|---:|---:|\n| **A. Cash Flow from Operating Activities** | | |\n| Net Profit before Tax *(WN 1)* | | 1,90,000 |\n| *Add: Non-cash & Non-operating items:* | | |\n| — Depreciation on Machinery *(WN 2)* | 70,000 | |\n| — Loss on Sale of Machinery *(WN 2)* | 10,000 | |\n| — Goodwill Amortised (60,000 − 40,000) | 20,000 | |\n| — Interest on Debentures (10% of 2,00,000) | 20,000 | 1,20,000 |\n| **Operating Profit before Working Capital Changes** | | **3,10,000** |\n| *Add:* Increase in Trade Payables | 15,000 | |\n| *Add:* Decrease in Trade Receivables | 15,000 | |\n| *Less:* Increase in Inventories | (25,000) | 5,000 |\n| Cash Generated from Operations | | 3,15,000 |\n| *Less:* Income Tax Paid | | (35,000) |\n| **Net Cash from Operating Activities (A)** | | **2,80,000** |\n| | | |\n| **B. Cash Flow from Investing Activities** | | |\n| Proceeds from Sale of Machinery | 40,000 | |\n| Purchase of Machinery *(WN 2)* | (2,60,000) | |\n| **Net Cash Used in Investing Activities (B)** | | **(2,20,000)** |\n| | | |\n| **C. Cash Flow from Financing Activities** | | |\n| Issue of Share Capital | 1,00,000 | |\n| Redemption of 10% Debentures | (50,000) | |\n| Proposed Dividend Paid (2024–25) | (50,000) | |\n| Interest Paid on Debentures | (20,000) | |\n| **Net Cash Used in Financing Activities (C)** | | **(20,000)** |\n| | | |\n| **Net Increase in Cash & Cash Equivalents (A + B + C)** | | **40,000** |\n| *Add:* Opening Cash & Cash Equivalents (31.03.2025) | | 80,000 |\n| **Closing Cash & Cash Equivalents (31.03.2026)** | | **1,20,000** |\n\n**Working Notes:**\n1. **NPBT:** Change in Surplus (2,10,000 − 1,20,000) = 90,000 + Proposed Dividend Paid 50,000 + Provision for Tax Made 50,000 *(55,000 + 35,000 − 40,000)* = **₹1,90,000**.\n2. **Machinery & Accumulated Depreciation:** Book value sold = 80,000 − 30,000 = ₹50,000; Loss = 50,000 − 40,000 = **₹10,000**. Depreciation charged = 1,40,000 + 30,000 − 1,00,000 = **₹70,000**. Machinery purchased = 7,80,000 + 80,000 − 6,00,000 = **₹2,60,000**.",
           "marks": 8,
           "type": "LA-II",
-          "rationale": "Firm dissolution/realisation appears every year (2021 Q15b, 2023 Q20, 2025 Q24b). Tests realisation concept, asset disposal, and partner settlement.",
+          "rationale": "Blueprint 2027 Unit IV slot: LA-II (8m, internal choice). Classic full Indirect Method CFS with Machine, Accum. Dep., Tax Provision & Proposed Dividend.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following Balance Sheets of Everest Ltd. and additional information, prepare a **Cash Flow Statement** (Indirect Method) as per AS-3 (Revised) for the year ended 31st March 2026:\n\n| Particulars | 31.03.2025 (₹) | 31.03.2026 (₹) |\n|---|---:|---:|\n| **Equity & Liabilities** | | |\n| Equity Share Capital | 4,00,000 | 5,00,000 |\n| Securities Premium | 20,000 | 45,000 |\n| Surplus in P&L | 80,000 | 1,50,000 |\n| Long-Term Loan | 1,50,000 | 1,00,000 |\n| Trade Payables | 50,000 | 75,000 |\n| **Total** | **7,00,000** | **8,70,000** |\n| **Assets** | | |\n| Fixed Assets (Net) | 4,00,000 | 4,80,000 |\n| Non-Current Investments | 1,00,000 | 1,40,000 |\n| Inventories | 90,000 | 1,10,000 |\n| Trade Receivables | 60,000 | 55,000 |\n| Cash & Bank | 50,000 | 85,000 |\n| **Total** | **7,00,000** | **8,70,000** |\n\n**Additional Information:**\n1. Depreciation charged on Fixed Assets during the year was ₹50,000 (no fixed asset was sold).\n2. Dividend received on Non-Current Investments during the year was ₹10,000.\n3. Interim dividend paid during the year was ₹30,000 and income tax paid was ₹25,000.",
+          "answer": "**Cash Flow Statement of Everest Ltd.** for the year ended 31st March 2026 (AS-3 Indirect Method)\n\n| Particulars | Amount (₹) | Amount (₹) |\n|---|---:|---:|\n| **A. Cash Flow from Operating Activities** | | |\n| Net Profit before Tax *(70,000 + 30,000 + 25,000)* | | 1,25,000 |\n| *Add:* Depreciation on Fixed Assets | 50,000 | |\n| *Less:* Dividend Received on Investments | (10,000) | 40,000 |\n| **Operating Profit before Working Capital Changes** | | **1,65,000** |\n| *Add:* Increase in Trade Payables | 25,000 | |\n| *Add:* Decrease in Trade Receivables | 5,000 | |\n| *Less:* Increase in Inventories | (20,000) | 10,000 |\n| Cash Generated from Operations | | 1,75,000 |\n| *Less:* Income Tax Paid | | (25,000) |\n| **Net Cash from Operating Activities (A)** | | **1,50,000** |\n| | | |\n| **B. Cash Flow from Investing Activities** | | |\n| Purchase of Fixed Assets *(4,80,000 + 50,000 − 4,00,000)* | (1,30,000) | |\n| Purchase of Non-Current Investments | (40,000) | |\n| Dividend Received on Investments | 10,000 | |\n| **Net Cash Used in Investing Activities (B)** | | **(1,60,000)** |\n| | | |\n| **C. Cash Flow from Financing Activities** | | |\n| Issue of Equity Shares at Premium (1,00,000 + 25,000) | 1,25,000 | |\n| Repayment of Long-Term Loan | (50,000) | |\n| Interim Dividend Paid | (30,000) | |\n| **Net Cash from Financing Activities (C)** | | **45,000** |\n| | | |\n| **Net Increase in Cash & Cash Equivalents (A + B + C)** | | **35,000** |\n| *Add:* Opening Cash & Bank (31.03.2025) | | 50,000 |\n| **Closing Cash & Bank (31.03.2026)** | | **85,000** |",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit IV slot: LA-II (8m, internal choice). High-yield variation covering Equity issue at premium, Investment dividend & Interim dividend.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following Balance Sheets of Hornbill Traders Ltd., prepare a **Cash Flow Statement** (Indirect Method) as per AS-3 (Revised) for the year ended 31st March 2026:\n\n| Particulars | 31.03.2025 (₹) | 31.03.2026 (₹) |\n|---|---:|---:|\n| **Equity & Liabilities** | | |\n| Share Capital | 3,00,000 | 3,50,000 |\n| General Reserve | 50,000 | 80,000 |\n| Surplus in P&L | 40,000 | 90,000 |\n| Bank Overdraft | 30,000 | 10,000 |\n| Trade Payables | 60,000 | 45,000 |\n| **Total** | **4,80,000** | **5,75,000** |\n| **Assets** | | |\n| Plant & Machinery (Net) | 2,50,000 | 3,10,000 |\n| Patents | 40,000 | 30,000 |\n| Inventories | 80,000 | 70,000 |\n| Trade Receivables | 70,000 | 95,000 |\n| Cash at Bank | 30,000 | 45,000 |\n| Marketable Securities (maturity 2 months) | 10,000 | 25,000 |\n| **Total** | **4,80,000** | **5,75,000** |\n\n**Additional Information:**\n1. Plant & Machinery with a book value of ₹40,000 was sold for ₹52,000.\n2. Depreciation charged on Plant & Machinery during the year was ₹30,000.\n3. Treat Bank Overdraft as a Financing Activity (short-term borrowing) and Marketable Securities as Cash Equivalents.",
+          "answer": "**Cash Flow Statement of Hornbill Traders Ltd.** for the year ended 31st March 2026 (AS-3 Indirect Method)\n\n| Particulars | Amount (₹) | Amount (₹) |\n|---|---:|---:|\n| **A. Cash Flow from Operating Activities** | | |\n| Net Profit before Tax *(50,000 + GR transfer 30,000)* | | 80,000 |\n| *Add:* Depreciation on Plant & Machinery | 30,000 | |\n| *Add:* Patents Amortised | 10,000 | |\n| *Less:* Profit on Sale of Plant & Machinery *(52,000 − 40,000)* | (12,000) | 28,000 |\n| **Operating Profit before Working Capital Changes** | | **1,08,000** |\n| *Add:* Decrease in Inventories | 10,000 | |\n| *Less:* Decrease in Trade Payables | (15,000) | |\n| *Less:* Increase in Trade Receivables | (25,000) | (30,000) |\n| **Net Cash from Operating Activities (A)** | | **78,000** |\n| | | |\n| **B. Cash Flow from Investing Activities** | | |\n| Proceeds from Sale of Plant & Machinery | 52,000 | |\n| Purchase of Plant & Machinery *(3,10,000 + 40,000 + 30,000 − 2,50,000)* | (1,30,000) | |\n| **Net Cash Used in Investing Activities (B)** | | **(78,000)** |\n| | | |\n| **C. Cash Flow from Financing Activities** | | |\n| Issue of Share Capital | 50,000 | |\n| Decrease in Bank Overdraft | (20,000) | |\n| **Net Cash from Financing Activities (C)** | | **30,000** |\n| | | |\n| **Net Increase in Cash & Cash Equivalents (A + B + C)** | | **30,000** |\n| *Add:* Opening Cash & Cash Equivalents *(30,000 + 10,000)* | | 40,000 |\n| **Closing Cash & Cash Equivalents *(45,000 + 25,000)*** | | **70,000** |",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit IV slot: LA-II (8m, internal choice). Tests General Reserve transfer, Patents amortisation, Profit on sale, Bank Overdraft & Marketable Securities as Cash Equivalents.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }

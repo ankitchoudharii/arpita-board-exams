@@ -5,8 +5,17 @@
 
 /* ================= Config ================= */
 
-const EXAM_DATE = new Date("2027-02-12T09:00:00+05:30");
-const EXAM_DATE_ESTIMATED = true;
+const EXAM_SCHEDULE = [
+  { id: "english", name: "English Core", date: "2027-02-10T09:00:00+05:30", end: "2027-02-10T12:00:00+05:30", day: "Wed", shortDate: "10 Feb", gap: "First exam" },
+  { id: "alternative-english", name: "Alternative English", date: "2027-02-12T09:00:00+05:30", end: "2027-02-12T12:00:00+05:30", day: "Fri", shortDate: "12 Feb", gap: "1d gap" },
+  { id: "accountancy", name: "Accountancy", date: "2027-02-15T09:00:00+05:30", end: "2027-02-15T12:00:00+05:30", day: "Mon", shortDate: "15 Feb", gap: "2d gap" },
+  { id: "entrepreneurship", name: "Entrepreneurship", date: "2027-02-17T09:00:00+05:30", end: "2027-02-17T12:00:00+05:30", day: "Wed", shortDate: "17 Feb", gap: "1d gap" },
+  { id: "business-studies", name: "Business Studies", date: "2027-02-19T09:00:00+05:30", end: "2027-02-19T12:00:00+05:30", day: "Fri", shortDate: "19 Feb", gap: "1d gap" },
+  { id: "economics", name: "Economics", date: "2027-02-22T09:00:00+05:30", end: "2027-02-22T12:00:00+05:30", day: "Mon", shortDate: "22 Feb", gap: "2d gap" },
+];
+
+const examBySubject = (id) => EXAM_SCHEDULE.find((e) => e.id === id) || null;
+const getNextExam = (now = Date.now()) => EXAM_SCHEDULE.find((e) => new Date(e.end).getTime() > now) || null;
 
 const SUBJECT_META = [
   { id: "accountancy", name: "Accountancy", icon: "📒", marks: "70 + 30 internal" },
@@ -329,24 +338,34 @@ function headerHTML(sub) {
 }
 
 function countdownHTML(streak = 0) {
-  const diff = EXAM_DATE - Date.now();
+  const now = Date.now();
+  const nextExam = getNextExam(now);
   const streakPill = streak > 0 ? `<span class="streak-pill">🔥 ${streak}-day streak</span>` : "";
-  if (diff <= 0) {
+  if (!nextExam) {
     return `<section class="countdown-card">
       <div class="cd-top">
         <div class="cd-label">NBSE HSSLC 2027</div>
         ${streakPill}
       </div>
-      <div class="cd-num" style="font-size:1.5rem">You've got this, Arpita! 🎓</div>
+      <div class="cd-num" style="font-size:1.5rem">All 6 exams done — proud of you, Arpita! 🎓</div>
     </section>`;
   }
+  const targetMs = new Date(nextExam.date).getTime();
+  const diff = Math.max(0, targetMs - now);
+  const inExam = diff === 0;
   const d = Math.floor(diff / 86400000);
   const h = Math.floor((diff % 86400000) / 3600000);
   const m = Math.floor((diff % 3600000) / 60000);
   const s = Math.floor((diff % 60000) / 1000);
+  const isFirst = nextExam.id === EXAM_SCHEDULE[0].id;
+  const label = inExam
+    ? `${nextExam.name} in progress · You've got this!`
+    : isFirst
+      ? `NBSE HSSLC 2027 begins in · ${nextExam.name}`
+      : `Next exam in · ${nextExam.name}`;
   return `<section class="countdown-card" aria-label="Exam countdown">
     <div class="cd-top">
-      <div class="cd-label">NBSE HSSLC 2027 begins in</div>
+      <div class="cd-label">${esc(label)}</div>
       ${streakPill}
     </div>
     <div class="cd-digits">
@@ -355,7 +374,38 @@ function countdownHTML(streak = 0) {
       <div class="cd-unit"><div class="cd-num" data-cd="m">${String(m).padStart(2, "0")}</div><div class="cd-cap">min</div></div>
       <div class="cd-unit"><div class="cd-num" data-cd="s">${String(s).padStart(2, "0")}</div><div class="cd-cap">sec</div></div>
     </div>
-    ${EXAM_DATE_ESTIMATED ? `<div class="cd-note">Expected start date · will update when NBSE announces</div>` : ""}
+    <div class="cd-note">Official NBSE Routine (Notif. 94/2026) · ${esc(nextExam.day)}, ${esc(nextExam.shortDate)} 2027 · 9 AM – 12 Noon</div>
+  </section>`;
+}
+
+function timetableHTML() {
+  const now = Date.now();
+  const nextExam = getNextExam(now);
+  const rows = EXAM_SCHEDULE.map((e) => {
+    const startMs = new Date(e.date).getTime();
+    const endMs = new Date(e.end).getTime();
+    const isDone = now >= endMs;
+    const isNext = nextExam && nextExam.id === e.id;
+    const daysLeft = Math.max(0, Math.ceil((startMs - now) / 86400000));
+    const statusText = isDone ? "Done ✓" : now >= startMs ? "Today!" : daysLeft === 1 ? "Tomorrow" : `${daysLeft}d left`;
+    return `<a class="tt-row${isNext ? " next" : ""}${isDone ? " done" : ""}" href="#/subject/${esc(e.id)}">
+      <div class="tt-date">
+        <span class="tt-day">${esc(e.day)}</span>
+        <strong>${esc(e.shortDate)}</strong>
+      </div>
+      <div class="tt-info">
+        <div class="tt-name">${esc(e.name)}</div>
+        <div class="tt-sub">9:00 AM – 12:00 Noon · <span class="tt-gap">${esc(e.gap)}</span></div>
+      </div>
+      <div class="tt-left">${esc(statusText)}</div>
+    </a>`;
+  }).join("");
+  return `<section class="card timetable-card" aria-label="Official NBSE 2027 Exam Timetable">
+    <div class="tt-head">
+      <h2>📅 Exam Timetable · Feb 2027</h2>
+      <span class="badge">Notif. 94/2026</span>
+    </div>
+    <div class="tt-list">${rows}</div>
   </section>`;
 }
 
@@ -366,21 +416,13 @@ function startCountdownTicker() {
     const hEl = $('[data-cd="h"]');
     const mEl = $('[data-cd="m"]');
     const sEl = $('[data-cd="s"]');
-    if (!dEl || !hEl || !mEl || !sEl) {
+    const nextExam = getNextExam(Date.now());
+    if (!dEl || !hEl || !mEl || !sEl || !nextExam) {
       clearInterval(window.__cdTimer);
       window.__cdTimer = null;
       return;
     }
-    const diff = EXAM_DATE - Date.now();
-    if (diff <= 0) {
-      clearInterval(window.__cdTimer);
-      window.__cdTimer = null;
-      dEl.textContent = "0";
-      hEl.textContent = "00";
-      mEl.textContent = "00";
-      sEl.textContent = "00";
-      return;
-    }
+    const diff = Math.max(0, new Date(nextExam.date).getTime() - Date.now());
     dEl.textContent = Math.floor(diff / 86400000);
     hEl.textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, "0");
     mEl.textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
@@ -454,6 +496,7 @@ async function viewHome() {
       }
     }
 
+    const examInfo = examBySubject(m.id);
     cards += `<a class="subject-card" data-subject="${esc(m.id)}" href="#/subject/${esc(m.id)}">
       <div class="sc-top">
         <div class="sc-icon" aria-hidden="true">${m.icon}</div>
@@ -463,6 +506,7 @@ async function viewHome() {
         </div>
       </div>
       <div class="sc-meta-pills">
+        ${examInfo ? `<span class="sc-pill">📅 ${esc(examInfo.shortDate)}</span>` : ""}
         <span class="sc-pill">📝 ${pyqCount} PYQs</span>
         <span class="sc-pill">🎯 ${mcqCount} MCQs</span>
       </div>
@@ -520,6 +564,8 @@ async function viewHome() {
       <div class="hm-tile"><div class="hm-num">${totalMcq}</div><div class="hm-lbl">MCQs</div></div>
     </div>
 
+    ${timetableHTML()}
+
     <div class="section-heading">
       <h2>Your Subjects</h2>
       <a class="muted-link" href="#/subjects">View all →</a>
@@ -564,6 +610,7 @@ async function viewSubjects() {
           <strong style="color:var(--subj-color);font-variant-numeric:tabular-nums">${pct}%</strong>
         </div>
         <div class="sc-meta-pills">
+          ${examBySubject(m.id) ? `<span class="sc-pill">📅 ${esc(examBySubject(m.id).day)}, ${esc(examBySubject(m.id).shortDate)} · ${esc(examBySubject(m.id).gap)}</span>` : ""}
           <span class="sc-pill">📝 ${pyqCount} PYQs</span>
           <span class="sc-pill">🔁 ${repCount} repeated</span>
           <span class="sc-pill">⭐ ${expCount} expected</span>
@@ -662,7 +709,7 @@ async function viewSubject(subjId) {
       <div class="breadcrumb"><a href="#/">Home</a> / <a href="#/subjects">Subjects</a> / <span>${esc(data.displayName || subjId)}</span></div>
       <div class="page-hero">
         <div class="page-title">${metaIcon} ${esc(data.displayName || subjId)}</div>
-        <div class="page-sub">${esc(data.medium || "English medium")} · ${esc(pattern.duration || "3 hours")}${theory ? ` · ${esc(theory)} marks` : ""}</div>
+        <div class="page-sub">${esc(data.medium || "English medium")} · ${esc(pattern.duration || "3 hours")}${theory ? ` · ${esc(theory)} marks` : ""}${examBySubject(subjId) ? ` · 📅 ${esc(examBySubject(subjId).day)}, ${esc(examBySubject(subjId).shortDate)} 2027 (9 AM–12 PM)` : ""}</div>
         <div class="sc-bar" style="margin-top:12px"><span style="width:${pct}%"></span></div>
         <div class="sc-foot" style="margin-top:6px">
           <span>${revisedCount}/${chapters.length} chapters revised</span>

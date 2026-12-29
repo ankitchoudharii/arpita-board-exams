@@ -1,6 +1,6 @@
 /* For Arpita ♥ — offline cache.
    Network-first so deploys update immediately, with clean offline fallback. */
-const CACHE = "arpita-hub-v6";
+const CACHE = "arpita-hub-v7";
 const SHELL = [
   "./",
   "./index.html",

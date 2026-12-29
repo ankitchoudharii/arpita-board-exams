@@ -305,7 +305,7 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "Unit I carries an 8-mark LA-II* internal choice in Blueprint 2027 (shifted from 6m in 2026).",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -314,7 +314,7 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "Frequently paired as an OR alternative in LA-I/LA-II (2023 Q15, 2024 Q21b).",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -323,7 +323,7 @@
           "marks": 4,
           "type": "SA-II",
           "rationale": "Market assessment was tested in 2025 Q18 (4m); trend spotting fits the 2027 4-mark slot cleanly.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -332,17 +332,52 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Matches NBSE's shift to applied/competency-based 2-mark questions (2024 Q11).",
-          "confidence": "Medium",
+          "confidence": "medium",
           "source": "composed-blueprint-based"
         },
         {
-          "id": "ent-exp-ch5-1",
           "question": "Explain the eight business opportunities available in food and other service areas in India, with special reference to Northeast India.",
           "answer": "Eight major business opportunities in food and service areas in India:\n1. Fast Food & QSR (Quick Service Restaurants): Growing urbanization and busy lifestyles boost demand for affordable, hygienic takeaway and delivery foods.\n2. Catering & Cloud Kitchens: Delivery-only kitchens and event catering offer low overhead and high scalability.\n3. Organic & Health Food Ventures: Rising health awareness drives demand for millet-based, organic, gluten-free, and plant-based foods.\n4. Agro-Processing & Packaged Foods: Pickles, jams, spices, snacks, and ready-to-eat foods add value to farm produce and reduce wastage.\n5. Bakery, Confectionery & Cafés: Specialty coffee shops, artisan bakeries, and dessert parlours thrive among youth and urban consumers.\n6. Tourism, Hospitality & Homestays: Eco-tourism, boutique hotels, and local homestays (especially in Nagaland and Northeast) offer strong potential.\n7. Education, Skill Training & EdTech: Coaching centres, vocational institutes, and digital learning services address huge youth demand.\n8. Healthcare, Wellness & Beauty Services: Diagnostic labs, fitness studios, salons, and elder-care services are expanding rapidly.",
           "marks": 8,
           "type": "LA-II",
-          "rationale": "Blueprint 2027 Unit V carries 6m LA-I* but OR alternative with LA-II (8m) is frequent. 2022 Q22 asked 8 opportunities in food/service area - this expands that with Northeast India focus. Matches NBSE's competency-based shift.",
+          "rationale": "Blueprint 2027 Unit I carries an 8m LA-II* internal choice; 2022 Q22 asked 8 opportunities in food/service areas — this expands it with Northeast India focus.",
           "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Riya opened a bamboo-craft and herbal-tea outlet after observing local artisans in her village. Which idea field does her business idea belong to? (a) Trading-related  (b) Natural resources  (c) Service-sector  (d) Market-driven",
+          "answer": "(b) Natural resources. Ideas derived from locally available raw materials like bamboo, herbs, timber, or minerals fall under the Natural Resources idea field.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit I includes 1 MCQ(1m); NBSE frequently tests applied idea-field identification (mirrors 2024 Q1).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which macro-environmental factor is reflected when the government introduces FSSAI food-safety standards and the Weights & Measures Act? (a) Social  (b) Technological  (c) Legal  (d) Ecological",
+          "answer": "(c) Legal. Statutory laws, product-safety norms, and regulatory acts like FSSAI and the Weights & Measures Act form part of the Legal/Political environment.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Covers the Unit I MCQ(1m) slot; reinforces 2025 Legal environment MCQ rotation.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Environment Scanning and Environment Analysis in two points.",
+          "answer": "1. Meaning: Environment Scanning is the continuous monitoring of internal and external surroundings to detect early signals of change. Environment Analysis is the systematic evaluation of that collected data to identify Strengths, Weaknesses, Opportunities, and Threats (SWOT).\n2. Sequence: Scanning comes first (information gathering); Analysis follows (interpreting impact for decision-making).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Adds conceptual depth for Unit I's 2-mark SA-I(2) slot alongside applied NE India examples.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four areas of innovation identified by Joseph Schumpeter with one example each.",
+          "answer": "1. New Product: Introducing a novel product or significantly improving quality (e.g., electric scooters replacing petrol scooters).\n2. New Production Method: Adopting a new process or automation (e.g., 3D printing or automated bottling).\n3. New Market: Opening a previously untapped market (e.g., selling Northeast organic spices globally via e-commerce).\n4. New Source of Raw Material / Supply: Finding alternative inputs (e.g., bamboo fibre or millet replacing conventional raw materials).",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit I has 1 SA-II(4m); Schumpeter's innovation areas appear repeatedly in NBSE (2021–2024) and rotate cleanly into 4m.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -969,7 +1004,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "Unit II carries a 6-mark LA-I* in Blueprint 2027; operational plan was last asked in 2023 Q17 (5m).",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -978,7 +1013,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "High-frequency form-of-ownership topic fitting the 2027 6m LA-I slot.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -987,7 +1022,7 @@
           "marks": 4,
           "type": "SA-II",
           "rationale": "Connects legal formalities (2023 Q16) to NBSE's applied competency style.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -996,7 +1031,52 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Core HR-plan concept tested in 2024 Q13 and prime for short-answer rotation.",
-          "confidence": "Medium",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Under which school of Hindu Law governing a Joint Hindu Family (HUF) business do only male members get a birthright in ancestral property, and in which school do both male and female heirs inherit? (a) Mitakshara; Dayabhaga  (b) Dayabhaga; Mitakshara  (c) Partnership Act; Companies Act  (d) Coparcenary; Sole Proprietorship",
+          "answer": "(a) Mitakshara (practised across most of India) grants birthright to coparceners in ancestral property; Dayabhaga (practised mainly in West Bengal and Assam) grants inheritance after the death of the father to both male and female heirs.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit II has 3 MCQ(1m); HUF schools and minor rights are high-frequency NBSE MCQs (2024 Q4).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which component of a business plan details the legal structure, ownership pattern, board members, and internal reporting hierarchy? (a) Marketing Plan  (b) Operational Plan  (c) Organisational Plan  (d) Financial Plan",
+          "answer": "(c) Organisational Plan. It specifies the form of business ownership, management structure, roles, responsibilities, and lines of authority.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Directly targets the Unit II 3-MCQ slot; mirrors 2024 business-plan identification MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which of the following is an indirect tax levied on the import and export of goods across India's borders? (a) Income Tax  (b) Custom Duty  (c) Corporate Tax  (d) Provident Fund",
+          "answer": "(b) Custom Duty. It is an indirect tax collected by the central government on goods imported into or exported out of India.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Covers Unit II's legal/tax registration MCQ slot (last tested in 2024).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State two essential conditions for the existence of a Joint Hindu Family (HUF) business.",
+          "answer": "1. Minimum Two Members: There must be at least two male/coparcener members in the family.\n2. Ancestral Property: There must exist ancestral property inherited by the members (created by Hindu Law, not by a contract).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "High-yield 2-mark SA-I rotation for Unit II (matches 2024 Q12 pattern).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Define a goal and explain the SMART criteria for setting effective business goals.",
+          "answer": "A goal is a specific, desired outcome an entrepreneur plans to achieve within a given time frame. SMART criteria:\n1. Specific — clearly defines what is to be achieved.\n2. Measurable — quantified so progress can be tracked (e.g., ₹5 lakh sales).\n3. Achievable — realistic given available resources.\n4. Relevant — aligned with the venture's overall mission.\n5. Time-bound — sets a clear deadline for completion.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit II has 1 SA-II(4m); goal setting & SMART goals were repeated in 2024–2025 and fit 4m directly.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1604,7 +1684,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "Unit III shifts to 6m LA-I* in Blueprint 2027 (from 8m in 2026); top-repeated Unit III question.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -1613,7 +1693,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "Tested as 8m in 2024 Q25a; condensed cleanly to 6m for 2027.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -1622,7 +1702,7 @@
           "marks": 4,
           "type": "SA-II",
           "rationale": "Not asked since 2021 Q19b — overdue for the 2027 4-mark slot.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -1631,7 +1711,52 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Aligns with the Unit III 2-mark SA-I slot (mirrors 2024 Q14).",
-          "confidence": "Medium",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which Intellectual Property Right (IPR) protects an original invention, technical process, or machine for a fixed term (usually 20 years)? (a) Copyright  (b) Trademark  (c) Patent  (d) Trade Secret",
+          "answer": "(c) Patent. Copyright covers literary/artistic works, Trademark covers brand names/logos, and Trade Secret covers confidential formulas (e.g., beverage recipes).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit III has 3 MCQ(1m); 2025 tested Copyright, making Patent/Trademark prime for 2027.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A bakery sells artisan cakes directly from its own website and store to final customers without any wholesaler or retailer. Which channel of distribution is this? (a) Zero-level (Direct)  (b) One-level  (c) Two-level  (d) Three-level",
+          "answer": "(a) Zero-level (Direct) channel. There are no intermediaries between the producer and the final consumer.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Covers Unit III's channel-identification MCQ slot (mirrors 2024 Lenskart competency MCQ).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "The short catchy phrase attached to a brand (such as 'Just Do It' or 'Amul — The Taste of India') is called a: (a) Trademark  (b) Brand Mark  (c) Tagline  (d) Patent",
+          "answer": "(c) Tagline. A tagline reinforces the brand's core promise and enhances recall alongside the brand name and logo.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Completes the 3 MCQ(1m) blueprint coverage for Unit III (branding/logo/tagline).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State two important functions of packaging in enterprise marketing.",
+          "answer": "1. Protection: Shields the product from breakage, moisture, spoilage, and tampering during transit and storage.\n2. Identification & Promotion: Displays brand details, instructions, and attractive design that draws customer attention on shelves.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Crisp 2-mark SA-I alternative for Unit III complementing brand-name advantages.",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four Public Relations (PR) tools used by entrepreneurs to build goodwill and brand trust.",
+          "answer": "1. Press Releases & Media Coverage: Sharing launch news, milestones, or awards with newspapers and digital media for credible third-party publicity.\n2. Events & Sponsorships: Hosting community workshops, exhibitions, or local sports/cultural events to boost visibility.\n3. Newsletters & Social Media Stories: Regular updates showcasing company values, customer stories, and product tips.\n4. Corporate Social Responsibility (CSR) Initiatives: Eco-friendly drives, charity tie-ups, or skill-training camps that create lasting goodwill.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 Unit III includes 1 SA-II(4m); 2025 asked vendor management, making PR tools a strong fresh 4m rotation.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2163,7 +2288,7 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Unit IV has 1 MCQ + 2 SA-I (5m total) in Blueprint 2027 — no long answers!",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -2172,7 +2297,7 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Previous papers asked franchisee merits/features; franchisor perspective is prime for 2027.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -2181,7 +2306,7 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "2025 Q16 asked 2 types of acquisition; reverse acquisition is a favourite short note.",
-          "confidence": "Medium",
+          "confidence": "medium",
           "source": "composed-blueprint-based"
         },
         {
@@ -2190,7 +2315,34 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Fits the 2-mark SA-I slot and pairs cleanly with 2024 Q15 & 2025 Q8.",
-          "confidence": "Medium",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Expanding a business by opening a new company-owned branch or launching a new product line using internal resources is known as: (a) External Expansion  (b) Internal Expansion  (c) Reverse Acquisition  (d) Franchising",
+          "answer": "(b) Internal Expansion (organic growth). Franchising, mergers, and acquisitions are forms of External Expansion.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit IV has 1 MCQ(1m) + 2 SA-I(2m) = 5m total; mirrors 2024 franchising expansion MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "In Michael Porter's Value Chain model, coordination and cooperation between different primary and support activities is called: (a) Synergy  (b) Linkage  (c) Integration  (d) Franchising",
+          "answer": "(b) Linkage. Effective linkages (e.g., between procurement, operations, and sales) reduce cost and improve customer value.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Covers Unit IV's 1 MCQ(1m) slot; reinforces 2025 value-chain linkage MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Backward Vertical Integration and Forward Vertical Integration with one example each.",
+          "answer": "1. Backward Integration: Acquiring a supplier of raw materials/inputs upstream (e.g., a chocolate manufacturer buying cocoa farms).\n2. Forward Integration: Acquiring a distributor or retail outlet downstream closer to customers (e.g., a garment mill opening its own branded retail stores).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Unit IV has two 2-mark SA-I slots in 2027; backward vs forward integration pairs cleanly with horizontal vs vertical integration.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2652,7 +2804,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "Blueprint 2027 gives Unit V 2 SA-I (2m) + 1 LA-I* (6m); numerical BEP/EOQ/ROI is overdue after 2 theory-heavy years.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -2661,7 +2813,7 @@
           "marks": 6,
           "type": "LA-I",
           "rationale": "Strong theory OR alternative for the 6m LA-I slot (last asked in 2023 Q27).",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -2670,7 +2822,7 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "2027 adds a second 2-mark SA-I to Unit V (dropping MCQs to 0).",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -2679,7 +2831,52 @@
           "marks": 2,
           "type": "SA-I",
           "rationale": "Compact, high-yield 2-mark comparison for Unit V.",
-          "confidence": "Medium",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A startup produces eco-friendly bags with Selling Price ₹200/unit, Variable Cost ₹140/unit, and Fixed Cost ₹2,40,000. Actual sales are 6,000 units. Calculate: (a) Contribution & Gross Margin %, (b) BEP in units and rupees, (c) Margin of Safety in units, rupees, and % of sales, and (d) Net Profit.",
+          "answer": "Contribution/unit = ₹200 − ₹140 = ₹60\n(a) Gross Margin % = (60 / 200) × 100 = 30%\n(b) BEP (Units) = Fixed Cost / Contribution = 2,40,000 / 60 = 4,000 units.\nBEP (₹) = 4,000 × ₹200 = ₹8,00,000.\n(c) Actual Sales = 6,000 × ₹200 = ₹12,00,000.\nMargin of Safety (Units) = 6,000 − 4,000 = 2,000 units.\nMargin of Safety (₹) = ₹12,00,000 − ₹8,00,000 = ₹4,00,000.\nMargin of Safety % = (4,00,000 / 12,00,000) × 100 = 33.33%.\n(d) Net Profit = MoS (Units) × Contribution/unit = 2,000 × ₹60 = ₹1,20,000 (Check: ₹12,00,000 − ₹8,40,000 − ₹2,40,000 = ₹1,20,000).",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 Unit V carries 1 LA-I*(6m); multi-part BEP + Margin of Safety + Gross Margin numerical is prime exam practice.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "From the following data of Zenith Foods Ltd., calculate (a) Shareholders' Equity, (b) Total Capital Employed, (c) Return on Investment (ROI), and (d) Return on Equity (ROE): Equity Share Capital ₹6,00,000; Reserves & Surplus ₹2,00,000; 10% Long-term Debt ₹4,00,000; Operating Profit (EBIT) ₹2,40,000; Income Tax Rate 25%.",
+          "answer": "(a) Shareholders' Equity = Equity Share Capital + Reserves & Surplus = ₹6,00,000 + ₹2,00,000 = ₹8,00,000.\n(b) Total Capital Employed = Shareholders' Equity + Long-term Debt = ₹8,00,000 + ₹4,00,000 = ₹12,00,000.\n(c) ROI = (EBIT / Capital Employed) × 100 = (2,40,000 / 12,00,000) × 100 = 20%.\n(d) Interest on Debt = 10% of ₹4,00,000 = ₹40,000.\nEBT = ₹2,40,000 − ₹40,000 = ₹2,00,000.\nTax @25% = ₹50,000; Net Profit After Tax (PAT) = ₹2,00,000 − ₹50,000 = ₹1,50,000.\nROE = (PAT / Shareholders' Equity) × 100 = (1,50,000 / 8,00,000) × 100 = 18.75%.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "ROI significance was asked in 2024 Q22 (6m) as theory; a complete ROI + ROE + Capital Employed numerical prepares the 2027 LA-I* slot.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Calculate Gross Working Capital and Net Working Capital from the following balances: Cash ₹60,000, Debtors ₹1,40,000, Stock ₹1,80,000, Prepaid Expenses ₹20,000, Creditors ₹1,10,000, Outstanding Expenses ₹40,000, Bank Overdraft ₹50,000.",
+          "answer": "Current Assets (Gross Working Capital) = ₹60,000 + ₹1,40,000 + ₹1,80,000 + ₹20,000 = ₹4,00,000.\nCurrent Liabilities = ₹1,10,000 + ₹40,000 + ₹50,000 = ₹2,00,000.\nNet Working Capital = Current Assets − Current Liabilities = ₹4,00,000 − ₹2,00,000 = ₹2,00,000.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 Unit V adds a 2nd SA-I(2m); Working Capital was repeated in 2021, 2022, and 2025.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A trading firm has Cost of Goods Sold (COGS) of ₹7,20,000, Opening Inventory of ₹1,00,000, and Closing Inventory of ₹1,40,000. Calculate (a) Inventory Turnover Ratio and (b) Average Inventory Holding Period (use 360 days).",
+          "answer": "Average Inventory = (Opening Inventory + Closing Inventory) / 2 = (₹1,00,000 + ₹1,40,000) / 2 = ₹1,20,000.\n(a) Inventory Turnover Ratio = COGS / Average Inventory = ₹7,20,000 / ₹1,20,000 = 6 times.\n(b) Average Holding Period = 360 / 6 = 60 days.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Compact, high-scoring 2-mark numerical matching Unit V's 2 SA-I(2m) blueprint slots.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "A retailer has annual demand of 1,200 units, ordering cost of ₹100 per order, and carrying cost of ₹6 per unit per year. Calculate EOQ. Also find Gross Margin % if Unit Price is ₹250 and Unit Cost is ₹175.",
+          "answer": "EOQ = √(2 × P × D / C) = √(2 × 100 × 1,200 / 6) = √(2,40,000 / 6) = √40,000 = 200 units.\nGross Margin per unit = Unit Price − Unit Cost = ₹250 − ₹175 = ₹75.\nGross Margin % = (₹75 / ₹250) × 100 = 30%.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Provides exact-integer EOQ and Unit Gross Margin practice for Unit V's 2-mark SA-I slots.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3229,7 +3426,7 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "Unit VI carries an 8m LA-II* in Blueprint 2027; capital market floatation has not appeared since 2022–2023.",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -3238,7 +3435,7 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "IDBI (2025) and ICICI (2024) were asked consecutively — SIDBI is next in rotation!",
-          "confidence": "High",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
@@ -3247,7 +3444,7 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "SEBI was tested as 4m in 2024 Q20 and can be expanded to an 8m LA-II choice.",
-          "confidence": "Medium",
+          "confidence": "medium",
           "source": "composed-blueprint-based"
         },
         {
@@ -3256,7 +3453,43 @@
           "marks": 8,
           "type": "LA-II",
           "rationale": "Matches Blueprint 2027's 8-mark structure for Unit VI.",
-          "confidence": "Medium",
+          "confidence": "medium",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which central-level financial institution was specifically established in 1990 to promote, finance, and develop Micro, Small, and Medium Enterprises (MSMEs) in India? (a) NABARD  (b) SIDBI  (c) EXIM Bank  (d) NHB",
+          "answer": "(b) SIDBI (Small Industries Development Bank of India). NABARD focuses on agriculture and rural development.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 Unit VI introduces 2 MCQ(1m) (up from 0 in 2026); central financial institutions are a top NBSE MCQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "When a company offers new shares exclusively to its existing shareholders in proportion to their current holdings, it is called: (a) Offer for Sale  (b) Private Placement  (c) Rights Issue  (d) e-IPO",
+          "answer": "(c) Rights Issue. It allows existing shareholders to maintain their ownership stake while the company raises fresh equity capital.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Covers Unit VI's new 2-MCQ slot; tests primary-market floatation methods concisely.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Which regulatory body oversees India's securities market to protect investors' interests and curb insider trading? (a) RBI  (b) SIDBI  (c) SEBI  (d) IRDAI",
+          "answer": "(c) SEBI (Securities and Exchange Board of India). Established as the statutory market regulator in 1992.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "High-probability Unit VI MCQ(1m) complementing SEBI's LA-II/SA-II coverage.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Compare the roles of five central-level financial institutions supporting entrepreneurs in India: IDBI, ICICI, SIDBI, IFCI, and NABARD. Also state three limitations of institutional finance.",
+          "answer": "Five Central-Level Financial Institutions:\n1. IDBI (est. 1964): Apex industrial development bank offering long-term project finance, refinancing, and industrial promotion.\n2. ICICI (est. 1955): Finances private-sector industrial projects, modernization, and foreign-currency loans.\n3. SIDBI (est. 1990): Principal institution for MSMEs — refinancing, bills discounting, technology upgradation, and seed capital.\n4. IFCI (est. 1948): India's first development financial institution providing medium- and long-term credit to large and medium industries.\n5. NABARD (est. 1982): Apex bank for agriculture, rural infrastructure, self-help groups, and agro-based enterprises.\n\nThree Limitations of Institutional Finance:\n1. Lengthy appraisal, documentation, and sanction procedures.\n2. Strict collateral/security and margin requirements that new startups struggle to meet.\n3. Rigid repayment schedules and close monitoring/interference in key financial decisions.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 Unit VI carries an 8m LA-II* choice; covers all 5 institutions in one capstone answer plus limitations (mirroring 2024 Q24).",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],

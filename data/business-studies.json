@@ -427,24 +427,75 @@
       ],
       "expected": [
         {
-          "question": "Explain any four importance of management.",
-          "answer": "See repeated answer above — goal achievement, efficiency, dynamic environment, personal growth (any four, one line each + brief elaboration).",
-          "rationale": "Asked in 2022, 2024 AND 2025 — NBSE's most repeated BS question; blueprint allots Unit I 8 marks (2 MCQ + 1 SA(2) + 1 LA(4)).",
+          "question": "Riya works as a Regional Sales Manager in a retail chain, supervising store managers and translating company goals into regional targets. Which level of management does she belong to?\n(a) Top Level Management\n(b) Middle Level Management\n(c) Operational/Supervisory Level\n(d) Floor-level Workers",
+          "answer": "Correct Answer: (b) Middle Level Management.\nExplanation: Middle level management acts as a link between top level and lower/operational level managers. Regional/Divisional/Sales managers interpret policies framed by top management, assign duties to supervisory managers, and ensure their department has the necessary personnel.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQs (1 mark each) to Ch 0; levels of management is a staple application MCQ topic in NBSE papers.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "What is coordination? Explain its characteristics.",
-          "answer": "Coordination = weaving together all efforts of people in a group towards defined objectives; the essence of management. Characteristics: not an independent function; pervasive; continuous; requires teamwork; aims at common + individual objectives; ensures unity of action.",
-          "rationale": "Asked in 2021 (as part of 8-mark Q22) and 2023; a classic 4-mark staple not repeated recently — high probability for 2027.",
+          "question": "Which characteristic of management is highlighted by the fact that managers integrate the efforts of diverse individuals working in different departments towards common organisational goals?\n(a) Management is intangible\n(b) Management is a dynamic function\n(c) Management is a group activity\n(d) Management is all-pervasive",
+          "answer": "Correct Answer: (c) Management is a group activity.\nExplanation: An organisation is a collection of diverse individuals with different needs, yet they work together as a team. Management enables them to direct their individual efforts in a common direction through teamwork and coordination.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQs (1m each); characteristics of management appear repeatedly in Ch 0 PYQs (2021–2025).",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Is management a profession? Give reasons in support of your answer.",
-          "answer": "Management is 'becoming' a profession: it has specialised knowledge, B-school education and ethical codes (supports), but lacks a mandatory qualification, a fully enforced code of conduct and uniform regulation (opposes). Conclusion: a profession in the making.",
-          "rationale": "Case-study version asked in 2024 (Garima/Monika/Rashmi); NBSE's competency-based shift since 2024 favours such reasoned questions.",
-          "confidence": "medium",
+          "question": "Which of the following is NOT an organisational objective of management?\n(a) Survival\n(b) Profit\n(c) Growth\n(d) Using eco-friendly methods of production",
+          "answer": "Correct Answer: (d) Using eco-friendly methods of production.\nExplanation: Survival, profit, and growth are the three economic/organisational objectives of management. Using eco-friendly methods of production is a social objective of management.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ slot; distinguishes organisational vs social objectives, a high-frequency board concept.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between 'Effectiveness' and 'Efficiency' in management. (Give two points)",
+          "answer": "1. Meaning: Effectiveness means completing the assigned task on time (doing the right task and achieving goals). Efficiency means doing the task correctly with minimum cost and optimum utilisation of resources.\n2. End vs Means: Effectiveness is concerned with the end result (goal achievement), whereas efficiency is concerned with the means (cost-benefit ratio / minimum wastage of inputs).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 0; effectiveness vs efficiency is a classic crisp 2-mark board question.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two social objectives of management.",
+          "answer": "Two social objectives of management are:\n1. Environment-friendly production: Adopting eco-friendly methods of production to minimise pollution and protect natural resources.\n2. Employment and community welfare: Providing employment opportunities (especially to disadvantaged sections of society) and basic amenities such as schools, hospitals, or crèches to employees and the community.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; social objectives appear in the chapter's repeated PYQ list.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four points of importance of management.",
+          "answer": "1. Helps in achieving group goals: Management gives a common direction to individual efforts so that the overall organisational goals are achieved efficiently.\n2. Increases efficiency: By proper planning, organising, staffing, directing, and controlling, managers reduce costs and increase productivity.\n3. Creates a dynamic organisation: Management helps people adapt to changes in the business environment so the organisation remains competitive.\n4. Helps in achieving personal objectives: Through motivation and leadership, management enables employees to earn fair remuneration, recognition, and career growth alongside organisational success.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (4m) to Ch 0; 'importance of management' is the #1 repeated topic in Ch 0 PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is coordination? Explain any three characteristics of coordination.",
+          "answer": "Meaning: Coordination is the process by which a manager synchronises the activities of different departments and individuals to achieve common organisational objectives harmoniously. It is regarded as the essence of management.\n\nThree characteristics of coordination:\n1. Integrates group efforts: It unifies unrelated or diverse interests into purposeful work activity and gives a common focus to group effort.\n2. Ensures unity of action: It acts as a binding force between departments to ensure that all actions are aimed at achieving organisational goals without conflict.\n3. Continuous process: Coordination is not a one-time function; it begins at the planning stage and continues through organising, staffing, directing, and controlling.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; coordination is a core syllabus topic highlighted for rotation in 2027.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "\"Management is considered to be both an art and a science, though not yet a full-fledged profession.\" Explain with suitable reasons whether management is a profession.",
+          "answer": "Management possesses some features of a profession, but it is not yet a full-fledged profession in India. Analysis:\n1. Well-defined body of knowledge (Present): Like a profession, management has a systematic body of knowledge taught in business schools and management literature.\n2. Restricted entry (Absent): Unlike medicine or law, there is no mandatory degree or licence required to be appointed as a manager, though MBA/BBA degrees are preferred.\n3. Professional association (Partially present): Associations such as AIMA exist, but membership is not legally compulsory to practise management.\n4. Ethical code of conduct (Partially present): Associations lay down codes of conduct, but they are not legally binding on all managers.\nConclusion: Therefore, management is an emerging profession, not yet a full-fledged profession.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; 'management as art/science/profession' is a repeated Ch 0 theme.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -784,24 +835,75 @@
       ],
       "expected": [
         {
-          "question": "Case-study: identify which Fayol principle is violated or followed (e.g. a manager giving orders to two different bosses, or workers specialising in small tasks).",
-          "answer": "Name the principle (e.g. Unity of Command), state it in one line (each employee answers to one superior only), then connect to the case facts and give the consequence/benefit.",
-          "rationale": "Asked in both 2024 and 2025 — NBSE's competency-based direction makes this near-certain for 2027. Blueprint allots Unit II 8 marks.",
+          "question": "Under which technique of Taylor's scientific management does a single worker receive orders from eight different specialist foremen instead of one boss?\n(a) Standardisation and Simplification\n(b) Functional Foremanship\n(c) Differential Piece Wage System\n(d) Motion Study",
+          "answer": "Correct Answer: (b) Functional Foremanship.\nExplanation: Functional foremanship separates planning and execution under eight specialists (four under the Planning Incharge and four under the Production Incharge), extending the principle of division of work and specialisation to the shop floor.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQs (1m each) to Ch 1; Taylor's techniques are frequently tested as MCQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any four nature (or significance) of principles of management.",
-          "answer": "Nature: flexible; derived from practice/experimentation; not exact science (probabilistic); conditional on situation. Significance: goal achievement; efficiency; decision-making; training; dynamic environment; personal growth; social recognition — any four with a line each.",
-          "rationale": "Appeared in 4 of 5 papers (2021-2024); the standard 4-mark question of this unit.",
+          "question": "Which principle of Fayol states that 'a place for everything (everyone) and everything (everyone) in its (his/her) place'?\n(a) Discipline\n(b) Order\n(c) Equity\n(d) Stability of Personnel",
+          "answer": "Correct Answer: (b) Order.\nExplanation: Fayol's Principle of Order emphasises systematic arrangement of men and materials (social order and material order) to save time and increase efficiency.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ slot; Fayol's 14 principles are a guaranteed MCQ area in NBSE exams.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain Taylor's techniques of scientific management (time study, motion study, differential piece-rate, functional foremanship).",
-          "answer": "Time study = standard time for a job; motion study = eliminate wasteful movements; scientific selection & development of workers; differential piece-rate = higher rate for standard output, lower otherwise; functional foremanship = 8 specialist bosses (speed boss & gang boss in production/fitting depts); exception principle.",
-          "rationale": "Speed-boss vs gang-boss asked 2021; time vs motion study 2025 — Taylor's techniques rotate around every few years and the unit carries 8 marks.",
-          "confidence": "medium",
+          "question": "According to Taylor, the technique used to determine the standard time taken to perform a well-defined job is called:\n(a) Fatigue Study\n(b) Method Study\n(c) Time Study\n(d) Motion Study",
+          "answer": "Correct Answer: (c) Time Study.\nExplanation: Time study measures the standard time required by an average worker to complete a task, helping fix fair wage rates, determine the number of workers needed, and frame incentive schemes.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ slot; differentiates Taylor's work-study techniques (time, motion, method, fatigue).",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is meant by 'Mental Revolution' according to F.W. Taylor?",
+          "answer": "Mental Revolution refers to a complete change in the attitude of both workers and management towards each other. Instead of competing and fighting over the division of profits, both should recognise that they need each other, cooperate wholeheartedly, and aim at increasing the size of surplus/profits together.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 1; key Taylor concept suitable for a precise 2-mark answer.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State the difference between 'Unity of Command' and 'Unity of Direction'. (Give two points)",
+          "answer": "1. Meaning: Unity of Command means each subordinate should receive orders from and be accountable to only one superior. Unity of Direction means all activities having the same objective must have one head and one plan.\n2. Aim: Unity of Command prevents dual subordination and confusion among employees, whereas Unity of Direction prevents overlapping of activities and ensures coordination across the organisation.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; high-yield Fayol distinction regularly tested in board exams.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: In 'Zenith Electronics Ltd.', the Production Manager asks Ravi (a technician) to produce 50 units today using standard components, while the Sales Manager directly orders him to stop that work and assemble 10 urgent custom units for a VIP client. Meanwhile, all male and female workers are paid unequally for identical work, and managers frequently use 'I' instead of 'We' in team meetings.\n(a) Identify and explain any two principles of Fayol violated in the above case.\n(b) State one adverse effect of each violated principle.",
+          "answer": "(a) Principles of Fayol violated:\n1. Unity of Command: Ravi receives conflicting orders from two superiors (Production Manager and Sales Manager) at the same time. Each employee should receive orders from only one boss.\n2. Equity: Male and female workers are paid unequally for identical work. Fayol states that managers must be fair, kind, and impartial to all employees without discrimination based on gender, caste, or religion.\n(Note: 'Esprit de Corps' is also violated because managers use 'I' instead of 'We'.)\n\n(b) Adverse effects:\n1. Violation of Unity of Command: Leads to confusion in the mind of the employee, authority gets undermined, and discipline is disturbed.\n2. Violation of Equity: Causes dissatisfaction, low morale, and increased labour turnover among employees.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (4m) to Ch 1; concrete case-study on Fayol principles is a repeated Ch 1 board pattern.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four characteristics (nature) of principles of management.",
+          "answer": "1. Universal applicability: Management principles apply to all types of organisations—business and non-business, small and large, public and private—though their exact extent of application varies.\n2. General guidelines: They are broad guidelines for decision-making and do not provide ready-made, straitjacket solutions to every managerial problem.\n3. Flexible: Unlike rigid principles of pure science, management principles can be modified by a manager depending on the demands of a specific situation.\n4. Formed by practice and experimentation: They are evolved through repeated observations, collective wisdom of managers, and practical experimentation in real-life organisations.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; nature/significance of management principles is listed in Ch 1 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Henri Fayol's and F.W. Taylor's contributions to management on any four bases.",
+          "answer": "1. Perspective: Fayol's principles are framed from the perspective of top-level management, whereas Taylor's scientific management focuses on the shop-floor (operational) level.\n2. Unity of Command: Fayol strictly advocated Unity of Command (one boss per employee). Taylor violated it at the shop floor through Functional Foremanship (eight specialist bosses).\n3. Focus: Fayol focused on improving overall administration and managerial efficiency. Taylor focused on increasing worker productivity and operational efficiency.\n4. Basis of formation: Fayol's principles were developed from personal experience as a practicing executive, while Taylor's principles were developed through scientific observation, experiments, and time/motion studies.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; Fayol vs Taylor comparison is a repeated Ch 1 PYQ.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1133,25 +1235,57 @@
       ],
       "expected": [
         {
-          "question": "Explain any four characteristics of business environment.",
-          "answer": "Totality of external forces; inter-related; dynamic; complexity (+ specific/general forces, relativity).",
-          "rationale": "Asked in 2023 and 2025 — alternates years; 2027 is due. Unit carries 5 marks (1 MCQ + 1 LA(4)).",
+          "question": "A sharp rise in the usage of UPI apps and AI-based billing systems by small retailers in Nagaland reflects which dimension of the business environment?\n(a) Social Environment\n(b) Political Environment\n(c) Technological Environment\n(d) Legal Environment",
+          "answer": "Correct Answer: (c) Technological Environment.\nExplanation: Technological environment includes scientific improvements, innovations, and digital tools that provide new ways of producing goods and services and operating a business.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 2; identifying the dimension from a scenario is the #1 MCQ style in this chapter.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "MCQ: identify the dimension of environment from a scenario (election results, new technology, law amendment, social customs).",
-          "options_hint": "Scenario-based MCQs appeared in 2024 & 2025 (demonetisation date; sensex-election case).",
-          "answer": "Match the trigger: government/policy/election = Political; market/income/inflation = Economic; law/court = Legal; customs/literacy = Social; machines/IT = Technological.",
-          "rationale": "Blueprint 2027 allots exactly 1 MCQ(1) to this unit; NBSE's 2024-25 papers used scenario MCQs.",
+          "question": "Statutory warnings like 'Smoking is injurious to health' printed on cigarette packs are an example of which dimension of business environment?\n(a) Economic Environment\n(b) Legal Environment\n(c) Social Environment\n(d) Political Environment",
+          "answer": "Correct Answer: (b) Legal Environment.\nExplanation: Legal environment consists of legislations passed by the government, administrative orders, court judgments, and statutory warnings mandated by law.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; legal environment examples are frequently tested in NBSE board MCQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "State any four elements/importance of the legal environment (or: why is the legal environment important for business?).",
-          "answer": "Elements: establishment/incorporation laws; contract & trade laws; labour laws; taxation laws; consumer protection; prevention of unfair practices. Importance: defines the operable space; protects business & consumers; ensures fair play; guides decision-making.",
-          "rationale": "4-mark version asked 2021 — due again; pairs with the unit's single LA(4) slot.",
-          "confidence": "medium",
+          "question": "Explain any four characteristics/features of the business environment.",
+          "answer": "1. Totality of external forces: Business environment is the sum total of all factors external to the business firm (economic, social, political, legal, technological) and is aggregative in nature.\n2. Specific and general forces: Specific forces (customers, suppliers, investors, competitors) affect individual firms directly, whereas general forces (social, legal, economic conditions) affect all firms indirectly.\n3. Dynamic nature: It keeps changing continuously due to technological upgrades, shifts in consumer preferences, and new government policies.\n4. Uncertainty: Because changes happen rapidly and unpredictably, it is difficult to forecast future happenings in the business environment accurately.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (4m) to Ch 2; characteristics of business environment is the top repeated topic.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why is it important for a business enterprise to understand its business environment? Explain any four points.",
+          "answer": "1. Enables first-mover advantage: Early identification of opportunities helps a firm seize them ahead of competitors (e.g., launching electric vehicles or digital payments early).\n2. Helps identify threats and early warning signals: Environmental scanning alerts managers to potential risks like new competitors or changing regulations so they can prepare timely responses.\n3. Assists in tapping useful resources: By understanding market trends, a business can arrange raw materials, finance, and skilled labour efficiently.\n4. Helps in coping with rapid changes: Continuous monitoring helps firms adapt strategies smoothly to volatile customer tastes, competition, and technology.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; importance of understanding business environment is a core syllabus requirement.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Demonetisation? Explain any three features (or impacts) of the 2016 demonetisation in India.",
+          "answer": "Meaning: Demonetisation is the act of stripping a currency unit of its status as legal tender. In India, on 8 November 2016, Rs. 500 and Rs. 1,000 currency notes were demonetised.\n\nThree key features/impacts:\n1. Tax administration measure: Cash holdings arising from undeclared income had to be deposited in banks, bringing hidden wealth into the tax net and curbing black money.\n2. Push towards a less-cash (digital) economy: Channelising savings into the formal banking system accelerated the adoption of UPI, mobile wallets, debit/credit cards, and online transfers.\n3. Interest rates and formal savings: Increased bank deposits improved bank liquidity, helping lower interest rates on loans and promoting formal financial savings.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; Demonetisation features/advantages is a repeated Ch 2 topic in NBSE PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: Following a sudden increase in health awareness among urban consumers, 'FreshBite Foods' introduced sugar-free millet snacks. Shortly afterward, the government tightened food-labelling laws requiring clear allergen warnings on every pack, while rising interest rates made business loans costlier.\nIdentify and briefly explain any two dimensions of the business environment highlighted in the case, along with quoting the relevant line for each.",
+          "answer": "1. Social Environment:\n- Line from case: \"sudden increase in health awareness among urban consumers\"\n- Explanation: Social environment includes customs, values, lifestyles, and social trends such as health consciousness that influence demand for products.\n2. Legal Environment:\n- Line from case: \"the government tightened food-labelling laws requiring clear allergen warnings on every pack\"\n- Explanation: Legal environment comprises laws, statutory regulations, and rules passed by the government that businesses must strictly obey.\n(Note: Economic Environment is also present — \"rising interest rates made business loans costlier\".)",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; modern NBSE case-based question integrating multiple dimensions of environment.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1559,24 +1693,75 @@
       ],
       "expected": [
         {
-          "question": "Explain any six limitations of planning / advantages-disadvantages case.",
-          "answer": "See repeated answer — any six with one-line explanation each.",
-          "rationale": "Asked 2021, 2023, 2025 — alternates and is due again; Unit IV carries 8 marks (2 MCQ + 1 SA(2) + 1 LA(4)).",
+          "question": "'No smoking inside the factory premises' is an example of which type of plan?\n(a) Policy\n(b) Procedure\n(c) Rule\n(d) Strategy",
+          "answer": "Correct Answer: (c) Rule.\nExplanation: A rule is a specific statement that clearly informs what is to be done or not done, with no scope for discretion or flexibility. Violating a rule generally attracts a penalty.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQs (1m each) to Ch 3; identifying the type of plan from a concrete example is a staple MCQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "MCQ: identify the type of plan from a scenario (objective/budget/policy/procedure/rule/strategy).",
-          "answer": "Numerical target = objective; monetary statement = budget; guideline with discretion = policy; fixed steps = procedure; do/don't = rule; long-term mode of action = strategy.",
-          "rationale": "Type-identification MCQs appeared in 2024 AND 2025 — a blueprint-mandated MCQ slot (Unit IV gets 2 MCQs).",
+          "question": "A numerical statement expressing expected sales revenue, costs, and profit for the coming financial year is called a:\n(a) Programme\n(b) Budget\n(c) Objective\n(d) Method",
+          "answer": "Correct Answer: (b) Budget.\nExplanation: A budget is a single-use plan expressed in numerical/quantitative terms (money, units, or hours) detailing expected results over a specified future period.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; distinguishes budget from other types of plans.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain the steps involved in the planning process.",
-          "answer": "Eight steps: scope → objectives → premises → alternatives → evaluation → choice → implementation → follow-up.",
-          "rationale": "Full 6-mark version asked 2023; the process is the backbone of the unit and frequently appears as SA/LA.",
-          "confidence": "medium",
+          "question": "Which step in the planning process involves making assumptions about future conditions such as inflation, demand, and government policy?\n(a) Setting objectives\n(b) Developing premises\n(c) Evaluating alternatives\n(d) Follow-up action",
+          "answer": "Correct Answer: (b) Developing premises.\nExplanation: Planning premises are assumptions about the future environment upon which plans are drawn. Managers develop these forecasts before identifying alternative courses of action.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; planning premises is explicitly listed in syllabusTopics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between 'Policy' and 'Procedure' as types of plans. (Give two points)",
+          "answer": "1. Meaning: A policy is a general guideline that directs managerial thinking and decision-making (e.g., hiring only post-graduates). A procedure lays down the exact chronological sequence of steps to perform a routine activity (e.g., steps for recruitment).\n2. Flexibility: Policies allow some scope for managerial discretion within defined limits, whereas procedures are more rigid and leave very little room for individual discretion.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 3; objective/policy/procedure distinctions appear in Ch 3 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why is planning called a 'mental exercise' and a 'continuous process'?",
+          "answer": "1. Mental exercise: Planning requires higher-order thinking, foresight, logical reasoning, and sound judgement rather than mere guesswork or physical execution.\n2. Continuous process: Plans are framed for a specific period. At the end of that period, new plans must be drawn based on changing conditions and fresh requirements, making planning an ongoing cycle.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; concise feature-based 2-mark question matching NBSE style.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four limitations of planning.",
+          "answer": "1. Planning leads to rigidity: Once a well-defined plan with fixed goals is adopted, managers may not be in a position to change it easily even when circumstances change.\n2. Planning may not work in a dynamic environment: Economic, political, legal, and technological conditions change rapidly, making it hard to foresee everything accurately.\n3. Planning reduces creativity: Middle and lower-level managers are often expected only to implement plans formulated by top management, discouraging initiative and innovation.\n4. Planning involves huge costs and is time-consuming: Collecting data, hiring experts, and holding boardroom discussions consume considerable money and time, which can delay urgent decisions.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (4m) to Ch 3; limitations of planning is the top repeated topic in Ch 3 PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the first four steps (or key steps) involved in the planning process in proper sequence.",
+          "answer": "The steps in the planning process are:\n1. Setting objectives: Clearly defining measurable goals for the entire organisation and each department so employees know what to achieve.\n2. Developing premises: Making realistic assumptions about future conditions (demand, prices, policy changes) to serve as the base for planning.\n3. Identifying alternative courses of action: Listing all possible ways to achieve the objectives (both routine and innovative alternatives).\n4. Evaluating alternative courses: Assessing the pros, cons, costs, and risks of each alternative against the objective.\n(Subsequent steps: Selecting an alternative, Implementing the plan, and Follow-up action.)",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; planning process steps is a repeated Ch 3 PYQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: 'Orbit Footwear' aims to increase its annual sales by 20% in the next financial year. To achieve this, the company offers a 10% festival discount only to retail distributors and instructs all staff to punch their attendance card strictly before 9:00 AM. It also prepares an estimated expenditure statement of Rs. 15 lakh for advertising.\nIdentify and explain the four types of plans highlighted in the case.",
+          "answer": "1. Objective: \"increase its annual sales by 20% in the next financial year\" — An objective is the desired end result management aims to achieve within a given timeframe.\n2. Policy: \"offers a 10% festival discount only to retail distributors\" — A policy is a general statement that guides decision-making.\n3. Rule: \"punch their attendance card strictly before 9:00 AM\" — A rule is a specific statement dictating what must or must not be done, with no discretion.\n4. Budget: \"estimated expenditure statement of Rs. 15 lakh for advertising\" — A budget is a numerical plan expressing expected results or spending for a future period.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; case-study mapping multiple types of plans directly reflects NBSE competency-based trends.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -1984,24 +2169,57 @@
       ],
       "expected": [
         {
-          "question": "Distinguish between formal and informal organisation / case-study on informal groups.",
-          "answer": "Six-base distinction above; if a case (social group formed at work), identify informal organisation + advantages (social needs, fast communication, morale) + limitations (rumours, resistance to change, no accountability).",
-          "rationale": "Asked 2022, 2024, 2025 — the most repeated organising question; Unit V carries 8 marks (1 LA(8)* in 2027 blueprint).",
+          "question": "What is Organising? Explain the steps involved in the process of organising.",
+          "answer": "Meaning: Organising is the process of defining and grouping the activities of the enterprise and establishing authority-responsibility relationships among them to achieve organisational goals efficiently.\n\nSteps in the process of organising:\n1. Identification and division of work: The total work of the enterprise is identified and divided into manageable activities according to predetermined plans so that duplication is avoided and work burden is shared.\n2. Departmentalisation (Grouping of activities): Similar and related activities are grouped together into departments or divisions (e.g., Production, Marketing, Finance, HR). This promotes specialisation.\n3. Assignment of duties: Once departments are formed, each group of jobs is placed under the charge of a manager, and specific duties are allocated to employees according to their skills and competencies.\n4. Establishing reporting relationships: Clear lines of authority and responsibility are created so every employee knows from whom to take orders and to whom to report. This forms a clear hierarchical structure and ensures smooth coordination.\n5. Delegation of authority and coordination (concluding note): Along with duties, matching authority is granted to individuals to carry out responsibilities effectively, leading to smooth execution across the organisation.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 allocates 1 LA-II (8m)* with internal choice to Ch 4; organising process is a prime 8-mark essay question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain the process/steps of organising.",
-          "answer": "Identification & division of work → departmentalisation → assignment of duties → delegation of authority → establishing reporting relationships.",
-          "rationale": "2025 MCQ tested the third step — the process itself is a natural 6-8 mark follow-up; blueprint gives Unit V one LA(8)*.",
+          "question": "Distinguish between Formal Organisation and Informal Organisation on any eight bases.",
+          "answer": "1. Meaning: Formal organisation is a deliberately designed structure of authority and responsibility created by management. Informal organisation is a network of personal and social relationships arising spontaneously among employees.\n2. Origin: Formal arises from company rules and policies; informal arises from social interaction and friendship at work.\n3. Authority: In formal organisation, authority arises from official position in the hierarchy. In informal organisation, authority arises from personal qualities and peer acceptance.\n4. Flow of communication: Formal follows the scalar chain (official channels). Informal communication (grapevine) flows in any direction without rigid channels.\n5. Behaviour: Formal behaviour is directed by written rules and norms. Informal behaviour is governed by group norms and mutual expectations.\n6. Nature: Formal is rigid and relatively stable. Informal is flexible and fluid.\n7. Leadership: In formal organisation, managers are appointed leaders. In informal organisation, leaders are chosen by the group.\n8. Purpose: Formal aims to achieve organisational goals efficiently. Informal satisfies social and psychological needs of employees.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; 'Formal vs Informal organisation' is the #1 repeated topic in Ch 4 PYQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any four importance of organising / of delegation.",
-          "answer": "Organising: optimal resource use; clarity of responsibilities; coordination; adaptation; employee development; authority-responsibility relations. Delegation: uses abilities; relieves superiors; develops subordinates; motivation.",
-          "rationale": "Asked 2023 (2m) and 2024 (6m alternative); high-frequency slot.",
-          "confidence": "medium",
+          "question": "What is Delegation of Authority? Explain its three elements and any five points of importance of delegation.",
+          "answer": "Meaning: Delegation is the downward transfer of authority from a superior to a subordinate to enable the subordinate to perform assigned tasks efficiently.\n\nThree Elements of Delegation:\n1. Authority: The right of an individual to command subordinates and take decisions within the scope of his/her position. It flows downward.\n2. Responsibility: The obligation of a subordinate to properly perform the assigned duty. It flows upward.\n3. Accountability: The answerability for the final outcome of the assigned task. It cannot be delegated and flows upward.\n\nFive Points of Importance of Delegation:\n1. Effective management: Managers can offload routine tasks and concentrate on strategic matters.\n2. Employee development: Subordinates get opportunities to use their talents and prepare for higher responsibilities.\n3. Motivation of employees: Entrusting authority builds trust, confidence, and job satisfaction.\n4. Facilitation of growth: Delegation builds a ready pool of trained managers needed for expansion.\n5. Basis of management hierarchy: It establishes clear superior-subordinate relationships across levels.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; combines elements + importance of delegation, two of the top repeated Ch 4 items.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Delegation and Decentralisation on any six bases. Also state two merits of decentralisation.",
+          "answer": "Differences between Delegation and Decentralisation:\n1. Nature: Delegation is a compulsory act because no single manager can perform all tasks alone. Decentralisation is an optional policy decision of top management.\n2. Freedom of action: In delegation, subordinates have less freedom because superiors exercise more control. In decentralisation, lower levels enjoy greater autonomy.\n3. Status: Delegation is a process of sharing tasks. Decentralisation is the result of the policy decision of top management.\n4. Scope: Delegation has narrow scope (limited to a superior and immediate subordinate). Decentralisation has wider scope (extends authority to the lowest levels across the enterprise).\n5. Purpose: Delegation aims to lessen the burden of the manager. Decentralisation aims to increase the role and autonomy of subordinates in the organisation.\n6. Withdrawal of authority: In delegation, authority can be withdrawn by the immediate superior easily; in decentralisation, withdrawal requires a broader policy change by top management.\n\nTwo Merits of Decentralisation:\n1. Quick decision-making: Decisions are taken closer to the point of action without waiting for top-level approvals.\n2. Develops managerial talent for the future: Subordinate managers gain hands-on decision-making experience.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* OR-choice angle; 'Delegation vs Decentralisation' is a repeated Ch 4 PYQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Compare Functional Structure and Divisional Structure of organisation on any four bases. State two advantages and two limitations of a Divisional Structure.",
+          "answer": "Comparison (Functional vs Divisional Structure):\n1. Formation: Functional structure is based on functions (Production, Marketing, Finance). Divisional structure is based on product lines or geographical regions.\n2. Specialisation: Functional yields occupational/functional specialisation; Divisional yields product specialisation.\n3. Accountability: In Functional structure, it is difficult to fix responsibility for profit/loss on one department. In Divisional structure, each division is a profit centre so fixing responsibility is easy.\n4. Cost: Functional structure is economical (minimal duplication). Divisional structure is costlier due to duplication of functions across divisions.\n\nTwo Advantages of Divisional Structure:\n1. Product specialisation prepares divisional heads for top executive roles.\n2. Greater flexibility and faster decision-making because each division functions autonomously.\n\nTwo Limitations of Divisional Structure:\n1. Conflicts may arise among divisions over allocation of common funds and resources.\n2. Duplication of staff and resources increases operational costs.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* OR-choice angle; organisational structures are core Ch 4 syllabus topics ideal for 8-mark essays.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any eight points of importance of organising as a function of management.",
+          "answer": "1. Benefits of specialisation: Systematic allocation of work allows employees to perform specific tasks repeatedly, gaining speed and expertise.\n2. Clarity in working relationships: Clearly defined reporting lines remove ambiguity about who commands and who reports.\n3. Optimum utilisation of resources: Proper assignment of jobs prevents overlapping and duplication of efforts, reducing wastage.\n4. Adaptation to change: A well-designed organisational structure can be modified smoothly to meet changes in the business environment.\n5. Effective administration: Clear job descriptions and departmentalisation help managers control and coordinate activities smoothly.\n6. Development of personnel: Delegation under organising encourages creativity and prepares employees for higher positions.\n7. Expansion and growth: An organisation can easily add new product lines, departments, or branches without disrupting existing operations.\n8. Ensures better coordination: Grouping related activities and defining authority helps different departments work in harmony toward common goals.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; provides complete essay coverage of organising importance.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2325,24 +2543,66 @@
       ],
       "expected": [
         {
-          "question": "Case-study: identify the training technique used in each scenario.",
-          "answer": "Match signatures: dummy/simulator = vestibule; department shift = job rotation; away-from-work = off-the-job class; acting/simulation = role playing; expert guidance = apprenticeship/coaching; long sponsored course = MDP/sponsored education; self-study packs = programmed learning; practice of theory at work = internship.",
-          "rationale": "Asked as an 8-case question in 2024; NBSE's competency-based direction (2024-25 trend) makes case-format near-certain again; Unit VI carries 8 marks (1 SA(2) + 1 LA(6)*).",
+          "question": "What is meant by 'Workload Analysis' and 'Workforce Analysis' in the staffing process?",
+          "answer": "1. Workload Analysis: Assessing the number and types of human resources required to perform various jobs and achieve organisational objectives.\n2. Workforce Analysis: Assessing the number and types of employees already available in the organisation. Comparing the two reveals whether the firm is understaffed, overstaffed, or optimally staffed.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 5; workload analysis is explicitly named in Ch 5 syllabusTopics.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain the selection process / distinguish recruitment vs selection.",
-          "answer": "Selection: preliminary screening → application blanks → selection tests → interview → medical examination → selection decision → posting & joining. Recruitment is searching (positive); selection is choosing (negative).",
-          "rationale": "Full process asked 2021; selection case 2025 — the distinction itself is a classic unasked-for-years staple.",
+          "question": "Distinguish between 'Training' and 'Development'. (Give two points)",
+          "answer": "1. Purpose: Training aims to increase the specific knowledge and skills needed to perform the current job. Development aims at the overall personality and career growth of an employee for future responsibilities.\n2. Orientation: Training is job-oriented (short-term process); Development is career-oriented (long-term, ongoing process).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; classic crisp 2-mark distinction in Staffing.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any four benefits of training to the organisation and to employees.",
-          "answer": "Organisation: productivity, less wastage/accidents, adaptation to technology, better relations/lower turnover. Employees: skills, confidence, employability, motivation, safety.",
-          "rationale": "Asked 2025 — benefits questions rotate; pairing with the LA(6)* slot makes it likely.",
-          "confidence": "medium",
+          "question": "Explain the steps involved in the Selection Process of employees in an organisation.",
+          "answer": "The selection process consists of the following steps:\n1. Preliminary Screening: Eliminates unqualified or unfit applicants based on basic requirements in application forms.\n2. Selection Tests: Evaluates candidates objectively through intelligence, aptitude, personality, trade, and interest tests.\n3. Employment Interview: A formal, in-depth face-to-face conversation to assess suitability, confidence, and communication skills.\n4. Reference and Background Checks: Verifying details provided by candidates from previous employers, teachers, or referees.\n5. Selection Decision: Final choice made by concerned managers from those who pass tests, interviews, and background checks.\n6. Medical Examination: Checking physical fitness to ensure the candidate is medically fit for the job before issuing a job offer.\n(Followed by Job Offer and Contract of Employment.)",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I (6m)* to Ch 5; selection process steps is the #1 repeated topic in Ch 5 PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the internal sources of recruitment and state any two advantages and two limitations of internal sources.",
+          "answer": "Internal sources of recruitment:\n1. Transfers: Shifting an employee from one job, department, or shift to another without a substantive change in responsibility, status, or pay.\n2. Promotions: Shifting an employee to a higher position carrying greater responsibility, prestige, authority, and higher pay.\n\nTwo Advantages:\n1. Motivates employees: Knowing that higher posts can be filled internally boosts morale and loyalty.\n2. Economical and reliable: Saves advertising/agency costs, and existing employees are already familiar with company culture.\n\nTwo Limitations:\n1. No fresh talent: Stops infusion of new ideas and modern perspectives from outside.\n2. Limited choice and lethargy: Fewer candidates to choose from; employees may become complacent if promotions depend mainly on seniority.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* OR-choice angle; recruitment sources (internal/external) is a core repeated Ch 5 topic.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any six external sources of recruitment.",
+          "answer": "1. Direct Recruitment: Placing a notice on the notice board outside the enterprise specifying job details; suitable for casual/unskilled workers.\n2. Casual Callers: Maintaining a database of unsolicited job applicants who approach the office directly and calling them when vacancies arise.\n3. Advertisement: Publishing vacancies in newspapers, trade journals, or online portals to reach a wide pool of candidates.\n4. Employment Exchange: Government-run agencies acting as a link between job seekers and employers, especially for unskilled and operative jobs.\n5. Placement Agencies and Management Consultants: Private agencies that compile bio-data and match candidates (especially technical and executive talent) with firms for a fee.\n6. Campus Recruitment: Colleges, universities, and management/engineering institutes partner with companies to recruit fresh graduates directly from campus.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* OR-choice angle; external sources are frequently paired with or alternated against internal sources.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any three On-the-Job methods and any three Off-the-Job methods of training.",
+          "answer": "On-the-Job Training Methods (learning while doing):\n1. Apprenticeship Programmes: Trainees work under the guidance of a master worker/expert to acquire skilled trades (e.g., electricians, plumbers).\n2. Coaching: A superior guides and instructs the trainee as a coach, setting goals and reviewing progress periodically.\n3. Job Rotation: Shifting an employee systematically from one department or job to another to broaden knowledge and versatility.\n\nOff-the-Job Training Methods (learning away from the actual work floor):\n1. Classroom Lectures/Conferences: Delivering specific information, rules, and concepts to groups of trainees efficiently.\n2. Case Study: Presenting real-life organisational problems so trainees can analyse them and develop problem-solving skills.\n3. Vestibule Training: Training employees on dummy/duplicate equipment in a separate training area that mimics actual working conditions.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; training techniques and benefits are repeated Ch 5 PYQ topics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any six non-financial incentives that motivate employees to perform better.",
+          "answer": "1. Status: Giving higher rank, authority, prestige, and recognition satisfies psychological and esteem needs.\n2. Organisational Climate: A positive work environment featuring autonomy, consideration, and teamwork encourages employees to give their best.\n3. Career Advancement Opportunity: Offering clear promotion paths and skill-development programmes inspires long-term commitment.\n4. Job Enrichment: Redesigning jobs to include greater variety, autonomy, and responsibility makes work interesting and challenging.\n5. Employee Recognition Programmes: Appreciating good performance through awards, certificates, or public praise reinforces desirable behaviour.\n6. Job Security: Assurance of stability in employment frees employees from anxiety about future income, enabling focused performance.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; non-financial incentives appear explicitly in Ch 5 repeated PYQs.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -2673,24 +2933,57 @@
       ],
       "expected": [
         {
-          "question": "Explain the barriers to effective communication and how to overcome them (or semantic barriers specifically).",
-          "answer": "Six barriers + six remedies as above; semantic barriers: ambiguous words, jargon, vague words, connotations, poor vocabulary, abstract concepts.",
-          "rationale": "Asked 2023 AND 2025 — the alternate-year cycle points to 2027; Unit VII carries an LA(8)* slot in the blueprint.",
+          "question": "What are the barriers to effective communication? Explain any four barriers and any four measures to overcome communication barriers.",
+          "answer": "Communication barriers are obstacles that distort or block the accurate transmission of a message between sender and receiver.\n\nFour Barriers to Effective Communication:\n1. Semantic barriers: Problems with encoding/decoding words and symbols—such as badly expressed messages, technical jargon, or faulty translations.\n2. Psychological barriers: Emotional factors like premature evaluation, lack of attention, distrust, or loss by transmission and poor retention.\n3. Organisational barriers: Rigid organisational policies, complex rules, status differences, and too many hierarchical levels filtering the message.\n4. Personal barriers: Fear of challenge to authority, lack of confidence in subordinates, or unwillingness to communicate.\n\nFour Measures to Overcome Communication Barriers:\n1. Clarify the ideas before communicating: The sender must think through the entire message clearly in simple language before transmitting it.\n2. Communicate according to the needs of the receiver: Tailor tone, vocabulary, and examples to match the educational and comprehension level of the listener.\n3. Be a good listener: Patient, attentive listening builds trust and prevents premature judgement.\n4. Ensure proper feedback: Ask questions or encourage responses to verify that the message has been understood as intended.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 allocates 1 LA-II (8m)* with internal choice to Ch 6; communication barriers & remedies is the #1 repeated topic in Ch 6.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Maslow's hierarchy of needs — explain with the five levels.",
-          "answer": "Physiological → Safety → Social/belongingness → Esteem → Self-actualisation; lower needs must be largely satisfied before higher needs motivate; each need guides behaviour at its level.",
-          "rationale": "Asked in 2021 (8-mark); Maslow is the motivation staple every few years and pairs with the directing LA slot.",
-          "confidence": "medium",
+          "question": "Explain Maslow's Need Hierarchy Theory of Motivation with its five levels of needs and a suitable example for each.",
+          "answer": "Abraham Maslow proposed that human needs follow a hierarchy from lowest (basic) to highest (self-fulfilment). Once a lower-level need is reasonably satisfied, the next higher need becomes the primary motivator.\n\nThe Five Levels of Needs:\n1. Basic Physiological Needs: Essential survival needs such as food, shelter, clothing, and water. In organisations, basic salary/wages satisfy these needs.\n2. Safety/Security Needs: Protection from physical and emotional harm, including job security, pension plans, health insurance, and safe working conditions.\n3. Affiliation/Belongingness Needs: Social needs for affection, acceptance, friendship, and teamwork. Cordial workplace relationships and team activities fulfil these.\n4. Esteem Needs: Desire for self-respect, autonomy, status, recognition, and appreciation. Job titles, awards, and challenging duties satisfy esteem needs.\n5. Self-Actualisation Needs: The highest level—achieving one's full potential and personal growth. Opportunities for innovation, leadership, and creative freedom fulfil this need.\n\nManagerial Significance: Managers must identify which need level dominates each employee and offer matching financial or non-financial motivators accordingly.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* OR-choice angle; Maslow's hierarchy of needs is a high-frequency repeated Ch 6 essay.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Case-study: identify the element of directing (supervision/communication/motivation/leadership) from a workplace scenario.",
-          "answer": "Manager overloaded → appoints guide = SUPERVISION; leader involves team in decisions = DEMOCRATIC LEADERSHIP; worker unrecognised → praise = MOTIVATION; unclear instructions → COMMUNICATION barrier.",
-          "rationale": "NBSE's 2024-25 papers shifted to case-format identification questions across units; directing's elements map cleanly onto scenarios.",
-          "confidence": "medium",
+          "question": "What is Leadership? Explain the three main styles of leadership (Autocratic, Democratic, and Laissez-faire) with their suitability and limitations.",
+          "answer": "Meaning: Leadership is the process of influencing the behaviour of people by making them strive voluntarily towards the achievement of organisational goals.\n\nThree Styles of Leadership:\n1. Autocratic (Authoritarian) Leadership: The leader centralises decision-making power, gives orders, and expects strict obedience without consulting subordinates.\n- Suitability: Useful in emergencies, crises, or with unskilled workers needing close control.\n- Limitation: Causes low morale, lack of initiative, and frustration among skilled employees.\n\n2. Democratic (Participative) Leadership: The leader consults subordinates, invites suggestions, and encourages group participation before taking final decisions.\n- Suitability: Best when employees are skilled, experienced, and motivated.\n- Limitation: Decision-making can be slow and time-consuming.\n\n3. Laissez-faire (Free-rein) Leadership: The leader grants complete freedom to subordinates to set their own goals and decide how to achieve them, acting mainly as a facilitator.\n- Suitability: Effective with highly qualified, self-motivated experts (e.g., research teams).\n- Limitation: May lead to confusion, lack of direction, and poor coordination if employees lack discipline.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* OR-choice angle; leadership styles are core Ch 6 syllabus topics.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Supervision? Explain any six important functions performed by a supervisor in an organisation.",
+          "answer": "Meaning: Supervision means overseeing and guiding the work of subordinates at the operational level to ensure that work is performed according to plans and instructions.\n\nSix Functions of a Supervisor:\n1. Maintains day-to-day contact: Acts as a friend, philosopher, and guide to workers, keeping friendly relations on the shop floor.\n2. Acts as a link between workers and management: Conveys management policies downward and communicates workers' grievances and suggestions upward.\n3. Maintains group unity: Resolves minor conflicts among workers to preserve harmony and teamwork.\n4. Ensures performance of work: Checks that tasks are completed on time and meet quality standards.\n5. Provides on-the-job training: Guides new workers in handling machines, tools, and procedures safely.\n6. Builds morale and provides feedback: Motivates workers through encouragement, evaluates their work objectively, and suggests improvements.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; functions of a supervisor appears explicitly in Ch 6 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: In 'Nova Textiles', the Production Head meets workers daily to explain daily targets and help them solve machine issues (A). She also appreciates top performers publicly and recommends them for promotion (B). Meanwhile, she notices rumours spreading through the canteen about salary cuts, so she calls a formal meeting to clarify the facts transparently (C). Throughout the process, she invites workers' suggestions before changing shift timings (D).\nIdentify and explain the four elements of Directing highlighted by (A), (B), (C), and (D).",
+          "answer": "(A) Supervision: Overseeing workers' daily performance and helping them solve operational issues directly on the shop floor.\n(B) Motivation: Stimulating and inspiring employees to perform better by recognising achievements and offering promotion prospects (esteem/career incentives).\n(C) Communication: Sharing accurate information and clarifying rumours so there is common understanding between management and employees.\n(D) Leadership: Influencing workers voluntarily—here through a democratic style—by inviting their participation in shift-timing decisions.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; case-study identifying all four elements of directing reflects NBSE's modern application trend.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Distinguish between Formal Communication and Informal Communication (Grapevine) on any six bases. Also state two ways informal communication helps an organisation.",
+          "answer": "Differences between Formal and Informal Communication:\n1. Channel: Formal follows official, pre-defined channels (scalar chain). Informal flows through unofficial social networks.\n2. Origin: Formal is deliberately created by management; Informal arises spontaneously out of social interaction.\n3. Speed: Formal is relatively slow due to multiple levels. Informal spreads very rapidly.\n4. Authenticity: Formal messages are reliable and official; Informal messages often get distorted into rumours.\n5. Record: Formal communication is usually documented in writing. Informal communication is mostly oral with no official record.\n6. Flexibility: Formal is rigid; Informal is flexible and unrestricted in direction.\n\nTwo Benefits of Informal Communication:\n1. Quick feedback: Management can sense employee moods and reactions rapidly.\n2. Satisfies social needs: Helps employees build friendships, relieve stress, and feel part of a community.",
+          "marks": 8,
+          "type": "LA-II",
+          "rationale": "Blueprint 2027 LA-II (8m)* slot; formal vs informal communication is a repeated Ch 6 syllabus concept.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3009,23 +3302,65 @@
       ],
       "expected": [
         {
-          "question": "Explain the process/steps of controlling.",
-          "answer": "Establish standards → measure actual performance → compare with standards → analyse deviations → corrective action (revise standards if needed).",
-          "rationale": "The full process has NOT been asked as a complete question in 2021-2025 (only fragments: first step, standards MCQs) — a full 4-5 mark version is overdue; Unit VIII carries 5 marks (1 MCQ + 2 SA(2)).",
+          "question": "Which is the FIRST step in the controlling process?\n(a) Measuring actual performance\n(b) Setting performance standards\n(c) Analysing deviations\n(d) Taking corrective action",
+          "answer": "Correct Answer: (b) Setting performance standards.\nExplanation: Controlling begins by establishing clear, measurable standards (quantitative or qualitative) that serve as benchmarks against which actual performance is later measured.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 1 MCQ (1m) to Ch 7; 'first step of controlling' is a repeated NBSE PYQ.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any four ways of measuring actual performance.",
-          "answer": "Individual observation; statistical reports; oral reports; written reports.",
-          "rationale": "Asked 2021 and 2023 — alternates; due again.",
+          "question": "Focusing managerial attention only on significant deviations that exceed a permissible limit is known as:\n(a) Critical Point Control\n(b) Management by Exception\n(c) Budgetary Control\n(d) Ratio Analysis",
+          "answer": "Correct Answer: (b) Management by Exception.\nExplanation: Management by Exception (Control by Exception) is based on the belief that an attempt to control everything results in controlling nothing; managers act only on deviations beyond acceptable limits.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; MBE vs CPC is a classic 1-mark conceptual check in Ch 7.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Advantages of critical point control and management by exception.",
-          "answer": "CPC: focus, early warning, economy. MBE: time saving, speed, decentralisation support.",
-          "rationale": "Asked 2022 and 2025 — alternates; 2027 due.",
+          "question": "State any two ways of measuring actual performance in controlling.",
+          "answer": "1. Personal Observation: Managers directly watch employees at work on the shop floor or in offices to gather first-hand data.\n2. Statistical Reports: Numerical summaries in the form of averages, percentages, ratios, and graphs help managers track trends easily.\n(Other valid points: Sample Checking, Oral/Written Reports, Performance Reports.)",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 2 SA-I (2m each) to Ch 7; 'ways of measuring actual performance' is the #1 repeated topic in Ch 7.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the concept of 'Critical Point Control' with a brief example.",
+          "answer": "Critical Point Control means focusing control efforts primarily on Key Result Areas (KRAs) that are critical to the success of the organisation, rather than checking every minor activity.\nExample: If labour cost rises by 2% while postal expenses rise by 15%, management should focus immediately on the 2% labour-cost variance because labour cost has a far greater impact on total profitability.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; critical point control is listed in Ch 7 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two advantages of Management by Exception (Control by Exception).",
+          "answer": "1. Saves managerial time and effort: Managers avoid wasting energy on minor, routine deviations and focus only on major problems.\n2. Facilitates delegation and employee morale: Routine decisions are handled by subordinates, promoting initiative while alerting management quickly to critical issues.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; advantages of MBE is a repeated Ch 7 PYQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "State any two points of importance of controlling.",
+          "answer": "1. Accomplishing organisational goals: Controlling tracks progress against plans and takes timely corrective action to keep the organisation on track.\n2. Efficient use of resources: It reduces wastage and spoilage by ensuring activities conform to predetermined standards.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; importance of controlling is a repeated Ch 7 concept.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Why are 'Planning and Controlling' called the inseparable twins of management? (Give two points)",
+          "answer": "1. Interdependence: Planning sets the standards and targets without which controlling has no benchmark; controlling monitors execution and provides feedback needed to revise future plans.\n2. Both are forward-looking and backward-looking: Planning looks ahead while relying on past control data, and controlling analyses past performance to improve future action.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; high-yield conceptual board question linking Ch 3 and Ch 7.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         }
@@ -3366,24 +3701,66 @@
       ],
       "expected": [
         {
-          "question": "EPS/financial-leverage numerical: calculate EPS under different debt-equity mixes.",
-          "answer": "EBIT → subtract interest (debt × rate) → EBT → subtract tax → EAT → divide by number of equity shares (equity = total funds − debt; assume ₹100 shares if not stated). Show the leverage conclusion: EPS rises with debt when EBIT > interest.",
-          "rationale": "Asked in 2025 (4 marks paired with capital structure features); numerical questions in a theory paper are NBSE's differentiator — expect one in 2027. Blueprint gives Unit IX 8 marks (1 SA(2) + 1 LA(6)*).",
+          "question": "State the primary objective of Financial Management.",
+          "answer": "The primary objective of financial management is Wealth Maximisation—i.e., maximising the market price of the company's equity shares. It ensures optimum allocation of funds, profitability with liquidity, and maximum returns for shareholders over the long term.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 8; objective of financial management is a staple 2-mark board question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain six factors affecting working capital requirements.",
-          "answer": "Nature of business; scale of production; production cycle; credit policy; price level; business cycle/seasons (+ growth, vertical integration).",
-          "rationale": "Asked 2021, 2023, 2025 — the most repeated financial-management question; due again by alternation.",
+          "question": "What is meant by 'Trading on Equity'?",
+          "answer": "Trading on Equity refers to the use of fixed-cost sources of finance (such as debt/debentures and preference shares) in the capital structure to increase the Earnings Per Share (EPS) of equity shareholders. It works favourably only when the Return on Investment (ROI) is higher than the rate of interest on debt.",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; directly linked to financial leverage & EPS numericals tested in 2025.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Objectives/meaning of financial management; importance of financial planning.",
-          "answer": "Objectives: survival, return on investment, growth; balancing profitability and liquidity. Financial planning importance: adequate funds, forecasting, optimal utilisation, coordination, confidence, contingencies.",
-          "rationale": "2-mark SA(2) slot in blueprint needs a definition-level question; financial planning asked 2024 — fundamentals rotate.",
-          "confidence": "medium",
+          "question": "Numerical (EPS / Financial Leverage): Apex Industries Ltd. requires total funds of Rs. 40,00,000 for expansion. The face value of an equity share is Rs. 100. The company considers three financing plans:\n- Plan A: All Equity of Rs. 40,00,000\n- Plan B: Debt (10% p.a.) of Rs. 10,00,000 + Equity of Rs. 30,00,000\n- Plan C: Debt (10% p.a.) of Rs. 20,00,000 + Equity of Rs. 20,00,000\nTax rate is 30%.\n(a) Calculate the Earnings Per Share (EPS) under all three plans if expected EBIT is Rs. 6,00,000. Which plan should be chosen?\n(b) Calculate the EPS under all three plans if EBIT falls to Rs. 3,00,000. State whether Trading on Equity is favourable or unfavourable in this case.",
+          "answer": "Formula: EPS = [ (EBIT − Interest) × (1 − Tax Rate) ] / Number of Equity Shares\nNumber of equity shares: Plan A = 40,000 | Plan B = 30,000 | Plan C = 20,000.\n\n(a) When EBIT = Rs. 6,00,000 (ROI = 6,00,000 / 40,00,000 = 15% > 10% interest rate):\n- Plan A (All Equity):\n  EBIT = 6,00,000 | Interest = 0 | EBT = 6,00,000 | Tax (30%) = 1,80,000 | EAT = 4,20,000\n  EPS = 4,20,000 / 40,000 = Rs. 10.50\n- Plan B (Debt Rs. 10 lakh):\n  EBIT = 6,00,000 | Interest = 1,00,000 | EBT = 5,00,000 | Tax (30%) = 1,50,000 | EAT = 3,50,000\n  EPS = 3,50,000 / 30,000 = Rs. 11.67\n- Plan C (Debt Rs. 20 lakh):\n  EBIT = 6,00,000 | Interest = 2,00,000 | EBT = 4,00,000 | Tax (30%) = 1,20,000 | EAT = 2,80,000\n  EPS = 2,80,000 / 20,000 = Rs. 14.00\nDecision: Plan C should be chosen because it yields the highest EPS (Rs. 14.00). Trading on Equity is favourable here (ROI 15% > Cost of Debt 10%).\n\n(b) When EBIT = Rs. 3,00,000 (ROI = 3,00,000 / 40,00,000 = 7.5% < 10% interest rate):\n- Plan A: EBT = 3,00,000 | Tax = 90,000 | EAT = 2,10,000 | EPS = 2,10,000 / 40,000 = Rs. 5.25\n- Plan B: Interest = 1,00,000 | EBT = 2,00,000 | Tax = 60,000 | EAT = 1,40,000 | EPS = 1,40,000 / 30,000 = Rs. 4.67\n- Plan C: Interest = 2,00,000 | EBT = 1,00,000 | Tax = 30,000 | EAT = 70,000 | EPS = 70,000 / 20,000 = Rs. 3.50\nConclusion: Trading on Equity is UNFAVOURABLE when EBIT is Rs. 3,00,000 because ROI (7.5%) is less than the interest rate (10%); EPS falls as debt increases. Plan A (All Equity) is best in this scenario.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I (6m)* to Ch 8; EPS/financial-leverage numerical was asked in NBSE 2025 and is a high-priority 2027 candidate.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any six factors affecting the Working Capital requirements of a business.",
+          "answer": "1. Nature of business: Manufacturing firms need large working capital (for raw materials and inventory), whereas trading or service firms require relatively less.\n2. Scale of operations: Larger businesses maintain higher stock and debtors, requiring more working capital than smaller enterprises.\n3. Business cycle: During boom periods, sales and production rise, increasing working capital needs; during depression, requirements fall.\n4. Seasonal factors: In peak seasons, firms need higher working capital to hold larger inventories; during lean seasons, requirements are lower.\n5. Production cycle: Longer production cycles (e.g., heavy machinery) tie up funds for longer, needing more working capital than short cycles (e.g., bakery products).\n6. Credit allowed and credit availed: Liberal credit policy to customers increases debtors (more working capital needed), while generous credit from suppliers lowers working capital requirement.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* OR-choice angle; working capital determinants is the #1 repeated topic in Ch 8 PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Dividend Decision? Explain any five factors affecting the dividend decision of a company.",
+          "answer": "Meaning: Dividend decision relates to deciding how much of the net profit earned by a company should be distributed to shareholders as dividend and how much should be retained in the business for future growth.\n\nFive Factors Affecting Dividend Decision:\n1. Amount of earnings: Higher current and past earnings allow a company to declare higher dividends.\n2. Stability of earnings: Companies with stable, predictable earnings are in a better position to declare higher and regular dividends.\n3. Cash flow position: Dividends require actual cash outflow; even profitable firms may pay low dividends if cash liquidity is tight.\n4. Growth opportunities: Firms with promising expansion projects retain more earnings to finance growth internally, paying lower dividends.\n5. Shareholders' preference & taxation policy: Retired/income-seeking shareholders prefer regular dividends; tax rules on dividends versus capital gains also influence payout ratios.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; factors affecting dividend decision appears explicitly in Ch 8 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Numerical & Concept (Working Capital): From the following balances of 'Kaveri Traders' as on 31 March 2026, calculate Net Working Capital:\n- Inventory (Stock): Rs. 4,50,000\n- Sundry Debtors: Rs. 2,80,000\n- Cash in Hand & Bank: Rs. 1,20,000\n- Prepaid Expenses: Rs. 50,000\n- Sundry Creditors: Rs. 3,20,000\n- Bills Payable: Rs. 1,00,000\n- Outstanding Expenses: Rs. 80,000\nAlso state any two factors that affect Fixed Capital requirements of a company.",
+          "answer": "Formula: Net Working Capital = Current Assets − Current Liabilities\n\nStep 1: Total Current Assets\n= Inventory + Sundry Debtors + Cash in Hand & Bank + Prepaid Expenses\n= Rs. 4,50,000 + Rs. 2,80,000 + Rs. 1,20,000 + Rs. 50,000\n= Rs. 9,00,000\n\nStep 2: Total Current Liabilities\n= Sundry Creditors + Bills Payable + Outstanding Expenses\n= Rs. 3,20,000 + Rs. 1,00,000 + Rs. 80,000\n= Rs. 5,00,000\n\nStep 3: Net Working Capital\n= Rs. 9,00,000 − Rs. 5,00,000\n= Rs. 4,00,000\n\nTwo Factors Affecting Fixed Capital Requirements:\n1. Nature of business: Manufacturing concerns require much higher fixed capital (plant, machinery, land) than trading concerns.\n2. Scale of operations: A large-scale enterprise needs greater investment in buildings and equipment than a small-scale firm.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; syllabusTopics explicitly includes working capital calculation (CA − CL) and fixed capital factors.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain the concept of Capital Structure. State any four features/factors affecting the choice of capital structure of a company.",
+          "answer": "Meaning: Capital structure refers to the mix or proportion between owners' funds (equity share capital, retained earnings) and borrowed funds (debentures, long-term loans) in the total long-term financing of a company.\n\nFour Features / Factors Affecting Capital Structure:\n1. Cash flow position: Adequate, steady cash inflows are essential to meet fixed interest obligations and principal repayments on debt.\n2. Return on Investment (ROI): When ROI exceeds the cost of debt, adding debt boosts EPS (favourable trading on equity).\n3. Cost of debt and equity: Lower interest rates make debt attractive; excessive debt raises financial risk, pushing up shareholders' expected return (cost of equity).\n4. Control consideration: Issue of fresh equity dilutes existing shareholders' voting control, whereas debt does not dilute ownership control.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; capital structure features and leverage appear in Ch 8 repeated PYQs.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -3782,31 +4159,66 @@
       ],
       "expected": [
         {
-          "question": "Explain the marketing mix (4 Ps) with examples.",
-          "answer": "Product (what is offered — quality, design, branding, packaging), Price (amount charged — list price, discounts, terms), Place (distribution — channels, locations, logistics), Promotion (communication — advertising, selling, sales promotion, publicity). One example each (e.g. a smartphone).",
-          "rationale": "The 4 Ps appeared only as a 1-mark MCQ in 2022 — a full 4-6 mark explanation is long overdue and is the unit's core; blueprint gives Unit X 8 marks (1 SA(2) + 1 LA(6)*).",
+          "question": "Distinguish between 'Selling' and 'Marketing'. (Give two points)",
+          "answer": "1. Focus: Selling focuses on the needs of the seller (pushing existing products for sales volume). Marketing focuses on the needs and satisfaction of the customer.\n2. Scope: Selling is a narrow activity limited to transferring ownership of goods. Marketing is a wider process beginning before production (market research, product design) and continuing after sale (after-sales service).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 allocates 1 SA-I (2m) to Ch 9; selling vs marketing is a classic crisp 2-mark board question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Explain any four functions of packaging / packaging levels case.",
-          "answer": "Protection, identification/information, promotion, convenience (+ grading, transport economy). Levels: primary, secondary, tertiary — with the toothpaste-tube example.",
-          "rationale": "Packaging asked in 3 of the last 5 papers (2021, 2024, 2025); case-format versions are the NBSE trend.",
+          "question": "What are the three levels of packaging? Give one example of each.",
+          "answer": "1. Primary packaging: The immediate container of the product (e.g., toothpaste tube).\n2. Secondary packaging: An additional layer of protection kept until the product is used (e.g., cardboard box holding the toothpaste tube).\n3. Transportation (Transit) packaging: Outer packaging used for safe storage, identification, and bulk transport (e.g., corrugated box containing 50 toothpaste boxes).",
+          "marks": 2,
+          "type": "SA-I",
+          "rationale": "Blueprint 2027 SA-I (2m) slot; packaging levels appear explicitly in Ch 9 repeated PYQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Case-study: identify the promotional tool/technique from a scenario (discount vs premium vs contest vs sample).",
-          "answer": "Price-off = discount/rebate; free gift with purchase = premium; game with prize = contest/lottery; trial portion = free sample; exhibition = display. Purpose = short-term demand stimulation.",
-          "rationale": "Sales-promotion case asked 2024; the technique-identification pattern matches NBSE's competency-based direction.",
+          "question": "Explain the four elements of the Marketing Mix (the 4 Ps) with suitable examples.",
+          "answer": "The Marketing Mix consists of four controllable variables a firm combines to satisfy target customers:\n1. Product: Anything of value offered to the market to satisfy a need—including quality, design, features, branding, packaging, labelling, and after-sales service (e.g., a smartphone with warranty and sleek packaging).\n2. Price: The amount of money customers pay to obtain the product. Pricing depends on cost, demand, competition, and pricing objectives (e.g., introductory penetration pricing vs premium pricing).\n3. Place (Physical Distribution): Activities making the product available to target consumers at the right time and location—including channels of distribution, warehousing, transportation, and inventory control (e.g., selling via retail stores and e-commerce apps).\n4. Promotion: Activities informing and persuading customers to buy the product—comprising advertising, personal selling, sales promotion, and public relations/publicity (e.g., TV ads and festival discounts).",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 allocates 1 LA-I (6m)* to Ch 9; the 4 Ps Marketing Mix is a foundational 6-mark Ch 9 question.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Selling vs marketing distinction.",
-          "answer": "Seller-focus vs buyer-focus; 'sell what we make' vs 'make what sells'; short-term vs long-term; volume profit vs satisfaction profit; selling is a tool within marketing.",
-          "rationale": "Asked 2023 (6m) — a classic staple that alternates with the packaging/promotion questions for the LA slot.",
-          "confidence": "medium",
+          "question": "What is Packaging? Explain any five important functions of packaging.",
+          "answer": "Meaning: Packaging refers to the act of designing and producing the container or wrapper for a product.\n\nFive Functions of Packaging:\n1. Product Identification: Distinctive packaging colours, logos, and shapes help buyers recognise the brand instantly on shelves.\n2. Product Protection: Protects goods from breakage, spoilage, moisture, leakage, and contamination during transit and storage.\n3. Facilitating Use of the Product: Easy-to-open caps, spray nozzles, and pouring spouts make handling convenient for consumers.\n4. Product Promotion: Attractive packaging serves as a 'silent salesman' at the point of purchase, drawing customer attention.\n5. Differentiation and Information: Allows brands to stand out from competitors and displays mandatory details like ingredients, MRP, expiry date, and usage instructions.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* OR-choice angle; packaging functions is a repeated Ch 9 PYQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "What is Branding? Explain any five characteristics of a good brand name.",
+          "answer": "Meaning: Branding is the process of giving a unique name, term, sign, symbol, or design to a product to identify it and differentiate it from competitors' offerings.\n\nFive Characteristics of a Good Brand Name:\n1. Short and easy to pronounce: A simple, memorable name (e.g., Lux, Tide, Surf) is easy for customers to spell, say, and recall.\n2. Suggestive of product benefits/qualities: The name should hint at the product's use or appeal (e.g., Hair & Care, Clean & Clear).\n3. Distinctive: It must stand out from competitors' names to prevent confusion.\n4. Adaptable to packaging and media: Suitable for printing on labels, websites, and advertising across languages.\n5. Legally protectable: It should be capable of being registered and protected under trademark law.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; 'characteristics of a good brand name' is #2 in Ch 9 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any six functions of channels of distribution.",
+          "answer": "1. Sorting: Middlemen sort goods received from different producers according to quality, size, and grade.\n2. Accumulation: Pooling identical goods from multiple small producers into larger, homogeneous stocks for efficient supply.\n3. Allocation: Breaking bulk stocks down into smaller, marketable lots suited to retailers and end consumers.\n4. Assorting: Combining a variety of related products from different manufacturers at one store so consumers can shop conveniently.\n5. Product Promotion: Retailers and wholesalers arrange store displays, demonstrations, and point-of-sale offers to boost sales.\n6. Risk Taking: Middlemen bear risks of price fluctuations, spoilage, pilferage, and demand changes while holding inventory.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; functions of distribution channels is #1 in Ch 9 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: 'GlowPure Cosmetics' launches a new herbal face wash. It runs a nationwide TV commercial highlighting natural ingredients (A), offers 'Buy 1 Get 1 Free' during the launch week (B), sends trained beauty advisors to explain the formula face-to-face inside malls (C), and gets a leading health magazine to publish an unbiased review praising the product (D).\n(a) Identify the four promotion tools (A), (B), (C), and (D).\n(b) State one advantage of any two of these tools.",
+          "answer": "(a) Identification of Promotion Tools:\n- (A) Advertising: Paid, non-personal presentation of goods via mass media (TV commercial).\n- (B) Sales Promotion: Short-term incentives ('Buy 1 Get 1 Free') designed to encourage immediate trial and purchase.\n- (C) Personal Selling: Direct, face-to-face oral presentation by trained salespeople to persuade buyers.\n- (D) Publicity / Public Relations: Unpaid, independent media coverage (health magazine review) building credibility.\n\n(b) One advantage of any two:\n- Advertising: Reaches a massive audience simultaneously at a low cost per person.\n- Sales Promotion: Generates quick, measurable spikes in sales volume and attracts new buyers.",
+          "marks": 6,
+          "type": "LA-I",
+          "rationale": "Blueprint 2027 LA-I (6m)* slot; case-study identifying promotion mix tools matches repeated NBSE competency-based questions.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
@@ -4207,31 +4619,66 @@
       ],
       "expected": [
         {
-          "question": "Explain any four rights of a consumer (with examples).",
-          "answer": "Safety (hazardous goods), be informed (MRP/labelling), choose (variety, no monopoly), be heard (grievances considered in forums), redress (compensation), consumer education. One line + example each.",
-          "rationale": "Rights appeared in some form in EVERY paper 2021-2025; the full 4-mark version is due again (blueprint: Unit XI = 2 MCQ(1) + 1 LA(4)).",
+          "question": "Which quality certification mark is used on agricultural and food products in India to assure purity and quality?\n(a) ISI\n(b) AGMARK\n(c) Hallmark\n(d) FPO (non-agri)",
+          "answer": "Correct Answer: (b) AGMARK.\nExplanation: AGMARK (Agricultural Marketing) certifies the quality and purity of agricultural commodities such as ghee, honey, spices, and pulses. ISI is for industrial/electrical goods and Hallmark is for gold/silver jewellery.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 allocates 2 MCQs (1m each) to Ch 10; certification marks is a repeated Ch 10 MCQ topic.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "Case-study: identify the violated right and the remedy/forum.",
-          "answer": "Electric shock/defect = right to safety; over-charging/false label = right to be informed; seller ignores complaint = right to redress → District Commission, within 2 years, keep cash memo.",
-          "rationale": "Case-format consumer questions asked in BOTH 2024 and 2025 — the trend is set; 2027 almost certainly includes one.",
+          "question": "World Consumer Rights Day is celebrated every year on:\n(a) 24 December\n(b) 15 March\n(c) 5 June\n(d) 1 May",
+          "answer": "Correct Answer: (b) 15 March.\nExplanation: World Consumer Rights Day is observed globally on 15 March every year (while National Consumer Day in India is celebrated on 24 December).",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; Consumer Day (15 March) is explicitly listed in Ch 10 syllabusTopics.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
-          "question": "MCQ pair: certification marks + 'consumer is king'.",
-          "answer": "AGMARK = food products; ISI = industrial goods; HALLMARK = jewellery; consumer = king of the free market.",
-          "rationale": "Blueprint allots Unit XI two 1-mark MCQs; these fact-based discriminators are NBSE staples (both asked 2025 — one will repeat in another guise).",
+          "question": "Under the Consumer Protection Act, 2019, a consumer complaint where the value of goods or services paid as consideration does NOT exceed Rs. 1 crore (as originally enacted; updated pecuniary jurisdiction rules apply via notification) is filed before the:\n(a) District Consumer Disputes Redressal Commission\n(b) State Consumer Disputes Redressal Commission\n(c) National Consumer Disputes Redressal Commission\n(d) Supreme Court of India",
+          "answer": "Correct Answer: (a) District Consumer Disputes Redressal Commission.\nExplanation: Under the Consumer Protection Act, 2019 (replacing the 1986 Act), the three-tier redressal machinery begins at the District Commission, followed by State and National Commissions.",
+          "marks": 1,
+          "type": "MCQ",
+          "rationale": "Blueprint 2027 MCQ (1m) slot; tests the updated CPA 2019 three-tier redressal framework.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four rights of a consumer under the Consumer Protection Act.",
+          "answer": "1. Right to Safety: Protection against goods and services that are hazardous to life, health, and property (e.g., insisting on ISI-marked electrical appliances).\n2. Right to be Informed: Right to receive complete information about a product's ingredients, MRP, weight, manufacturing date, expiry date, and usage instructions.\n3. Right to Choose (Be Assured): Freedom to select from a variety of goods and services at competitive prices without coercion.\n4. Right to Seek Redressal: Right to receive fair relief (replacement, refund, compensation, or removal of defect) when wronged by defective goods or unfair trade practices.\n(Other two rights: Right to be Heard, Right to Consumer Education.)",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 allocates 1 SA-II (4m) to Ch 10; rights of a consumer is a top repeated topic in Ch 10 PYQs.",
           "confidence": "high",
           "source": "composed-blueprint-based"
         },
         {
           "question": "Explain any four responsibilities of a consumer.",
-          "answer": "Read labels; demand receipt; report defects; don't misuse rights; file in time; pay on time; be eco-conscious.",
-          "rationale": "Asked 2023 (4m) and 2025 (2m) — alternates with rights questions.",
-          "confidence": "medium",
+          "answer": "1. Be aware of various goods and services: Make informed, smart choices rather than buying blindly.\n2. Buy only standardised goods: Look for quality certification marks such as ISI (electricals), AGMARK (food/agri), and Hallmark (jewellery).\n3. Read labels carefully: Check ingredients, MRP, net weight, manufacturing date, expiry date, and safety instructions before buying.\n4. Ask for a cash memo/invoice: A valid bill serves as essential legal proof of purchase when filing a consumer complaint.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; responsibilities of a consumer is listed #1 in Ch 10 repeated PYQs.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Case Study: Priya bought an electric room heater without checking for an ISI mark and without taking a cash memo. Two days later, the heater short-circuited due to faulty wiring, causing a minor fire and Rs. 15,000 damage in her room. The shopkeeper refused to replace the heater or compensate her.\n(a) Identify the consumer right violated by the seller.\n(b) State one responsibility Priya failed to fulfil.\n(c) Name the consumer forum where she could file a complaint (with valid proof) and state two remedies available to her.",
+          "answer": "(a) Consumer Right Violated: Right to Safety (and Right to Seek Redressal after the seller refused relief).\n(b) Responsibility Priya Failed to Fulfil: Buying standardised goods (ISI mark) and insisting on a cash memo/bill as proof of purchase.\n(c) Forum: District Consumer Disputes Redressal Commission.\nTwo Remedies Available:\n1. Replacement of the defective heater with a new, defect-free unit (or refund of the price paid).\n2. Payment of reasonable compensation for loss/injury suffered (Rs. 15,000 damage) and litigation costs.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; case-study on violated right, remedy, and forum is a repeated Ch 10 PYQ.",
+          "confidence": "high",
+          "source": "composed-blueprint-based"
+        },
+        {
+          "question": "Explain any four points of importance of consumer protection from the point of view of a business.",
+          "answer": "1. Long-term interest of business: Enlightened firms realise that satisfied customers lead to repeat sales, strong word-of-mouth, and sustained profits.\n2. Uses society's resources: Businesses draw raw materials and manpower from society, so they owe a duty to deliver safe, fair-value products.\n3. Social responsibility: Protecting consumer welfare fulfills a firm's ethical duty towards one of its most important stakeholder groups.\n4. Avoids government intervention: Self-regulation and fair trade practices prevent strict penalties, bans, and legal action by government agencies.",
+          "marks": 4,
+          "type": "SA-II",
+          "rationale": "Blueprint 2027 SA-II (4m) slot; 'importance of consumer protection from business viewpoint' is explicitly listed in syllabusTopics.",
+          "confidence": "high",
           "source": "composed-blueprint-based"
         }
       ],
